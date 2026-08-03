@@ -90,6 +90,8 @@ WRAITH_EVAL_RAGDIR=/tmp/eval-rag   scripts/rag-eval/run-eval.sh   # 只换索引
 
 方法题可使用独立的 `.jsonl` 文件，一行一题，必填 `group`、`q`、`path` 和 `method`。空行会跳过，重复问题和不完整的条目会在启动 JVM 前报错。
 
+两种题库都会去掉组名两端的空白，保留中间的空格。旧版 JSON 可省略 `method` 和 `name`，也可传 `null`。提供这些字段时请填写非空字符串，以免方法题被误当成只检查文件路径的题。
+
 `extended.jsonl` 使用相对 `src/main/java/com/lyhn/wraith/` 的路径。用 `mvn test -Dtest=RagEvalTargetsTest -DskipTests=false` 检查目标是否还在。测试使用真实 `CodeChunker`，每个目标必须恰好对应一个方法块。它不能证明检索会命中目标。
 
 ### 方法题的适用范围

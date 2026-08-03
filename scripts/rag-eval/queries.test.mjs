@@ -24,3 +24,23 @@ test('错误定位到行，拒绝重复、缺少目标和空集', () => {
   assert.throws(() => load('  \n'), /空/)
   assert.throws(() => parseQueries('{"queries":[]}', 'old.json'), /空/)
 })
+
+test('旧版 JSON 在评分前拒绝无效的块名和方法字段，保留按路径匹配的题', () => {
+  const pathOnly = { q: '任务类在哪里？', path: 'plan/Task.java', name: null }
+  const load = fields => parseQueries(JSON.stringify({
+    queries: [pathOnly, { q: '哪些步骤可以执行？', path: entry.path, ...fields }]
+  }), 'old.json')
+  assert.deepEqual(load({})[0], pathOnly)
+  assert.throws(() => load({ name: 42 }), /第 2 题.*name/)
+  assert.throws(() => load({ method: false }), /第 2 题.*method/)
+  assert.throws(() => load({ method: '  ' }), /第 2 题.*method/)
+})
+
+test('两种查询集都去除组名两端空白，使列出的组可按完整名称选中', () => {
+  const row = { ...entry, group: '  任务 规划\t' }
+  const old = queries => parseQueries(JSON.stringify({ queries }), 'old.json')
+  assert.equal(old([row])[0].group, '任务 规划')
+  assert.equal(parseQueries(JSON.stringify(row), 'extended.jsonl')[0].group, '任务 规划')
+  assert.equal(old([{ ...entry, group: '' }])[0].group, '')
+  assert.throws(() => old([{ ...entry, group: ['规划'] }]), /第 1 题.*group/)
+})

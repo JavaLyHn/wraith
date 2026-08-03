@@ -5,10 +5,19 @@ export function parseQueries(raw, file) {
   const queries = []
   const seen = new Set()
   function add(item, where) {
-    for (const key of lines ? ['q', 'path', 'group', 'method'] : ['q', 'path']) {
+    const keys = ['q', 'path']
+    if (lines || item?.method != null) keys.push('method')
+    if (!lines && item?.name != null) keys.push('name')
+    for (const key of keys) {
       if (typeof item?.[key] !== 'string' || !item[key].trim()) {
         throw new Error(`${where} 缺少有效的 ${key}`)
       }
+    }
+    if (lines || item.group != null) {
+      if (typeof item.group !== 'string' || (lines && !item.group.trim())) {
+        throw new Error(`${where} 缺少有效的 group`)
+      }
+      item.group = item.group.trim()
     }
     const question = item.q.trim()
     if (seen.has(question)) throw new Error(`${where} 问题重复 ${question}`)
