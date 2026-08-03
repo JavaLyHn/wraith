@@ -148,7 +148,7 @@ async function main() {
       const relative = total.relative == null ? '' : ` (${total.relative.toFixed(1)}%)`
       console.log(`  MRR@10 ${total.before.toFixed(4)} → ${total.after.toFixed(4)}${relative}`)
     } else {
-      console.log('  查询集、已知答案或 topK 不一致，跳过总分对比。')
+      console.log('  题集或 topK 不一致，或部分答案、名次无法核实，跳过总分对比。')
     }
     for (const [d, q, b, a] of deltas) console.log(`  ${d} ${q.slice(0, 40).padEnd(42)} ${b ?? '-'} → ${a ?? '-'}`)
   }
