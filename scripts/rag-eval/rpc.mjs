@@ -11,15 +11,26 @@ export function createCaller(child, timeoutMs) {
   }
   child.once('error', stop)
   child.stdin.on('error', stop)
-  child.once('close', (code, signal) => stop(new Error(`app-server 已退出 (${signal ?? code})，请检查 JAR 和 Java 环境`)))
+  function disconnected(reason) {
+    const waiting = pending ? `等待 ${pending.method} 时，` : ''
+    stop(new Error(`${waiting}app-server ${reason}，请检查 JAR 和 Java 环境`))
+  }
+  child.once('close', (code, signal) => disconnected(`已退出 (${signal ?? code})`))
   const lines = readline.createInterface({ input: child.stdout })
   lines.on('error', stop)
+  // 正常 EOF 由 readline 消费完最后一行；管道被销毁时可能只有 close，没有 end。
+  child.stdout.once('close', () => lines.close())
+  lines.once('close', () => {
+    // JVM 退出时 EOF 常先到，短暂等候 close，以便优先报告退出码或信号。
+    setTimeout(() => disconnected('stdout 已关闭'), 50).unref()
+  })
   lines.on('line', line => {
     let msg
     try { msg = JSON.parse(line) } catch { return }
     if (!pending || msg?.id !== pending.id) return
     if (msg.error) pending.reject(new Error(`${pending.method} 失败 ${msg.error.message ?? msg.error.code}`))
-    else pending.resolve(msg.result)
+    else if (Object.hasOwn(msg, 'result')) pending.resolve(msg.result)
+    else pending.reject(new Error(`${pending.method} 响应无效，缺少 result 或有效的 error`))
   })
   return async function call(method, params = {}) {
     if (failure) throw failure
