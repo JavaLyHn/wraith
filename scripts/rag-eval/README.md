@@ -152,5 +152,7 @@ mvn test -Dtest=RagEvalTargetsTest -DskipTests=false
 
 ## 输出
 
+指定 `--out` 时会自动创建父目录。报告先完整写入同目录的临时文件，再替换目标。若 Windows 上的文件锁阻止替换，命令会报错，原报告保持不变。
+
 - `target/rag-eval/baseline.json` / `latest.json`：含 `querysetMd5`、`metrics`、逐条 `rows`。
 - 终端打印逐条名次、整体和各组指标、对比模式下的逐条升降。`groups` 按完整组名分别汇总。整体 `metrics` 按问题等权计算，样本量不同的分组不直接平均。

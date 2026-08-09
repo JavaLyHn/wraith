@@ -23,6 +23,7 @@ import fs from 'node:fs'
 import { rankOf, summarize, summarizeGroups } from './score.mjs'
 import { compare } from './baseline.mjs'
 import { parseQueries } from './queries.mjs'
+import { writeReport } from './report.mjs'
 import crypto from 'node:crypto'
 
 const args = process.argv.slice(2)
@@ -154,7 +155,7 @@ async function main() {
   }
 
   if (outPath) {
-    fs.writeFileSync(outPath, JSON.stringify(report, null, 1))
+    writeReport(outPath, report)
     console.log(`\n已写 ${outPath}`)
   }
   child.kill()
