@@ -63,9 +63,11 @@ if (!Number.isInteger(topK) || topK < 10 || topK > 2147483647) {
 }
 const timeoutMs = (Number(process.env.WRAITH_EVAL_TIMEOUT) || 600) * 1000
 
-const raw = fs.readFileSync(qsPath, 'utf8')
-let QS
-try { QS = parseQueries(raw, qsPath) } catch (e) {
+let raw, QS
+try {
+  raw = fs.readFileSync(qsPath, 'utf8')
+  QS = parseQueries(raw, qsPath)
+} catch (e) {
   console.error(`查询集 ${qsPath} 无效 ${e.message}`)
   process.exit(64)
 }
@@ -91,6 +93,21 @@ if (selectedGroup !== null) {
 }
 // 按组评测只对实际执行的题目做摘要，其他组加题不影响这组的基线。
 const qsMd5 = crypto.createHash('md5').update(selectedGroup === null ? raw : JSON.stringify(QS)).digest('hex')
+
+// 基线先做结构检查，避免跑完整套检索后才发现文件不可用。
+let prev
+if (basePath !== undefined) {
+  try {
+    prev = JSON.parse(fs.readFileSync(basePath, 'utf8').replace(/^\uFEFF/, ''))
+    if (!Array.isArray(prev?.rows) || !prev.rows.length ||
+        prev.rows.some(row => typeof row?.q !== 'string' || !row.q.trim())) {
+      throw new Error('需要非空 rows 数组且每行都包含问题 q')
+    }
+  } catch (e) {
+    console.error(`基线 ${basePath} 无效 ${e.message}`)
+    process.exit(64)
+  }
+}
 
 const jvmArgs = []
 if (process.env.WRAITH_EVAL_HOME) jvmArgs.push(`-Duser.home=${process.env.WRAITH_EVAL_HOME}`)
@@ -140,8 +157,7 @@ async function main() {
     console.log(`  ${name}  n=${g.n}  R@3 ${g.R3.toFixed(1)}%  R@10 ${g.R10.toFixed(1)}%  MRR@10 ${g.MRR.toFixed(4)}  未命中 ${g.misses}`)
   }
   const report = { querysetPath: qsPath, querysetMd5: qsMd5, selectedGroup, topK, index, metrics, groups, rows }
-  if (basePath) {
-    const prev = JSON.parse(fs.readFileSync(basePath, 'utf8'))
+  if (prev) {
     const { better, worse, same, unknown, deltas, total } = compare(prev, report)
     console.log('')
     console.log(`对比基线 ${basePath}:  好 ${better} / 差 ${worse} / 不变 ${same} / 不可比较 ${unknown}`)
