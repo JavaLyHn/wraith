@@ -154,6 +154,8 @@ mvn test -Dtest=RagEvalTargetsTest -DskipTests=false
 
 ## 输出
 
+`--out` 不能与查询集、输入基线或 JAR 指向同一文件。若要更新基线，请使用 `--save-baseline` 或仅指定输出文件，不要让比较操作覆盖原始数据。
+
 指定 `--out` 时会自动创建父目录。报告先完整写入同目录的临时文件，再替换目标。若 Windows 上的文件锁阻止替换，命令会报错，原报告保持不变。
 
 - `target/rag-eval/baseline.json` / `latest.json`：含 `querysetMd5`、`metrics`、逐条 `rows`。

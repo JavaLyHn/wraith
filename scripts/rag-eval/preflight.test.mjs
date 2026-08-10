@@ -1,7 +1,7 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { spawnSync } from 'node:child_process'
-import { mkdtempSync, rmSync, writeFileSync } from 'node:fs'
+import { linkSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { fileURLToPath } from 'node:url'
@@ -25,5 +25,16 @@ test('缺失或无法解析的基线在启动 Java 前报错，并指明文件',
     const result = run(['--baseline', 'old.json'])
     assert.equal(result.status, 64, result.stderr)
     assert.match(result.stderr, /基线.*old\.json/)
+  }
+})
+
+test('报告路径不得覆盖题库、基线、JAR 或指向同一文件的硬链接', t => {
+  const { cwd, run } = setup(t)
+  writeFileSync(join(cwd, 'old.json'), '{"rows":[{"q":"问题","rank":1}],"topK":10}')
+  linkSync(join(cwd, 'old.json'), join(cwd, 'alias.json'))
+  for (const out of ['questions.json', './old.json', 'test.jar', 'alias.json', ' ', '.']) {
+    const result = run(['--baseline', 'old.json', '--out', out])
+    assert.equal(result.status, 64, out + ' ' + result.stderr)
+    assert.match(result.stderr, /--out/)
   }
 })

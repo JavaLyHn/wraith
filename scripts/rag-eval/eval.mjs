@@ -23,7 +23,7 @@ import fs from 'node:fs'
 import { rankOf, summarize, summarizeGroups } from './score.mjs'
 import { compare } from './baseline.mjs'
 import { parseQueries } from './queries.mjs'
-import { writeReport } from './report.mjs'
+import { checkDestination, writeReport } from './report.mjs'
 import crypto from 'node:crypto'
 
 const args = process.argv.slice(2)
@@ -105,6 +105,13 @@ if (basePath !== undefined) {
     }
   } catch (e) {
     console.error(`基线 ${basePath} 无效 ${e.message}`)
+    process.exit(64)
+  }
+}
+
+if (outPath !== undefined) {
+  try { checkDestination(outPath, [jar, qsPath, basePath]) } catch (e) {
+    console.error(`--out ${outPath} 无效 ${e.message}`)
     process.exit(64)
   }
 }
