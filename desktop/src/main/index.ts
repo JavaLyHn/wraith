@@ -288,16 +288,29 @@ function sendEvent(evt: BackendEvent): void {
  * Safe to call multiple times (previous child is killed first if alive).
  */
 function spawnBackend(): void {
+  // 重启/替换前先把旧连接完整标成断开。只 kill 子进程而不发 disconnected，renderer
+  // 会一直停在 connected，useStartup 就没有机会重新 initialize/startSession/resume。
+  // 同时先拒绝旧 RPC，避免它们在新 backend 上留下永远 pending 的 promise。
+  const previousChild = child
+  const previousClient = client
+  if (previousChild || previousClient) {
+    backendConnected = false
+    currentTurnId = null
+    pendingSubmissionTurnId = null
+    sendEvent({ kind: 'connection', state: 'disconnected' })
+    previousClient?.rejectAll('backend restarting')
+  }
+
   // Kill previous child if any
-  if (child) {
+  if (previousChild) {
     try {
-      child.kill()
+      previousChild.kill()
     } catch {
       // ignore
     }
     child = null
-    client = null
   }
+  client = null
 
   const { cmd, args } = resolveBackendCommand(process.env, defaultJarPath(os.homedir()), app.isPackaged ? { resourcesPath: process.resourcesPath } : undefined)
 
@@ -344,14 +357,23 @@ function spawnBackend(): void {
     process.stderr.write(chunk)
   })
 
-  // Announce connected.
-  sendEvent({ kind: 'connection', state: 'connected' })
-  backendConnected = true
+  // 首次启动可以立即宣布 connected;替换旧进程则留一个事件循环边界,确保 renderer
+  // 先观察到 disconnected 再观察到 connected,从而触发唯一的重连 effect。
+  const announceConnected = () => {
+    if (client !== rpcClient) return
+    backendConnected = true
+    sendEvent({ kind: 'connection', state: 'connected' })
+  }
+  if (previousChild || previousClient) setImmediate(announceConnected)
+  else announceConnected()
 
   // Disconnect handlers — all paths must reject pending + notify renderer.
   function handleDisconnect(): void {
     // Guard: only fire once per spawn.
     if (client !== rpcClient) return
+    backendConnected = false
+    currentTurnId = null
+    pendingSubmissionTurnId = null
     client = null
     child = null
     updateActivity(() => activityStore.markStale('backend disconnected'))
@@ -1146,7 +1168,8 @@ ipcMain.handle('wraith:mcpConfigRemove', async (_e, scope: string, name: string)
 })
 
 ipcMain.handle('wraith:restartBackend', async () => {
-  currentSessionId = null
+  // 保留当前会话身份:新的 Java 进程没有内存状态,renderer 会在 connected 后
+  // 用这个 id 调 session.resume。清空它会让重启退化成“新建空会话”,用户刚才的对话看似消失。
   currentTurnId = null
   spawnBackend()
   // Renderer is responsible for re-running initialize/startSession after restart.

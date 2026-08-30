@@ -52,7 +52,9 @@ export function useChatSubmission(opts: UseChatSubmissionOptions): UseChatSubmis
       const short = reason.replace(/https?:\/\/\S+/g, '').replace(/sk-\S+/g, '').slice(0, 80).trim()
       opts.setSubmitError(short ? `消息发送失败,请重试(${short})` : '消息发送失败,请重试')
     }
-  }, [])
+  // App 每次渲染都会传入读取最新 state 的 getter；空依赖会把首次渲染时的空输入
+  // 永久冻住，界面看似能填写但 submitTurn 永远不发。跟随 opts 更新才能读取当前值。
+  }, [opts])
 
   return { handleSubmit }
 }
