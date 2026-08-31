@@ -286,3 +286,6 @@
 {"group":"微信通道","q":"多行 Markdown 表格暂存完成后，从哪里开始转换成微信可读文本？","path":"wechat/WechatTextFormatter.java","method":"appendPendingTable(StringBuilder, List<String>)"}
 {"group":"微信通道","q":"微信里两列表格的每一行如何显示成加粗标签和对应的值？","path":"wechat/WechatTextFormatter.java","method":"formatTableRow(List<String>, List<String>)"}
 {"group":"微信通道","q":"转换表格时怎样识别带对齐冒号的表头分隔线？","path":"wechat/WechatTextFormatter.java","method":"isTableSeparator(String)"}
+{"group":"终端交互","q":"光标停在行中间或正在输入斜杠命令时，按 Tab 为什么不会直接补上历史输入？","path":"cli/Main.java","method":"acceptSuggestionOrComplete(LineReader)"}
+{"group":"终端交互","q":"JLine 保存的历史记录在哪里被逐条取出，交给前缀匹配逻辑？","path":"cli/Main.java","method":"historySuggestionTail(LineReader, String)"}
+{"group":"终端交互","q":"多条历史命令都以当前输入开头时，最终取哪一条的剩余部分？","path":"cli/Main.java","method":"suggestionTail(List<String>, String)"}
