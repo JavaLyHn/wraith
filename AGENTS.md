@@ -251,7 +251,7 @@ src/main/java/com/lyhn/wraith/
 
 | 场景 | 命令 |
 |------|------|
-| 代码搜索工具 | `mvn test -Dtest=ToolRegistryTest,CodeSearchGoldenSetTest,ApprovalPolicyTest` |
+| 代码搜索工具（含 Windows 路径交接） | `mvn test "-Dtest=ToolRegistryTest,CodeSearchGoldenSetTest,SearchReadHandoffTest,ApprovalPolicyTest" -DskipTests=false` |
 | 命令解析 | `mvn test -Dtest=CliCommandParserTest,PlanReviewInputParserTest,MainInputNormalizationTest` |
 | DAG/Plan | `mvn test -Dtest=ExecutionPlanTest` |
 | Multi-Agent | `mvn test -Dtest=AgentRoleTest,AgentMessageTest,AgentOrchestratorTest` |

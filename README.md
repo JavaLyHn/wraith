@@ -334,7 +334,7 @@ commit、`git status` 里什么都不多。`/snapshot` 看列表，`/restore N` 
 
 - `read_file` / `write_file` / `list_dir` —— 读写文件、列目录
 - `glob_files` —— 按文件名 glob 查找（只读，自动跳过构建/依赖目录）
-- `grep_code` —— 按关键字或正则搜代码，优先 ripgrep，返回文件、行号、上下文与 `suggested_reads`
+- `grep_code` —— 按关键字或正则搜代码，优先 ripgrep。返回文件、行号、上下文与 `suggested_reads`，其中的项目相对路径可直接传给 `read_file`，Windows 上也使用 `/`。
 - `search_code` —— 语义检索（自然语言查询；精确定位优先用 glob/grep/read）
 - `execute_command` —— 执行短时 Shell 命令（60 秒超时，黑名单拦破坏性命令）
 - `create_project` —— 创建项目结构（java / python / node）

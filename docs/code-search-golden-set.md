@@ -8,7 +8,7 @@ Wraith 的代码理解默认走 `glob_files -> grep_code -> read_file`，`search
 mvn test -Dtest=CodeSearchGoldenSetTest -DskipTests=false
 ```
 
-`mvn test -Pquick` 也会覆盖该测试。
+`mvn test -Pquick` 也会覆盖该测试。运行 `mvn test -Dtest=SearchReadHandoffTest -DskipTests=false` 可单独检查搜索与读取的衔接。它在含空格和中文的目录里搜索，直接用 `suggested_reads` 返回的 JSON 调用 `read_file`，验证路径和行段。安装了 ripgrep 时走本机引擎，否则走 Java 回退。两者都应输出用 `/` 分隔的项目相对路径。
 
 ## 当前评测内容
 
