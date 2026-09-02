@@ -57,7 +57,9 @@ WRAITH_EVAL_RAGDIR=/tmp/eval-rag   scripts/rag-eval/run-eval.sh   # 只换索引
 { "q": "自然语言查询", "path": "正确答案的路径子串", "name": "可选:块名子串", "group": "分组标签" }
 ```
 
-`path` 相对仓库根、大小写不敏感；`name` 为 `null` 时只看路径。
+`path` 相对仓库根，忽略大小写。评测时会将查询和返回路径的反斜杠统一为 `/`，以兼容 Windows 索引。`name` 为 `null` 时只看路径。旧版在 Windows 可能误报未命中，跨版本比较前请先重跑基线。
+
+用 Node.js 18+ 执行 `node --test scripts/rag-eval/score.test.mjs` 可离线检查评测规则。
 
 ### 加题的规矩
 

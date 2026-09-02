@@ -19,6 +19,7 @@
 import { spawn } from 'node:child_process'
 import readline from 'node:readline'
 import fs from 'node:fs'
+import { rankOf } from './score.mjs'
 import crypto from 'node:crypto'
 
 const args = process.argv.slice(2)
@@ -67,15 +68,6 @@ function call(method, params) {
   })
 }
 
-/** 正确答案在结果列表里的位置(1-based)；不在则 null。 */
-function rankOf(results, tgt) {
-  for (let i = 0; i < results.length; i++) {
-    const fp = String(results[i].filePath ?? '').toLowerCase()
-    const nm = String(results[i].name ?? '').toLowerCase()
-    if (fp.includes(tgt.path.toLowerCase()) && (!tgt.name || nm.includes(tgt.name.toLowerCase()))) return i + 1
-  }
-  return null
-}
 const rr = (r) => (r == null ? 0 : 1 / r)
 const pct = (n, d) => (100 * n) / d
 
