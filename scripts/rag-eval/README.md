@@ -59,6 +59,8 @@ WRAITH_EVAL_RAGDIR=/tmp/eval-rag   scripts/rag-eval/run-eval.sh   # 只换索引
 
 `path` 相对仓库根，忽略大小写。评测时会将查询和返回路径的反斜杠统一为 `/`，以兼容 Windows 索引。`name` 为 `null` 时只看路径。旧版在 Windows 可能误报未命中，跨版本比较前请先重跑基线。
 
+需要定位到具体 Java 重载时，用 `method` 代替 `name`，填写 CodeChunker 输出的方法签名（含参数类型，不含返回类型）。只接受 `method` 类型的块，文件必须按完整路径段后缀匹配，签名区分大小写。
+
 用 Node.js 18+ 执行 `node --test scripts/rag-eval/score.test.mjs` 可离线检查评测规则。
 
 ### 加题的规矩
