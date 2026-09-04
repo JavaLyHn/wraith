@@ -20,6 +20,7 @@ import { spawn } from 'node:child_process'
 import readline from 'node:readline'
 import fs from 'node:fs'
 import { rankOf } from './score.mjs'
+import { parseQueries } from './queries.mjs'
 import crypto from 'node:crypto'
 
 const args = process.argv.slice(2)
@@ -37,8 +38,11 @@ const timeoutMs = (Number(process.env.WRAITH_EVAL_TIMEOUT) || 600) * 1000
 
 const raw = fs.readFileSync(qsPath, 'utf8')
 const qsMd5 = crypto.createHash('md5').update(raw).digest('hex')
-const QS = JSON.parse(raw).queries
-if (!Array.isArray(QS) || QS.length === 0) { console.error('查询集为空'); process.exit(64) }
+let QS
+try { QS = parseQueries(raw, qsPath) } catch (e) {
+  console.error(`查询集 ${qsPath} 无效 ${e.message}`)
+  process.exit(64)
+}
 
 const jvmArgs = []
 if (process.env.WRAITH_EVAL_HOME) jvmArgs.push(`-Duser.home=${process.env.WRAITH_EVAL_HOME}`)

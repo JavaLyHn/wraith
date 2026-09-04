@@ -61,7 +61,9 @@ WRAITH_EVAL_RAGDIR=/tmp/eval-rag   scripts/rag-eval/run-eval.sh   # 只换索引
 
 需要定位到具体 Java 重载时，用 `method` 代替 `name`，填写 CodeChunker 输出的方法签名（含参数类型，不含返回类型）。只接受 `method` 类型的块，文件必须按完整路径段后缀匹配，签名区分大小写。
 
-用 Node.js 18+ 执行 `node --test scripts/rag-eval/score.test.mjs` 可离线检查评测规则。
+方法题可使用独立的 `.jsonl` 文件，一行一题，必填 `group`、`q`、`path` 和 `method`。空行会跳过，重复问题和不完整的条目会在启动 JVM 前报错。
+
+用 Node.js 18+ 执行 `node --test scripts/rag-eval/score.test.mjs scripts/rag-eval/queries.test.mjs` 可离线检查评测规则。
 
 ### 加题的规矩
 
