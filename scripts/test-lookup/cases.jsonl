@@ -36,3 +36,4 @@
 {"path":"src/test/java/com/lyhn/wraith/automation/SchedulerTest.java","test":"disabledTaskSkipped","q":"定时任务已到执行时间但处于停用状态还会被调度吗？"}
 {"path":"src/test/java/com/lyhn/wraith/automation/delivery/DelivererTest.java","test":"emptyAnswerSuppressesDelivery","q":"自动化任务回答为空时还会向已配置的通道投递吗？"}
 {"path":"src/test/java/com/lyhn/wraith/automation/delivery/DesktopDeliveryAdapterTest.java","test":"deliver_nullSessionId_fallsBackToMostRecentRunForTask","q":"桌面投递缺少会话编号时怎样定位同一任务最近一次运行？"}
+{"path":"src/test/java/com/lyhn/wraith/automation/delivery/FeishuDeliveryAdapterTest.java","test":"deliverSendsFormattedResultToOwnerImmediately","q":"飞书如何将定时任务结果格式化后立即发送给任务所有者？"}
