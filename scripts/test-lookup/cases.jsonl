@@ -30,3 +30,4 @@
 {"path":"src/test/java/com/lyhn/wraith/automation/AutomationStoreTest.java","test":"loadTasks_lowercaseKindFromDesktop_deserializesCorrectly","q":"桌面端保存的小写任务类型能否被自动化存储正确反序列化？"}
 {"path":"src/test/java/com/lyhn/wraith/automation/AutomationStoreViewTest.java","test":"viewMergesLastFiredAtFromStateFile","q":"自动化任务列表如何从状态文件补上上次触发时间？"}
 {"path":"src/test/java/com/lyhn/wraith/automation/ModelJsonTest.java","test":"approvalResolvePerToolThenDefault","q":"定时任务某个工具的审批规则与默认策略不同时优先使用哪一项？"}
+{"path":"src/test/java/com/lyhn/wraith/automation/NextRunTest.java","test":"dailyWithinGraceReturnsToday_elsePushesTomorrow","q":"每日任务错过预定时间后如何根据宽限期决定今天补跑还是明天执行？"}
