@@ -6,3 +6,4 @@
 {"path":"src/test/java/com/lyhn/wraith/agent/AgentMessageTest.java","test":"shouldCreateFeedbackMessage","q":"多智能体审查反馈消息如何标明发送角色和具体问题？"}
 {"path":"src/test/java/com/lyhn/wraith/agent/AgentOrchestratorContextInjectionTest.java","test":"buildStepContext_goalSurvivesAlongsideDependencyResults","q":"团队执行步骤收到依赖任务结果时还能看到原始总目标吗？"}
 {"path":"src/test/java/com/lyhn/wraith/agent/AgentOrchestratorTest.java","test":"shouldRetryRejectedStepUntilApproval","q":"团队检查者驳回某一步后会重新执行到审查通过吗？"}
+{"path":"src/test/java/com/lyhn/wraith/agent/AgentReasoningHistoryTest.java","test":"keepsReasoningContentOnFinalAssistantMessageAcrossTurns","q":"跨轮对话会保留助手最终消息里的推理内容吗？"}
