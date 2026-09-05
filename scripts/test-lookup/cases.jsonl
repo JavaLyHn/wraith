@@ -42,3 +42,4 @@
 {"path":"src/test/java/com/lyhn/wraith/automation/delivery/QqPendingClearCoordinatorTest.java","test":"appliesLocallyWhenNobodyConsumes","q":"没有守护进程消费清理请求时桌面如何在本地清空 QQ 待发结果？"}
 {"path":"src/test/java/com/lyhn/wraith/automation/delivery/QqPendingStoreTest.java","test":"clearResultsKeepsApprovalItems","q":"清空 QQ 待发任务结果会连尚未处理的审批卡一起删掉吗？"}
 {"path":"src/test/java/com/lyhn/wraith/automation/delivery/WecomDeliveryAdapterTest.java","test":"ownerChatIdPresent_sinkReceivesChatIdAndFormattedText","q":"企业微信投递定时结果时如何传递目标会话编号和格式化正文？"}
+{"path":"src/test/java/com/lyhn/wraith/automation/delivery/WeixinDeliveryAdapterTest.java","test":"ownerContextTokenEmpty_sinkNotCalled","q":"未获取到微信用户的上下文令牌时还会尝试推送定时结果吗？"}
