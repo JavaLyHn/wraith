@@ -21,3 +21,4 @@
 {"path":"src/test/java/com/lyhn/wraith/agent/TeamProgressWiringTest.java","test":"前置步骤失败时后续步骤触发skipped回调","q":"团队计划的前置步骤失败后依赖步骤会触发跳过通知吗？"}
 {"path":"src/test/java/com/lyhn/wraith/agent/TeamReviewProgressTest.java","test":"eachRetryRoundGetsItsOwnPair","q":"团队审查多次重试时每轮是否都有单独的开始和结束事件？"}
 {"path":"src/test/java/com/lyhn/wraith/agent/TeamStreamWiringTest.java","test":"两步计划工厂收到planner和两个stepId","q":"团队计划包含两步时如何分别为规划器和各步骤创建流式监听器？"}
+{"path":"src/test/java/com/lyhn/wraith/agent/ToolCallObserverTest.java","test":"observerExceptionDoesNotBreakSubAgent","q":"工具调用观察器抛出异常会中断子智能体执行吗？"}
