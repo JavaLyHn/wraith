@@ -17,7 +17,7 @@
 //   session.start → rag.search{query,topK} × N → shutdown
 
 import { spawn } from 'node:child_process'
-import readline from 'node:readline'
+import { createCaller } from './rpc.mjs'
 import fs from 'node:fs'
 import { rankOf } from './score.mjs'
 import { parseQueries } from './queries.mjs'
@@ -51,45 +51,26 @@ if (process.env.WRAITH_EVAL_RAGDIR) jvmArgs.push(`-Dwraith.rag.dir=${process.env
 const child = spawn('java', [...jvmArgs, '-jar', jar, 'app-server'], { stdio: ['pipe', 'pipe', 'pipe'] })
 child.stderr.on('data', () => {})   // JVM 的 native-access 警告等，与评测无关
 
-const pending = new Map()
-let nextId = 1
-const rl = readline.createInterface({ input: child.stdout })
-rl.on('line', (line) => {
-  let msg
-  try { msg = JSON.parse(line) } catch { return }   // 非 JSON 行(启动横幅等)忽略
-  if (msg.id == null) return                        // notification
-  const r = pending.get(msg.id)
-  if (!r) return
-  pending.delete(msg.id)
-  r(msg.error ? { __rpcError: msg.error.message ?? String(msg.error.code) } : msg.result)
-})
-function call(method, params) {
-  const id = nextId++
-  child.stdin.write(JSON.stringify({ jsonrpc: '2.0', id, method, params }) + '\n')
-  return new Promise((res, rej) => {
-    pending.set(id, res)
-    setTimeout(() => { if (pending.delete(id)) rej(new Error(`${method} 超时`)) }, timeoutMs)
-  })
-}
+const call = createCaller(child, timeoutMs)
 
 const rr = (r) => (r == null ? 0 : 1 / r)
 const pct = (n, d) => (100 * n) / d
 
 async function main() {
-  const started = await call('session.start', {})
-  if (started?.__rpcError) throw new Error('session.start 失败: ' + started.__rpcError)
+  await call('session.start')
 
   const rows = []
   for (const q of QS) {
     const r = await call('rag.search', { query: q.q, topK })
-    if (r?.__rpcError || r?.error) {
+    if (r?.error) {
       // 索引没建 / 维度不一致 都会走到这里 —— 必须显式失败，不能当成「0 分」混进指标
-      throw new Error(`rag.search 失败(${q.q}): ${r.__rpcError ?? r.error}`)
+      throw new Error(`rag.search 失败(${q.q}): ${r.error}`)
     }
     const results = Array.isArray(r.results) ? r.results : []
     rows.push({ q: q.q, group: q.group ?? '', rank: rankOf(results, q), returned: results.length })
   }
-  child.stdin.write(JSON.stringify({ jsonrpc: '2.0', id: nextId++, method: 'shutdown', params: {} }) + '\n')
+  await call('shutdown')
+  child.stdin.end()
 
   const n = rows.length
   const rec = (k) => rows.filter((x) => x.rank != null && x.rank <= k).length
