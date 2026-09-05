@@ -18,3 +18,4 @@
 {"path":"src/test/java/com/lyhn/wraith/agent/PricingReloadTest.java","test":"reloadMakesNewPricingEffectiveInTheSameSession","q":"修改模型价格后当前会话能否立即按新费率计费？"}
 {"path":"src/test/java/com/lyhn/wraith/agent/SubAgentReviewStreamTest.java","test":"reviewForwardsDeltasToExtraListener","q":"子智能体审查时如何将增量文本转发给额外的流式监听器？"}
 {"path":"src/test/java/com/lyhn/wraith/agent/SubAgentTest.java","test":"shouldOnlyEnableToolsForWorker","q":"团队模式是否只有执行者可以调用工具？"}
+{"path":"src/test/java/com/lyhn/wraith/agent/TeamProgressWiringTest.java","test":"前置步骤失败时后续步骤触发skipped回调","q":"团队计划的前置步骤失败后依赖步骤会触发跳过通知吗？"}
