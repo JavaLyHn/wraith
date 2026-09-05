@@ -1,0 +1,1 @@
+{"path":"src/test/java/com/lyhn/wraith/agent/AgentBudgetTest.java","test":"stagnationTakesPrecedenceOverTokenBudget","q":"Agent 重复调用工具且同时超出令牌预算时优先报告哪种退出原因？"}
