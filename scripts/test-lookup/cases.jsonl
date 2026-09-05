@@ -1,3 +1,4 @@
 {"path":"src/test/java/com/lyhn/wraith/agent/AgentBudgetTest.java","test":"stagnationTakesPrecedenceOverTokenBudget","q":"Agent 重复调用工具且同时超出令牌预算时优先报告哪种退出原因？"}
 {"path":"src/test/java/com/lyhn/wraith/agent/AgentClearHistoryTest.java","test":"clearHistoryRebuildsSystemPromptAndDropsPendingSkillContext","q":"清空对话后系统提示词会重建并移除待注入的技能内容吗？"}
 {"path":"src/test/java/com/lyhn/wraith/agent/AgentContextStateTest.java","test":"degradesToSkeletonFrameWhenTurnActive","q":"Agent 正在执行回合时请求上下文快照会返回哪些简化信息？"}
+{"path":"src/test/java/com/lyhn/wraith/agent/AgentLspDiagnosticsTest.java","test":"injectsPostEditDiagnosticsBeforeNextLlmCall","q":"编辑代码引发的 LSP 诊断会在下次请求模型前注入吗？"}
