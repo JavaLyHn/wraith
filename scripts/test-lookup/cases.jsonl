@@ -33,3 +33,4 @@
 {"path":"src/test/java/com/lyhn/wraith/automation/NextRunTest.java","test":"dailyWithinGraceReturnsToday_elsePushesTomorrow","q":"每日任务错过预定时间后如何根据宽限期决定今天补跑还是明天执行？"}
 {"path":"src/test/java/com/lyhn/wraith/automation/RequestInboxTest.java","test":"corruptFileSiblingIsSkippedWithoutAborting","q":"自动化请求目录中有损坏文件会阻止其他有效请求被处理吗？"}
 {"path":"src/test/java/com/lyhn/wraith/automation/ScheduledRunRendererTest.java","test":"askTimesOutRejects","q":"定时任务等待人工审批超时后会自动拒绝工具调用吗？"}
+{"path":"src/test/java/com/lyhn/wraith/automation/SchedulerTest.java","test":"disabledTaskSkipped","q":"定时任务已到执行时间但处于停用状态还会被调度吗？"}
