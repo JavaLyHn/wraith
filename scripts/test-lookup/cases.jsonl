@@ -17,3 +17,4 @@
 {"path":"src/test/java/com/lyhn/wraith/agent/PlanProgressWiringTest.java","test":"LLM抛出异常时_stepCompleted记录false且planFinished恰好调用一次","q":"计划执行遇到模型异常时怎样标记步骤失败并确保只结束一次？"}
 {"path":"src/test/java/com/lyhn/wraith/agent/PricingReloadTest.java","test":"reloadMakesNewPricingEffectiveInTheSameSession","q":"修改模型价格后当前会话能否立即按新费率计费？"}
 {"path":"src/test/java/com/lyhn/wraith/agent/SubAgentReviewStreamTest.java","test":"reviewForwardsDeltasToExtraListener","q":"子智能体审查时如何将增量文本转发给额外的流式监听器？"}
+{"path":"src/test/java/com/lyhn/wraith/agent/SubAgentTest.java","test":"shouldOnlyEnableToolsForWorker","q":"团队模式是否只有执行者可以调用工具？"}
