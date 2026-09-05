@@ -40,3 +40,4 @@
 {"path":"src/test/java/com/lyhn/wraith/automation/delivery/QqDeliveryAdapterApprovalFlushTest.java","test":"flush_mixedItems_sendsKeyboardPlusCoalesced","q":"QQ 补发队列同时有审批卡和普通结果时如何保留审批按钮并合并正文？"}
 {"path":"src/test/java/com/lyhn/wraith/automation/delivery/QqDeliveryAdapterTest.java","test":"flush_sendFailure_reEnqueuesItems_returnsZero","q":"QQ 待发结果补送失败后消息会重新入队吗？"}
 {"path":"src/test/java/com/lyhn/wraith/automation/delivery/QqPendingClearCoordinatorTest.java","test":"appliesLocallyWhenNobodyConsumes","q":"没有守护进程消费清理请求时桌面如何在本地清空 QQ 待发结果？"}
+{"path":"src/test/java/com/lyhn/wraith/automation/delivery/QqPendingStoreTest.java","test":"clearResultsKeepsApprovalItems","q":"清空 QQ 待发任务结果会连尚未处理的审批卡一起删掉吗？"}
