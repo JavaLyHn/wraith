@@ -38,3 +38,4 @@
 {"path":"src/test/java/com/lyhn/wraith/automation/delivery/DesktopDeliveryAdapterTest.java","test":"deliver_nullSessionId_fallsBackToMostRecentRunForTask","q":"桌面投递缺少会话编号时怎样定位同一任务最近一次运行？"}
 {"path":"src/test/java/com/lyhn/wraith/automation/delivery/FeishuDeliveryAdapterTest.java","test":"deliverSendsFormattedResultToOwnerImmediately","q":"飞书如何将定时任务结果格式化后立即发送给任务所有者？"}
 {"path":"src/test/java/com/lyhn/wraith/automation/delivery/QqDeliveryAdapterApprovalFlushTest.java","test":"flush_mixedItems_sendsKeyboardPlusCoalesced","q":"QQ 补发队列同时有审批卡和普通结果时如何保留审批按钮并合并正文？"}
+{"path":"src/test/java/com/lyhn/wraith/automation/delivery/QqDeliveryAdapterTest.java","test":"flush_sendFailure_reEnqueuesItems_returnsZero","q":"QQ 待发结果补送失败后消息会重新入队吗？"}
