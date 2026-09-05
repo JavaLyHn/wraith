@@ -3,3 +3,4 @@
 {"path":"src/test/java/com/lyhn/wraith/agent/AgentContextStateTest.java","test":"degradesToSkeletonFrameWhenTurnActive","q":"Agent 正在执行回合时请求上下文快照会返回哪些简化信息？"}
 {"path":"src/test/java/com/lyhn/wraith/agent/AgentLspDiagnosticsTest.java","test":"injectsPostEditDiagnosticsBeforeNextLlmCall","q":"编辑代码引发的 LSP 诊断会在下次请求模型前注入吗？"}
 {"path":"src/test/java/com/lyhn/wraith/agent/AgentMemoryHintTest.java","test":"explicitChromeRememberRequestStoresSitePreferenceInLongTermMemory","q":"明确要求记住用 Chrome 打开某个网站时偏好会存进长期记忆吗？"}
+{"path":"src/test/java/com/lyhn/wraith/agent/AgentMessageTest.java","test":"shouldCreateFeedbackMessage","q":"多智能体审查反馈消息如何标明发送角色和具体问题？"}
