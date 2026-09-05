@@ -9,3 +9,4 @@
 {"path":"src/test/java/com/lyhn/wraith/agent/AgentReasoningHistoryTest.java","test":"keepsReasoningContentOnFinalAssistantMessageAcrossTurns","q":"跨轮对话会保留助手最终消息里的推理内容吗？"}
 {"path":"src/test/java/com/lyhn/wraith/agent/AgentRoleTest.java","test":"shouldHaveCorrectDisplayNames","q":"团队模式下规划者、执行者和检查者的中文显示名如何对应角色？"}
 {"path":"src/test/java/com/lyhn/wraith/agent/AgentStreamRendererTest.java","test":"longReasoningWithoutLineBreakMustStillBeFlushed","q":"模型连续输出很长的推理却不换行时终端如何及时刷新？"}
+{"path":"src/test/java/com/lyhn/wraith/agent/AgentToolCardEmitTest.java","test":"hitlDeniedExecuteCommandEmitsFailResult","q":"用户拒绝执行命令后工具卡片是否显示调用失败？"}
