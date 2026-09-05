@@ -11,3 +11,4 @@
 {"path":"src/test/java/com/lyhn/wraith/agent/AgentStreamRendererTest.java","test":"longReasoningWithoutLineBreakMustStillBeFlushed","q":"模型连续输出很长的推理却不换行时终端如何及时刷新？"}
 {"path":"src/test/java/com/lyhn/wraith/agent/AgentToolCardEmitTest.java","test":"hitlDeniedExecuteCommandEmitsFailResult","q":"用户拒绝执行命令后工具卡片是否显示调用失败？"}
 {"path":"src/test/java/com/lyhn/wraith/agent/AgentWebSearchDecisionTest.java","test":"doesNotRunWebSearchBeforeModelToolCallForCurrentReadme","q":"询问当前项目的 README 时会在模型选择工具前自动联网吗？"}
+{"path":"src/test/java/com/lyhn/wraith/agent/ConversationDigestTest.java","test":"longContent_truncation_neverSplitsSurrogatePair","q":"对话摘要截断超长内容时怎样避免切断表情符号的代理对？"}
