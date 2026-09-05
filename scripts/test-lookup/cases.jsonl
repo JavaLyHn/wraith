@@ -4,3 +4,4 @@
 {"path":"src/test/java/com/lyhn/wraith/agent/AgentLspDiagnosticsTest.java","test":"injectsPostEditDiagnosticsBeforeNextLlmCall","q":"编辑代码引发的 LSP 诊断会在下次请求模型前注入吗？"}
 {"path":"src/test/java/com/lyhn/wraith/agent/AgentMemoryHintTest.java","test":"explicitChromeRememberRequestStoresSitePreferenceInLongTermMemory","q":"明确要求记住用 Chrome 打开某个网站时偏好会存进长期记忆吗？"}
 {"path":"src/test/java/com/lyhn/wraith/agent/AgentMessageTest.java","test":"shouldCreateFeedbackMessage","q":"多智能体审查反馈消息如何标明发送角色和具体问题？"}
+{"path":"src/test/java/com/lyhn/wraith/agent/AgentOrchestratorContextInjectionTest.java","test":"buildStepContext_goalSurvivesAlongsideDependencyResults","q":"团队执行步骤收到依赖任务结果时还能看到原始总目标吗？"}
