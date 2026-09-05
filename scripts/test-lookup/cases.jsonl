@@ -1,1 +1,2 @@
 {"path":"src/test/java/com/lyhn/wraith/agent/AgentBudgetTest.java","test":"stagnationTakesPrecedenceOverTokenBudget","q":"Agent 重复调用工具且同时超出令牌预算时优先报告哪种退出原因？"}
+{"path":"src/test/java/com/lyhn/wraith/agent/AgentClearHistoryTest.java","test":"clearHistoryRebuildsSystemPromptAndDropsPendingSkillContext","q":"清空对话后系统提示词会重建并移除待注入的技能内容吗？"}
