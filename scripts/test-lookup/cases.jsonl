@@ -25,3 +25,4 @@
 {"path":"src/test/java/com/lyhn/wraith/automation/AskSurfaceResolutionTest.java","test":"askTimeout_evictsEntryFromPendingApprovals","q":"定时任务审批请求超时后还会残留在待审批列表中吗？"}
 {"path":"src/test/java/com/lyhn/wraith/automation/AskSurfaceRunMarkingTest.java","test":"surface_marksRunWaitingApproval_withApprovalIdAndTool","q":"自动化任务等待批准时如何关联本次运行的审批编号和工具名？"}
 {"path":"src/test/java/com/lyhn/wraith/automation/AutomationDefaultDirTest.java","test":"blankPropertyAlsoFallsBack","q":"自动化目录的系统属性留空时会回退到哪个默认位置？"}
+{"path":"src/test/java/com/lyhn/wraith/automation/AutomationRunnerTest.java","test":"turnEngineContractRunReturnsResult","q":"自动化回合引擎执行成功后怎样返回运行状态和回答正文？"}
