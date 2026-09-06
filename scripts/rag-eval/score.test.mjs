@@ -1,6 +1,16 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { rankOf } from './score.mjs'
+import { rankOf, summarize } from './score.mjs'
+
+test('Top-K 放大后第 11 名仍在 MRR@10 和 R@10 以外', () => {
+  const rows = [1, 3, 5, 10, 11, null].map(rank => ({ rank }))
+  const scores = summarize(rows)
+  assert.equal(scores.n, 6)
+  assert.deepEqual([scores.R1, scores.R3, scores.R5, scores.R10], [100 / 6, 200 / 6, 50, 400 / 6])
+  assert.equal(scores.MRR, (1 + 1 / 3 + 1 / 5 + 1 / 10) / 6)
+  assert.equal(scores.misses, 2)
+  assert.throws(() => summarize([]), /空/)
+})
 
 test('Windows 索引路径匹配仓库相对路径，跳过同文件的错误方法', () => {
   const target = { path: 'plan/ExecutionPlan.java', name: 'getReadyTasks' }

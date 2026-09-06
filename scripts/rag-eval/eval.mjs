@@ -19,7 +19,7 @@
 import { spawn } from 'node:child_process'
 import { createCaller } from './rpc.mjs'
 import fs from 'node:fs'
-import { rankOf } from './score.mjs'
+import { rankOf, rr10 as rr, summarize } from './score.mjs'
 import { parseQueries } from './queries.mjs'
 import crypto from 'node:crypto'
 
@@ -33,7 +33,11 @@ if (!jar || !qsPath) {
 const flag = (n, d) => { const i = args.indexOf(n); return i >= 0 && args[i + 1] ? args[i + 1] : d }
 const outPath = flag('--out', null)
 const basePath = flag('--baseline', null)
-const topK = Number(flag('--topk', '10'))
+const topK = args.includes('--topk') ? Number(flag('--topk', NaN)) : 10
+if (!Number.isInteger(topK) || topK < 10 || topK > 2147483647) {
+  console.error('--topk 需要至少为 10 的整数，才能计算 R@10 和 MRR@10')
+  process.exit(64)
+}
 const timeoutMs = (Number(process.env.WRAITH_EVAL_TIMEOUT) || 600) * 1000
 
 const raw = fs.readFileSync(qsPath, 'utf8')
@@ -53,9 +57,6 @@ child.stderr.on('data', () => {})   // JVM 的 native-access 警告等，与评�
 
 const call = createCaller(child, timeoutMs)
 
-const rr = (r) => (r == null ? 0 : 1 / r)
-const pct = (n, d) => (100 * n) / d
-
 async function main() {
   await call('session.start')
 
@@ -72,13 +73,8 @@ async function main() {
   await call('shutdown')
   child.stdin.end()
 
-  const n = rows.length
-  const rec = (k) => rows.filter((x) => x.rank != null && x.rank <= k).length
-  const metrics = {
-    n, R1: pct(rec(1), n), R3: pct(rec(3), n), R5: pct(rec(5), n), R10: pct(rec(10), n),
-    MRR: rows.reduce((a, x) => a + rr(x.rank), 0) / n,
-    misses: rows.filter((x) => x.rank == null).length,
-  }
+  const metrics = summarize(rows)
+  const n = metrics.n
 
   console.log(`查询集 ${qsPath}  md5=${qsMd5}  n=${n}  topK=${topK}`)
   console.log('')

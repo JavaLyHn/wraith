@@ -6,6 +6,15 @@ import { createCaller } from './rpc.mjs'
 
 const file = name => fileURLToPath(new URL(name, import.meta.url))
 
+test('Top-K 不足十条或不是正整数时应在启动 Java 之前拒绝', () => {
+  for (const value of ['5', 'NaN', '11.5']) {
+    const proc = spawnSync(process.execPath, [file('eval.mjs'), file('missing.jar'), file('queryset.json'), '--topk', value],
+      { encoding: 'utf8', timeout: 5000 })
+    assert.equal(proc.status, 64, proc.stderr)
+    assert.match(proc.stderr, /topk.*10/)
+  }
+})
+
 test('JVM 启动失败时立即报告进程错误，不把它误判成 RPC 超时', () => {
   const proc = spawnSync(process.execPath, [file('eval.mjs'), file('missing.jar'), file('queryset.json')], {
     encoding: 'utf8', timeout: 5000, env: { ...process.env, WRAITH_EVAL_TIMEOUT: '2' }

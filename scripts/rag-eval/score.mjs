@@ -1,5 +1,19 @@
 const normalizePath = value => String(value ?? '').replaceAll('\\', '/').toLowerCase()
 
+export const rr10 = rank => rank > 0 && rank <= 10 ? 1 / rank : 0
+
+export function summarize(rows) {
+  const n = rows.length
+  if (!n) throw new Error('评测结果为空')
+  const hits = k => rows.filter(x => x.rank != null && x.rank <= k).length
+  const rate = k => 100 * hits(k) / n
+  return {
+    n, R1: rate(1), R3: rate(3), R5: rate(5), R10: rate(10),
+    MRR: rows.reduce((sum, x) => sum + rr10(x.rank), 0) / n,
+    misses: n - hits(10)
+  }
+}
+
 /** 正确答案在结果列表里的位置(1-based)；不在则 null。 */
 export function rankOf(results, tgt) {
   const path = normalizePath(tgt.path)
