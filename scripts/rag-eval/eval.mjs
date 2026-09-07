@@ -14,7 +14,7 @@
 // 只读：rag.search 不写索引、不写 config。
 //
 // 协议(实证自 AppServer.java)：newline-delimited JSON-RPC over stdio。
-//   session.start → rag.search{query,topK} × N → shutdown
+//   session.start → rag.status → rag.search{query,topK} × N → shutdown
 
 import { spawn } from 'node:child_process'
 import { createCaller } from './rpc.mjs'
@@ -59,6 +59,11 @@ const call = createCaller(child, timeoutMs)
 
 async function main() {
   await call('session.start')
+  const index = await call('rag.status')
+  if (index?.error) throw new Error(`rag.status 失败 ${index.error}`)
+  if (!index?.indexed || !(index.chunkCount > 0)) {
+    throw new Error('当前工作区的索引为空，请先在同一工作区运行 /index')
+  }
 
   const rows = []
   for (const q of QS) {
@@ -67,7 +72,8 @@ async function main() {
       // 索引没建 / 维度不一致 都会走到这里 —— 必须显式失败，不能当成「0 分」混进指标
       throw new Error(`rag.search 失败(${q.q}): ${r.error}`)
     }
-    const results = Array.isArray(r.results) ? r.results : []
+    if (!Array.isArray(r?.results)) throw new Error(`rag.search 返回缺少 results 数组（${q.q}）`)
+    const results = r.results
     rows.push({ q: q.q, group: q.group ?? '', rank: rankOf(results, q), returned: results.length })
   }
   await call('shutdown')
@@ -106,10 +112,10 @@ async function main() {
   }
 
   if (outPath) {
-    fs.writeFileSync(outPath, JSON.stringify({ querysetPath: qsPath, querysetMd5: qsMd5, topK, metrics, rows }, null, 1))
+    fs.writeFileSync(outPath, JSON.stringify({ querysetPath: qsPath, querysetMd5: qsMd5, topK, index, metrics, rows }, null, 1))
     console.log(`\n已写 ${outPath}`)
   }
   child.kill()
 }
 
-main().catch((e) => { console.error('评测失败:', e.message); child.kill(); process.exit(1) })
+main().catch((e) => { console.error('评测失败:', e.message); child.kill(); process.exitCode = 1 })

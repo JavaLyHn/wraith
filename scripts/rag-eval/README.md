@@ -17,7 +17,9 @@ scripts/rag-eval/run-eval.sh --vs-baseline     # 改动之后:逐条对比
 
 1. `target/wraith-1.0-SNAPSHOT.jar` 存在。
 2. embedding 后端可用（走 `~/.wraith/config.json`；本机 ollama 或云端都行）。
-3. **当前仓库已建过索引**，且索引的模型与当前配置一致。不一致时 `rag.search` 会抛维度错误，脚本直接失败 —— 那种情况下的分数没有意义，报出来比给个假分数好。
+3. **当前仓库已建过索引**，且索引的模型与当前配置一致。脚本会先调用 `rag.status`，遇到空索引或读取失败会在请求 embedding 前退出。索引信息随结果写入 `index` 字段，方便核对模型、维度和索引范围。更换同维度的模型后也请重建索引。
+
+运行 `node --test scripts/rag-eval/app-server.test.mjs` 前把环境变量 `WRAITH_EVAL_TEST_JAR` 设为打包得到的 JAR 路径，即可在临时工作区验证空索引处理。未指定时跳过该集成测试。
 
 ### 隔离（只读，但想完全不碰真实环境时）
 
