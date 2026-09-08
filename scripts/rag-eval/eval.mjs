@@ -19,7 +19,8 @@
 import { spawn } from 'node:child_process'
 import { createCaller } from './rpc.mjs'
 import fs from 'node:fs'
-import { rankOf, rr10 as rr, summarize } from './score.mjs'
+import { rankOf, summarize } from './score.mjs'
+import { compare } from './baseline.mjs'
 import { parseQueries } from './queries.mjs'
 import crypto from 'node:crypto'
 
@@ -74,7 +75,8 @@ async function main() {
     }
     if (!Array.isArray(r?.results)) throw new Error(`rag.search 返回缺少 results 数组（${q.q}）`)
     const results = r.results
-    rows.push({ q: q.q, group: q.group ?? '', rank: rankOf(results, q), returned: results.length })
+    rows.push({ q: q.q, path: q.path, name: q.name, method: q.method,
+      group: q.group ?? '', rank: rankOf(results, q), returned: results.length })
   }
   await call('shutdown')
   child.stdin.end()
@@ -90,29 +92,23 @@ async function main() {
   console.log('-'.repeat(56))
   console.log(`R@1 ${metrics.R1.toFixed(1)}%  R@3 ${metrics.R3.toFixed(1)}%  R@5 ${metrics.R5.toFixed(1)}%  R@10 ${metrics.R10.toFixed(1)}%  MRR@10 ${metrics.MRR.toFixed(4)}  未命中 ${metrics.misses}/${n}`)
 
+  const report = { querysetPath: qsPath, querysetMd5: qsMd5, topK, index, metrics, rows }
   if (basePath) {
     const prev = JSON.parse(fs.readFileSync(basePath, 'utf8'))
-    const byQ = new Map(prev.rows.map((x) => [x.q, x.rank]))
-    let better = 0, worse = 0, same = 0, unknown = 0
-    const deltas = []
-    for (const x of rows) {
-      if (!byQ.has(x.q)) { unknown++; continue }   // 新加的题:基线里没有,不参与好/差
-      const b = byQ.get(x.q)
-      if (rr(x.rank) > rr(b)) { better++; deltas.push(['↑', x.q, b, x.rank]) }
-      else if (rr(x.rank) < rr(b)) { worse++; deltas.push(['↓', x.q, b, x.rank]) }
-      else same++
-    }
+    const { better, worse, same, unknown, deltas, total } = compare(prev, report)
     console.log('')
-    console.log(`对比基线 ${basePath}:  好 ${better} / 差 ${worse} / 不变 ${same}` + (unknown ? ` / 基线里没有的新题 ${unknown}` : ''))
-    console.log(`  MRR ${prev.metrics.MRR.toFixed(4)} → ${metrics.MRR.toFixed(4)}  (${((metrics.MRR / prev.metrics.MRR - 1) * 100).toFixed(1)}%)`)
-    if (prev.querysetMd5 !== qsMd5) {
-      console.log(`  ⚠ 查询集变了(基线 md5 ${prev.querysetMd5?.slice(0, 8)} → 现在 ${qsMd5.slice(0, 8)})——跨查询集比总分是没有意义的，只看逐条升降`)
+    console.log(`对比基线 ${basePath}:  好 ${better} / 差 ${worse} / 不变 ${same} / 不可比较 ${unknown}`)
+    if (total) {
+      const relative = total.relative == null ? '' : ` (${total.relative.toFixed(1)}%)`
+      console.log(`  MRR@10 ${total.before.toFixed(4)} → ${total.after.toFixed(4)}${relative}`)
+    } else {
+      console.log('  查询集、已知答案或 topK 不一致，跳过总分对比。')
     }
     for (const [d, q, b, a] of deltas) console.log(`  ${d} ${q.slice(0, 40).padEnd(42)} ${b ?? '-'} → ${a ?? '-'}`)
   }
 
   if (outPath) {
-    fs.writeFileSync(outPath, JSON.stringify({ querysetPath: qsPath, querysetMd5: qsMd5, topK, index, metrics, rows }, null, 1))
+    fs.writeFileSync(outPath, JSON.stringify(report, null, 1))
     console.log(`\n已写 ${outPath}`)
   }
   child.kill()
