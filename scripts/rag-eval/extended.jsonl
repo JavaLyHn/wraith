@@ -1,0 +1,3 @@
+{"group":"任务编排","q":"计划执行到一半，怎样列出此刻能启动的所有步骤？","path":"plan/ExecutionPlan.java","method":"getExecutableTasks()"}
+{"group":"任务编排","q":"依赖的任务被跳过后，为什么下游任务仍不能运行？","path":"plan/Task.java","method":"isExecutable(Map<String, Task>)"}
+{"group":"任务编排","q":"如何把任务依赖图分成一批批可并行执行的步骤？","path":"plan/ExecutionPlan.java","method":"getExecutionBatches()"}

@@ -67,6 +67,8 @@ WRAITH_EVAL_RAGDIR=/tmp/eval-rag   scripts/rag-eval/run-eval.sh   # 只换索引
 
 方法题可使用独立的 `.jsonl` 文件，一行一题，必填 `group`、`q`、`path` 和 `method`。空行会跳过，重复问题和不完整的条目会在启动 JVM 前报错。
 
+`extended.jsonl` 使用相对 `src/main/java/com/lyhn/wraith/` 的路径。用 `mvn test -Dtest=RagEvalTargetsTest -DskipTests=false` 检查目标是否还在。测试使用真实 `CodeChunker`，每个目标必须恰好对应一个方法块。它不能证明检索会命中目标。
+
 用 Node.js 18+ 执行 `node --test scripts/rag-eval/score.test.mjs scripts/rag-eval/queries.test.mjs` 可离线检查评测规则。
 
 ### 加题的规矩
