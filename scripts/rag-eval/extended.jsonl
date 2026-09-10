@@ -1,3 +1,6 @@
 {"group":"任务编排","q":"计划执行到一半，怎样列出此刻能启动的所有步骤？","path":"plan/ExecutionPlan.java","method":"getExecutableTasks()"}
 {"group":"任务编排","q":"依赖的任务被跳过后，为什么下游任务仍不能运行？","path":"plan/Task.java","method":"isExecutable(Map<String, Task>)"}
 {"group":"任务编排","q":"如何把任务依赖图分成一批批可并行执行的步骤？","path":"plan/ExecutionPlan.java","method":"getExecutionBatches()"}
+{"group":"任务编排","q":"重新计算执行次序时，哪里会先清空旧顺序再遍历全部任务？","path":"plan/ExecutionPlan.java","method":"computeExecutionOrder()"}
+{"group":"任务编排","q":"如果 A 依赖 B 且 B 又依赖 A，递归时怎么发现依赖环？","path":"plan/ExecutionPlan.java","method":"topologicalSort(Task, Set<String>, Set<String>)"}
+{"group":"任务编排","q":"读取计划执行顺序时，什么情况下会触发一次懒计算？","path":"plan/ExecutionPlan.java","method":"getExecutionOrder()"}
