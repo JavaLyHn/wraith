@@ -84,3 +84,4 @@
 {"path":"src/test/java/com/lyhn/wraith/config/ConfigPathDisplayTest.java","test":"windowsUsesUserProfile","q":"Windows 配置目录提示为什么用用户目录环境变量而不用波浪号？"}
 {"path":"src/test/java/com/lyhn/wraith/config/DefaultProviderInitialValueTest.java","test":"freshConfigHasNoPresetDefault","q":"全新安装还没配置模型时默认供应商字段是否为空？"}
 {"path":"src/test/java/com/lyhn/wraith/config/ProviderConfigLabelTest.java","test":"oldConfigWithoutLabelDeserializesToNull","q":"旧版模型供应商配置没有显示标签时反序列化会得到什么值？"}
+{"path":"src/test/java/com/lyhn/wraith/config/ProviderNamesTest.java","test":"claudeNormalizationIsCaseInsensitive","q":"配置中不同大小写的 Claude 别名都会归一为 Anthropic 吗？"}
