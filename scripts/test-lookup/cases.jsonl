@@ -60,3 +60,4 @@
 {"path":"src/test/java/com/lyhn/wraith/cli/MainInitializeResultTest.java","test":"appContainerReportsItsOwnKind","q":"Windows 后端初始化时如何向前端报告正在使用的应用容器沙箱？"}
 {"path":"src/test/java/com/lyhn/wraith/cli/MainInputNormalizationTest.java","test":"suggestionTailReturnsNewestHistoryMatchRemainder","q":"终端输入前缀匹配多条历史命令时会提示最近一条的剩余内容吗？"}
 {"path":"src/test/java/com/lyhn/wraith/cli/MainMouseToggleTest.java","test":"caseAndWhitespaceInsensitive","q":"终端鼠标开关写成带空格的大写 OFF 还能正确关闭吗？"}
+{"path":"src/test/java/com/lyhn/wraith/cli/MainPlanAgentFactoryTest.java","test":"planModeReusesReactToolRegistryAndMemoryManager","q":"计划模式会和普通对话共用工具注册表及记忆管理器吗？"}
