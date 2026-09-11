@@ -49,3 +49,4 @@
 {"path":"src/test/java/com/lyhn/wraith/browser/BrowserSessionTest.java","test":"switchToSharedResetsNavigationAndTabs","q":"切换到共享浏览器时会清空之前的导航记录和标签页状态吗？"}
 {"path":"src/test/java/com/lyhn/wraith/browser/SensitivePagePolicyTest.java","test":"matchesDefaultRepoSettingsRule","q":"GitHub 仓库的设置页面是否默认列为浏览器敏感页面？"}
 {"path":"src/test/java/com/lyhn/wraith/cli/AppServerNoModelBootstrapTest.java","test":"配完provider后就地热装_不必重启后端","q":"桌面后端无模型启动后，首次配置供应商会立即切换当前模型吗？"}
+{"path":"src/test/java/com/lyhn/wraith/cli/CliCommandParserArchiveTest.java","test":"archiveWithTitleCarriesRemainderAsPayload","q":"归档命令后附带的中文标题会被解析成归档参数吗？"}
