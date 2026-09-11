@@ -89,3 +89,4 @@
 {"path":"src/test/java/com/lyhn/wraith/config/ProviderResolverTest.java","test":"envCandidateWithoutResolvableEndpointIsBlocked","q":"环境里只有自定义模型密钥却找不到服务端点时为何不列为候选？"}
 {"path":"src/test/java/com/lyhn/wraith/config/WraithConfigFeishuTest.java","test":"gatewayConfigWithoutFeishuHasNullFeishu","q":"网关尚未配置飞书时，默认飞书通道字段是否为空？"}
 {"path":"src/test/java/com/lyhn/wraith/config/WraithConfigGatewayTest.java","test":"deserializesGatewayQqSection","q":"网关加载 QQ 配置时能否正确读取应用编号、绑定用户和工作区？"}
+{"path":"src/test/java/com/lyhn/wraith/config/WraithConfigRagTest.java","test":"missingSectionMeansNoFiltering","q":"没有配置 RAG 过滤规则时索引会默认排除测试和文档吗？"}
