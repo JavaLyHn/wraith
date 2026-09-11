@@ -292,3 +292,6 @@
 {"group":"终端交互","q":"同时设置了 JVM 属性和 WRAITH_HISTORY_FILE 时，输入历史最终保存在哪？","path":"cli/Main.java","method":"resolveHistoryFile(Path)"}
 {"group":"终端交互","q":"我给历史文件配置的是一个目录，哪里会自动在目录下补上默认文件名？","path":"cli/Main.java","method":"normalizeHistoryFile(Path)"}
 {"group":"终端交互","q":"执行清空输入历史的命令时，哪段代码调用 JLine 清理记录并处理读写异常？","path":"cli/Main.java","method":"clearLineReaderHistory(LineReader)"}
+{"group":"终端交互","q":"输入大写的斜杠命令前缀时，菜单怎么找出对应的小写候选项？","path":"cli/Main.java","method":"filterSlashCommands(String)"}
+{"group":"终端交互","q":"命令提示里有尖括号占位符时，哪里判断用户还需要填写参数？","path":"cli/Main.java","method":"slashCommandNeedsParameters(SlashCommandHint)"}
+{"group":"终端交互","q":"从菜单直接执行命令前，方括号里的可选参数说明是怎么去掉的？","path":"cli/Main.java","method":"slashCommandExecutableForm(SlashCommandHint)"}
