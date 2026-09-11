@@ -64,3 +64,4 @@
 {"path":"src/test/java/com/lyhn/wraith/cli/MainReplayConversationTest.java","test":"skipsSystemAndToolMessages","q":"恢复会话时终端如何避免把系统提示和工具消息重新打印出来？"}
 {"path":"src/test/java/com/lyhn/wraith/cli/MainSandboxStateTest.java","test":"allFieldsPresent","q":"命令沙箱不可用时后端是否会把降级原因返回桌面端？"}
 {"path":"src/test/java/com/lyhn/wraith/cli/MainTruncateAtUserOrdinalTest.java","test":"firstOrdinalKeepsOnlySystem","q":"对话回退到第一次用户输入之前时是否只保留系统消息？"}
+{"path":"src/test/java/com/lyhn/wraith/cli/NoSnapshotFlagTest.java","test":"flagIsRemovedSoSubcommandsStillParse","q":"启动时指定关闭快照参数后终端诊断子命令还能正常解析吗？"}
