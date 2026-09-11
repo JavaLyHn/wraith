@@ -71,3 +71,4 @@
 {"path":"src/test/java/com/lyhn/wraith/cli/ProjectMemoryInitializerTest.java","test":"doesNotOverwriteExistingFileWithoutForce","q":"初始化项目记忆时怎样保证不覆盖已有的 WRAITH.md？"}
 {"path":"src/test/java/com/lyhn/wraith/cli/ProviderDefaultSelfHealTest.java","test":"clearsDefaultWhenNothingLeft","q":"移除最后一个可用模型供应商时会清空默认供应商吗？"}
 {"path":"src/test/java/com/lyhn/wraith/cli/ProviderDefaultSelfHealWiringTest.java","test":"configRemoveProvider删掉当前default后defaultProvider落到下一个有key的_不是保持不变也不是指向已删除的id","q":"通过配置接口删除默认供应商后会切换到下一个已配密钥的供应商吗？"}
+{"path":"src/test/java/com/lyhn/wraith/cli/ProviderProbeTimeoutTest.java","test":"timesOutWithAHumanMessage","q":"模型供应商连接测试超时时用户会看到什么错误提示？"}
