@@ -45,3 +45,4 @@
 {"path":"src/test/java/com/lyhn/wraith/automation/delivery/WeixinDeliveryAdapterTest.java","test":"ownerContextTokenEmpty_sinkNotCalled","q":"未获取到微信用户的上下文令牌时还会尝试推送定时结果吗？"}
 {"path":"src/test/java/com/lyhn/wraith/browser/BrowserConnectHelpTest.java","test":"httpErrorDoesNotClaimPortIsMissing","q":"Chrome 调试端口返回 HTTP 404 时为何不能提示端口未开启？"}
 {"path":"src/test/java/com/lyhn/wraith/browser/BrowserConnectivityCheckTest.java","test":"probeSucceedsWhenJsonVersionResponds","q":"如何通过 Chrome 调试端口的版本接口判断浏览器是否连通？"}
+{"path":"src/test/java/com/lyhn/wraith/browser/BrowserGuardTest.java","test":"closePageBlocksNonAgentTabInSharedMode","q":"共享浏览器模式下为什么不能关闭用户自己打开的标签页？"}
