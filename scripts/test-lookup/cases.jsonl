@@ -66,3 +66,4 @@
 {"path":"src/test/java/com/lyhn/wraith/cli/MainTruncateAtUserOrdinalTest.java","test":"firstOrdinalKeepsOnlySystem","q":"对话回退到第一次用户输入之前时是否只保留系统消息？"}
 {"path":"src/test/java/com/lyhn/wraith/cli/NoSnapshotFlagTest.java","test":"flagIsRemovedSoSubcommandsStillParse","q":"启动时指定关闭快照参数后终端诊断子命令还能正常解析吗？"}
 {"path":"src/test/java/com/lyhn/wraith/cli/PlanReviewInputParserTest.java","test":"normalTextMeansSupplement","q":"计划审阅的文本输入框收到普通文字时会当成补充要求吗？"}
+{"path":"src/test/java/com/lyhn/wraith/cli/PricingConfigCommandTest.java","test":"zeroMatchWarnsButStillWrites","q":"自定义计价前缀没有命中已配置模型时会警告并保存吗？"}
