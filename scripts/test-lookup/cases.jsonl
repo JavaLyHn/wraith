@@ -52,3 +52,4 @@
 {"path":"src/test/java/com/lyhn/wraith/cli/CliCommandParserArchiveTest.java","test":"archiveWithTitleCarriesRemainderAsPayload","q":"归档命令后附带的中文标题会被解析成归档参数吗？"}
 {"path":"src/test/java/com/lyhn/wraith/cli/CliCommandParserTest.java","test":"redactsApiKeyInSubmittedInput","q":"终端回显配置命令时怎样隐藏用户刚输入的 API 密钥？"}
 {"path":"src/test/java/com/lyhn/wraith/cli/EmbedProbeTimeoutTest.java","test":"defaultIsSixtySecondsAndLongerThanTheLlmProbe","q":"为什么嵌入模型连接探测默认等六十秒，比语言模型探测更久？"}
+{"path":"src/test/java/com/lyhn/wraith/cli/LocalPathMentionExpanderTest.java","test":"refusesPathOutsideProjectRoot","q":"输入框引用项目根目录之外的文件时还会展开文件内容吗？"}
