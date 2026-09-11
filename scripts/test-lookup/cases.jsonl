@@ -55,3 +55,4 @@
 {"path":"src/test/java/com/lyhn/wraith/cli/LocalPathMentionExpanderTest.java","test":"refusesPathOutsideProjectRoot","q":"输入框引用项目根目录之外的文件时还会展开文件内容吗？"}
 {"path":"src/test/java/com/lyhn/wraith/cli/MainAppServerCommandTest.java","test":"recognizesAppServerSubcommand","q":"启动参数在 app-server 后附带额外选项时还能识别桌面后端模式吗？"}
 {"path":"src/test/java/com/lyhn/wraith/cli/MainAppServerSandboxTest.java","test":"propertyOtherValueStaysOff","q":"桌面后端沙箱网络开关填入无效值时会默认关闭联网吗？"}
+{"path":"src/test/java/com/lyhn/wraith/cli/MainBrowserCommandTest.java","test":"browserConnectDefaultUsesAutoConnectWithoutLegacyProbe","q":"浏览器连接命令不指定端口时会跳过旧探测直接自动连接吗？"}
