@@ -80,3 +80,4 @@
 {"path":"src/test/java/com/lyhn/wraith/cli/WindowsLauncherScriptTest.java","test":"batchScriptSurvivesGbkLexing","q":"Windows 启动脚本在 GBK 码页下解析时会不会吞掉换行？"}
 {"path":"src/test/java/com/lyhn/wraith/cli/WraithCompleterTest.java","test":"modelCompletionIncludesEnvDiscoveredProviders","q":"只用环境变量配置的模型供应商会出现在终端补全列表里吗？"}
 {"path":"src/test/java/com/lyhn/wraith/cli/WraithHighlighterTest.java","test":"marksUnclosedImageAngle","q":"终端输入图片路径时忘了闭合尖括号会有高亮提示吗？"}
+{"path":"src/test/java/com/lyhn/wraith/cli/WraithHistoryTest.java","test":"treatsConfiguredDirectoryAsHistoryContainer","q":"输入历史文件配置指向目录时如何确定实际保存路径？"}
