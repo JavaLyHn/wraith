@@ -75,3 +75,4 @@
 {"path":"src/test/java/com/lyhn/wraith/cli/RedactKeyTest.java","test":"redactsKeyWhenPresent","q":"服务端返回的鉴权失败信息包含密钥时如何在展示前脱敏？"}
 {"path":"src/test/java/com/lyhn/wraith/cli/RequireTaskClientTest.java","test":"failureLeavesRefEmptySoRetryWorks","q":"首次获取任务模型客户端失败后为何还能重新配置再试？"}
 {"path":"src/test/java/com/lyhn/wraith/cli/SearchConfigCommandTest.java","test":"searxngRequiresBaseUrl","q":"配置 SearXNG 搜索服务时缺少基础地址会报错吗？"}
+{"path":"src/test/java/com/lyhn/wraith/cli/SkillCommandHandlerTest.java","test":"showRendersFrontmatterAndBody","q":"终端查看某项技能时能否同时看到元数据和完整正文？"}
