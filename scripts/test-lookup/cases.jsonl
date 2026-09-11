@@ -53,3 +53,4 @@
 {"path":"src/test/java/com/lyhn/wraith/cli/CliCommandParserTest.java","test":"redactsApiKeyInSubmittedInput","q":"终端回显配置命令时怎样隐藏用户刚输入的 API 密钥？"}
 {"path":"src/test/java/com/lyhn/wraith/cli/EmbedProbeTimeoutTest.java","test":"defaultIsSixtySecondsAndLongerThanTheLlmProbe","q":"为什么嵌入模型连接探测默认等六十秒，比语言模型探测更久？"}
 {"path":"src/test/java/com/lyhn/wraith/cli/LocalPathMentionExpanderTest.java","test":"refusesPathOutsideProjectRoot","q":"输入框引用项目根目录之外的文件时还会展开文件内容吗？"}
+{"path":"src/test/java/com/lyhn/wraith/cli/MainAppServerCommandTest.java","test":"recognizesAppServerSubcommand","q":"启动参数在 app-server 后附带额外选项时还能识别桌面后端模式吗？"}
