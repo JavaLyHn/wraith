@@ -57,3 +57,4 @@
 {"path":"src/test/java/com/lyhn/wraith/cli/MainAppServerSandboxTest.java","test":"propertyOtherValueStaysOff","q":"桌面后端沙箱网络开关填入无效值时会默认关闭联网吗？"}
 {"path":"src/test/java/com/lyhn/wraith/cli/MainBrowserCommandTest.java","test":"browserConnectDefaultUsesAutoConnectWithoutLegacyProbe","q":"浏览器连接命令不指定端口时会跳过旧探测直接自动连接吗？"}
 {"path":"src/test/java/com/lyhn/wraith/cli/MainGatewayDispatchTest.java","test":"detectsGatewayCommand","q":"命令行传入 gateway bind 时如何识别为网关入口？"}
+{"path":"src/test/java/com/lyhn/wraith/cli/MainInitializeResultTest.java","test":"appContainerReportsItsOwnKind","q":"Windows 后端初始化时如何向前端报告正在使用的应用容器沙箱？"}
