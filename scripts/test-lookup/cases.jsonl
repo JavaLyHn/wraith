@@ -51,3 +51,4 @@
 {"path":"src/test/java/com/lyhn/wraith/cli/AppServerNoModelBootstrapTest.java","test":"配完provider后就地热装_不必重启后端","q":"桌面后端无模型启动后，首次配置供应商会立即切换当前模型吗？"}
 {"path":"src/test/java/com/lyhn/wraith/cli/CliCommandParserArchiveTest.java","test":"archiveWithTitleCarriesRemainderAsPayload","q":"归档命令后附带的中文标题会被解析成归档参数吗？"}
 {"path":"src/test/java/com/lyhn/wraith/cli/CliCommandParserTest.java","test":"redactsApiKeyInSubmittedInput","q":"终端回显配置命令时怎样隐藏用户刚输入的 API 密钥？"}
+{"path":"src/test/java/com/lyhn/wraith/cli/EmbedProbeTimeoutTest.java","test":"defaultIsSixtySecondsAndLongerThanTheLlmProbe","q":"为什么嵌入模型连接探测默认等六十秒，比语言模型探测更久？"}
