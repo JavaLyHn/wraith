@@ -69,3 +69,4 @@
 {"path":"src/test/java/com/lyhn/wraith/cli/PricingConfigCommandTest.java","test":"zeroMatchWarnsButStillWrites","q":"自定义计价前缀没有命中已配置模型时会警告并保存吗？"}
 {"path":"src/test/java/com/lyhn/wraith/cli/PricingRpcTest.java","test":"invalidEntryRejectsWholeBatch","q":"桌面批量设置模型价格时有一条无效会拒绝整个批次吗？"}
 {"path":"src/test/java/com/lyhn/wraith/cli/ProjectMemoryInitializerTest.java","test":"doesNotOverwriteExistingFileWithoutForce","q":"初始化项目记忆时怎样保证不覆盖已有的 WRAITH.md？"}
+{"path":"src/test/java/com/lyhn/wraith/cli/ProviderDefaultSelfHealTest.java","test":"clearsDefaultWhenNothingLeft","q":"移除最后一个可用模型供应商时会清空默认供应商吗？"}
