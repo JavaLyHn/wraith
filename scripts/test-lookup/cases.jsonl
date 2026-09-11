@@ -68,3 +68,4 @@
 {"path":"src/test/java/com/lyhn/wraith/cli/PlanReviewInputParserTest.java","test":"normalTextMeansSupplement","q":"计划审阅的文本输入框收到普通文字时会当成补充要求吗？"}
 {"path":"src/test/java/com/lyhn/wraith/cli/PricingConfigCommandTest.java","test":"zeroMatchWarnsButStillWrites","q":"自定义计价前缀没有命中已配置模型时会警告并保存吗？"}
 {"path":"src/test/java/com/lyhn/wraith/cli/PricingRpcTest.java","test":"invalidEntryRejectsWholeBatch","q":"桌面批量设置模型价格时有一条无效会拒绝整个批次吗？"}
+{"path":"src/test/java/com/lyhn/wraith/cli/ProjectMemoryInitializerTest.java","test":"doesNotOverwriteExistingFileWithoutForce","q":"初始化项目记忆时怎样保证不覆盖已有的 WRAITH.md？"}
