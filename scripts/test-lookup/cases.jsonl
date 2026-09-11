@@ -44,3 +44,4 @@
 {"path":"src/test/java/com/lyhn/wraith/automation/delivery/WecomDeliveryAdapterTest.java","test":"ownerChatIdPresent_sinkReceivesChatIdAndFormattedText","q":"企业微信投递定时结果时如何传递目标会话编号和格式化正文？"}
 {"path":"src/test/java/com/lyhn/wraith/automation/delivery/WeixinDeliveryAdapterTest.java","test":"ownerContextTokenEmpty_sinkNotCalled","q":"未获取到微信用户的上下文令牌时还会尝试推送定时结果吗？"}
 {"path":"src/test/java/com/lyhn/wraith/browser/BrowserConnectHelpTest.java","test":"httpErrorDoesNotClaimPortIsMissing","q":"Chrome 调试端口返回 HTTP 404 时为何不能提示端口未开启？"}
+{"path":"src/test/java/com/lyhn/wraith/browser/BrowserConnectivityCheckTest.java","test":"probeSucceedsWhenJsonVersionResponds","q":"如何通过 Chrome 调试端口的版本接口判断浏览器是否连通？"}
