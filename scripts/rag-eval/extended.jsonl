@@ -4,3 +4,6 @@
 {"group":"任务编排","q":"重新计算执行次序时，哪里会先清空旧顺序再遍历全部任务？","path":"plan/ExecutionPlan.java","method":"computeExecutionOrder()"}
 {"group":"任务编排","q":"如果 A 依赖 B 且 B 又依赖 A，递归时怎么发现依赖环？","path":"plan/ExecutionPlan.java","method":"topologicalSort(Task, Set<String>, Set<String>)"}
 {"group":"任务编排","q":"读取计划执行顺序时，什么情况下会触发一次懒计算？","path":"plan/ExecutionPlan.java","method":"getExecutionOrder()"}
+{"group":"任务编排","q":"总共三个任务，其中一个被跳过，进度条按什么比例计算？","path":"plan/ExecutionPlan.java","method":"getProgress()"}
+{"group":"任务编排","q":"判断整个计划中是否出现过失败任务的代码在哪？","path":"plan/ExecutionPlan.java","method":"hasFailed()"}
+{"group":"任务编排","q":"为什么跳过了一个步骤就不能算所有任务都已完成？","path":"plan/ExecutionPlan.java","method":"isAllCompleted()"}
