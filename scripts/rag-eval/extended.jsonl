@@ -7,3 +7,6 @@
 {"group":"任务编排","q":"总共三个任务，其中一个被跳过，进度条按什么比例计算？","path":"plan/ExecutionPlan.java","method":"getProgress()"}
 {"group":"任务编排","q":"判断整个计划中是否出现过失败任务的代码在哪？","path":"plan/ExecutionPlan.java","method":"hasFailed()"}
 {"group":"任务编排","q":"为什么跳过了一个步骤就不能算所有任务都已完成？","path":"plan/ExecutionPlan.java","method":"isAllCompleted()"}
+{"group":"任务编排","q":"模型在计划 JSON 前后多写了一段解释，如何提取第一个对象？","path":"plan/PlanJson.java","method":"extract(String)"}
+{"group":"任务编排","q":"计划描述里含有转义引号和右花括号，怎么避免截错 JSON 边界？","path":"plan/PlanJson.java","method":"matchingBrace(String, int)"}
+{"group":"任务编排","q":"Plan 模式只返回自然语言时，给用户切回普通模式的提示在哪生成？","path":"plan/PlanJson.java","method":"noPlanMessage(String)"}
