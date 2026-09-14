@@ -1,0 +1,49 @@
+import test from 'node:test'
+import assert from 'node:assert/strict'
+import { readFileSync } from 'node:fs'
+import { fileURLToPath } from 'node:url'
+import { spawnSync } from 'node:child_process'
+
+const file = name => fileURLToPath(new URL(name, import.meta.url))
+const entry = JSON.parse(readFileSync(file('impact.jsonl'), 'utf8').trim().split(/\r?\n/)[0])
+
+function run(...args) {
+  return spawnSync(process.execPath, [file('affected.mjs'), ...args], {
+    cwd: file('../'), env: { ...process.env, PATH: '' }, encoding: 'utf8', timeout: 10000
+  })
+}
+
+test('多路径查询同时列出已匹配和未收录的文件，无需启动构建工具', () => {
+  const result = run('--json', entry.source, entry.source.replaceAll('/', '\\'), 'docs/notes.md')
+  assert.equal(result.status, 0, result.stderr)
+  const { suites, unmapped } = JSON.parse(result.stdout)
+  assert.deepEqual(unmapped, ['docs/notes.md'])
+  assert.deepEqual(suites.map(s => s.path), entry.tests)
+  for (const suite of suites) {
+    assert.deepEqual(suite.reasons, [{ source: entry.source, focus: entry.focus }])
+    assert.match(suite.command, /^(mvn|npm) /)
+  }
+  const plain = run(entry.source)
+  assert.ok(plain.stdout.includes(entry.focus))
+  assert.ok(plain.stdout.includes(suites[0].command))
+})
+
+test('对未收录文件明确提示，不会误报无需测试', () => {
+  const result = run('notes/sample.txt')
+  assert.equal(result.status, 0)
+  assert.match(result.stdout, /未收录.*notes\/sample.txt/)
+  assert.match(result.stdout, /仍需/)
+  assert.deepEqual(JSON.parse(run('--json', 'notes/sample.txt').stdout),
+    { suites: [], unmapped: ['notes/sample.txt'] })
+})
+
+test('自检核实映射中的源文件和测试，帮助与错误参数有独立退出码', () => {
+  const check = run('--check')
+  assert.equal(check.status, 0, check.stderr)
+  assert.match(check.stdout, /\d+ 个源文件/)
+  assert.match(run('--help').stdout, /--json/)
+  for (const args of [[], ['--json'], ['--other'], ['--check', entry.source],
+    ['--json', '--json', entry.source], ['--check', '--json'], ['  ']]) {
+    assert.equal(run(...args).status, 64, args.join(' '))
+  }
+})

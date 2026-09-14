@@ -1,0 +1,69 @@
+import { readFileSync, statSync } from 'node:fs'
+import { parseArgs } from 'node:util'
+import { parseCatalog } from './catalog.mjs'
+import { parseImpact, recommend } from './impact.mjs'
+
+const usage = [
+  'node scripts/test-lookup/affected.mjs [--json] <仓库相对路径> [更多文件...]',
+  'node scripts/test-lookup/affected.mjs --check',
+  'node scripts/test-lookup/affected.mjs --help',
+  '',
+  '按已改动的源码文件列出建议运行的测试和检查要点。只生成命令，不执行测试。',
+  '例如 node scripts/test-lookup/affected.mjs src/main/java/com/lyhn/wraith/plan/ExecutionPlan.java'
+].join('\n')
+
+function options(args) {
+  const { values, positionals, tokens } = parseArgs({
+    args, allowPositionals: true, tokens: true,
+    options: { json: { type: 'boolean' }, help: { type: 'boolean', short: 'h' }, check: { type: 'boolean' } }
+  })
+  if (values.help || values.check) {
+    if (args.length !== 1) throw new Error('--help 和 --check 需单独使用')
+  } else {
+    if (!positionals.length || positionals.some(s => !s.trim())) throw new Error('请提供源文件路径')
+    if (tokens.filter(t => t.kind === 'option').length > 1) throw new Error('--json 只能使用一次')
+  }
+  return { ...values, paths: positionals }
+}
+
+function main(args) {
+  let opts
+  try { opts = options(args) } catch (error) {
+    console.error(error.message + '\n' + usage)
+    process.exitCode = 64
+    return
+  }
+  if (opts.help) return console.log(usage)
+  const read = name => readFileSync(new URL(name, import.meta.url), 'utf8')
+  const known = new Set(parseCatalog(read('cases.jsonl')).map(row => row.path))
+  const index = parseImpact(read('impact.jsonl'), known)
+  const result = recommend(index, opts.check ? [...index.keys()] : opts.paths)
+  const base = new URL('../../', import.meta.url)
+  const checkFile = path => {
+    if (!statSync(new URL(path, base), { throwIfNoEntry: false })?.isFile()) {
+      throw new Error('文件缺失，请更新回归映射 ' + path)
+    }
+  }
+  for (const suite of result.suites) checkFile(suite.path)
+  if (opts.check) {
+    for (const source of index.keys()) checkFile(source)
+    return console.log('已核对 ' + index.size + ' 个源文件和 ' + result.suites.length + ' 个测试文件。')
+  }
+  if (opts.json) return console.log(JSON.stringify(result, null, 2))
+  for (const suite of result.suites) {
+    console.log(suite.path)
+    for (const { source, focus } of suite.reasons) console.log('  ' + source + ' → ' + focus)
+    console.log('  ' + suite.command + '\n')
+  }
+  if (result.unmapped.length) {
+    for (const path of result.unmapped) console.log('未收录 ' + JSON.stringify(path))
+    console.log('以上文件仍需人工确认回归范围。')
+  }
+}
+
+try {
+  main(process.argv.slice(2))
+} catch (error) {
+  console.error(error.message)
+  process.exitCode = 1
+}

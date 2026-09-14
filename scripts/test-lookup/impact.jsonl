@@ -1,0 +1,1 @@
+{"source":"src/main/java/com/lyhn/wraith/agent/Agent.java","focus":"核对工具卡片状态、运行中的上下文快照及清空会话后的历史边界","tests":["src/test/java/com/lyhn/wraith/agent/AgentToolCardEmitTest.java","src/test/java/com/lyhn/wraith/agent/AgentContextStateTest.java","src/test/java/com/lyhn/wraith/agent/AgentClearHistoryTest.java","src/test/java/com/lyhn/wraith/agent/AgentReasoningHistoryTest.java"]}
