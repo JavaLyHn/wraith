@@ -8,8 +8,12 @@ const file = name => fileURLToPath(new URL(name, import.meta.url))
 const entry = JSON.parse(readFileSync(file('impact.jsonl'), 'utf8').trim().split(/\r?\n/)[0])
 
 function run(...args) {
+  return withInput('', ...args)
+}
+
+function withInput(input, ...args) {
   return spawnSync(process.execPath, [file('affected.mjs'), ...args], {
-    cwd: file('../'), env: { ...process.env, PATH: '' }, encoding: 'utf8', timeout: 10000
+    cwd: file('../'), env: { ...process.env, PATH: '' }, encoding: 'utf8', timeout: 10000, input
   })
 }
 
@@ -26,6 +30,22 @@ test('多路径查询同时列出已匹配和未收录的文件，无需启动�
   const plain = run(entry.source)
   assert.ok(plain.stdout.includes(entry.focus))
   assert.ok(plain.stdout.includes(suites[0].command))
+})
+
+test('接收 Git 变更清单，兼容 CRLF、路径空格和 NUL 分隔的文件名', () => {
+  for (const sep of ['\n', '\r\n', '\0']) {
+    const other = sep === '\0' ? 'note\nname.md' : 'note name.md'
+    const input = [entry.source, other, entry.source, ''].join(sep)
+    const result = withInput(input, '--stdin', '--json')
+    assert.equal(result.status, 0, result.stderr)
+    const { suites, unmapped } = JSON.parse(result.stdout)
+    assert.deepEqual(suites.map(s => s.path), entry.tests)
+    assert.deepEqual(unmapped, [other])
+  }
+  assert.deepEqual(JSON.parse(run('--stdin', '--json').stdout), { suites: [], unmapped: [] })
+  assert.match(run('--stdin').stdout, /未收到/)
+  assert.equal(run('--stdin', entry.source).status, 64)
+  assert.equal(run('--stdin', '--stdin').status, 64)
 })
 
 test('对未收录文件明确提示，不会误报无需测试', () => {
