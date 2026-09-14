@@ -1,2 +1,3 @@
 {"source":"src/main/java/com/lyhn/wraith/agent/Agent.java","focus":"核对工具卡片状态、运行中的上下文快照及清空会话后的历史边界","tests":["src/test/java/com/lyhn/wraith/agent/AgentToolCardEmitTest.java","src/test/java/com/lyhn/wraith/agent/AgentContextStateTest.java","src/test/java/com/lyhn/wraith/agent/AgentClearHistoryTest.java","src/test/java/com/lyhn/wraith/agent/AgentReasoningHistoryTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/agent/AgentBudget.java","focus":"重复调用工具并耗尽令牌预算时优先识别执行停滞","tests":["src/test/java/com/lyhn/wraith/agent/AgentBudgetTest.java"]}
+{"source":"src/main/java/com/lyhn/wraith/agent/AgentMessage.java","focus":"确认任务、反馈和审批消息保留正确的发送角色与消息类型","tests":["src/test/java/com/lyhn/wraith/agent/AgentMessageTest.java"]}
