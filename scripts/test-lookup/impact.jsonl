@@ -34,3 +34,4 @@
 {"source":"src/main/java/com/lyhn/wraith/browser/BrowserAuditMetadata.java","focus":"核对审计日志写入和读回的浏览器模式、敏感标志与目标网址","tests":["src/test/java/com/lyhn/wraith/policy/AuditLogTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/browser/BrowserCheckResult.java","focus":"验证浏览器检查结果能区分禁止关闭标签页和需要逐次审批的写入","tests":["src/test/java/com/lyhn/wraith/browser/BrowserGuardTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/browser/BrowserConnectHelp.java","focus":"区分 Chrome 端口不可达与 HTTP 错误，核对各自的连接指引","tests":["src/test/java/com/lyhn/wraith/browser/BrowserConnectHelpTest.java"]}
+{"source":"src/main/java/com/lyhn/wraith/browser/BrowserConnectivityCheck.java","focus":"验证浏览器版本端点探测和非法端口处理，默认自动连接应跳过旧探测","tests":["src/test/java/com/lyhn/wraith/browser/BrowserConnectivityCheckTest.java","src/test/java/com/lyhn/wraith/cli/MainBrowserCommandTest.java"]}
