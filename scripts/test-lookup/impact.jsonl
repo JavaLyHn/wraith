@@ -24,3 +24,4 @@
 {"source":"src/main/java/com/lyhn/wraith/automation/delivery/Deliverer.java","focus":"验证按平台分发任务结果并跳过空回答和未知投递平台","tests":["src/test/java/com/lyhn/wraith/automation/delivery/DelivererTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/automation/delivery/DeliveryAdapter.java","focus":"检查注册的投递适配器只接收与自身平台匹配的任务结果","tests":["src/test/java/com/lyhn/wraith/automation/delivery/DelivererTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/automation/delivery/DesktopDeliveryAdapter.java","focus":"桌面通知优先匹配会话，缺少会话编号时回退到同任务最近一次运行","tests":["src/test/java/com/lyhn/wraith/automation/delivery/DesktopDeliveryAdapterTest.java"]}
+{"source":"src/main/java/com/lyhn/wraith/automation/delivery/FeishuDeliveryAdapter.java","focus":"确认飞书通道提供投递适配器并及时向绑定用户发送格式化结果","tests":["src/test/java/com/lyhn/wraith/automation/delivery/FeishuDeliveryAdapterTest.java","src/test/java/com/lyhn/wraith/gateway/feishu/FeishuProviderTest.java"]}
