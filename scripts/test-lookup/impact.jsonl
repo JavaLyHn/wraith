@@ -32,3 +32,4 @@
 {"source":"src/main/java/com/lyhn/wraith/automation/delivery/WecomDeliveryAdapter.java","focus":"检查企业微信按目标会话投递，缺少会话编号时跳过并隔离发送异常","tests":["src/test/java/com/lyhn/wraith/automation/delivery/WecomDeliveryAdapterTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/automation/delivery/WeixinDeliveryAdapter.java","focus":"个人微信缺少上下文令牌时跳过投递，发送异常不向上抛出","tests":["src/test/java/com/lyhn/wraith/automation/delivery/WeixinDeliveryAdapterTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/browser/BrowserAuditMetadata.java","focus":"核对审计日志写入和读回的浏览器模式、敏感标志与目标网址","tests":["src/test/java/com/lyhn/wraith/policy/AuditLogTest.java"]}
+{"source":"src/main/java/com/lyhn/wraith/browser/BrowserCheckResult.java","focus":"验证浏览器检查结果能区分禁止关闭标签页和需要逐次审批的写入","tests":["src/test/java/com/lyhn/wraith/browser/BrowserGuardTest.java"]}
