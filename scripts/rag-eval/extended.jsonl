@@ -13,3 +13,6 @@
 {"group":"任务编排","q":"哪个分支会在有对话上下文时跳过单步计划的快捷路径？","path":"plan/Planner.java","method":"createPlan(String, LlmClient.StreamListener)"}
 {"group":"任务编排","q":"指令里有“然后”或“并且”，为什么可能不会按简单任务处理？","path":"plan/Planner.java","method":"isSimpleGoal(String)"}
 {"group":"任务编排","q":"简单指令“打开这个文件”在什么地方被归为文件读取任务？","path":"plan/Planner.java","method":"inferSimpleTaskType(String)"}
+{"group":"任务编排","q":"首次生成的计划由哪个入口交给用户审阅后执行？","path":"agent/PlanExecuteAgent.java","method":"runWithPlan(String, StreamState)"}
+{"group":"任务编排","q":"在计划审阅页面取消或者补充意见，执行端分别会走哪条路径？","path":"agent/PlanExecuteAgent.java","method":"reviewAndExecutePlan(ExecutionPlan, StreamState)"}
+{"group":"任务编排","q":"步骤执行失败后如何把原目标、失败原因和已完成任务发给规划器？","path":"plan/Planner.java","method":"replan(ExecutionPlan, String)"}
