@@ -2,6 +2,10 @@ const javaPath = /^src\/test\/java\/(?:[A-Za-z_]\w*\/)*[A-Za-z_]\w*Test\.java$/
 const desktopPath = /^desktop\/test\/(?:[\w-]+\/)*[\w-]+(?:\.[\w-]+)*\.test\.tsx?$/
 const validText = value => typeof value === 'string' && value.trim() && !/[\x00-\x1f]/.test(value)
 
+export function isTestPath(path) {
+  return validText(path) && (javaPath.test(path) || desktopPath.test(path))
+}
+
 export function parseCatalog(raw) {
   const rows = []
   const questions = new Set()
@@ -13,7 +17,7 @@ export function parseCatalog(raw) {
     try { row = JSON.parse(line) } catch { throw new Error(where + ' JSON 无效') }
     if (![row?.q, row?.path, row?.test].every(validText)) throw new Error(where + ' 需要 q、path 和 test')
     const { q, path, test } = row
-    if (!(javaPath.test(path) && /^[\p{L}_][\p{L}\p{N}_]*$/u.test(test)) && !desktopPath.test(path)) {
+    if (!isTestPath(path) || (javaPath.test(path) && !/^[\p{L}_][\p{L}\p{N}_]*$/u.test(test))) {
       throw new Error(where + ' 测试路径或方法名无效')
     }
     const key = path + '#' + test
@@ -47,7 +51,7 @@ export function locate({ path, test }, source) {
 export function commandFor({ path, test }) {
   if (path.endsWith('.java')) {
     const name = path.slice('src/test/java/'.length, -5).replaceAll('/', '.')
-    return 'mvn test "-Dtest=' + name + '#' + test + '" -DskipTests=false'
+    return 'mvn test "-Dtest=' + name + (test ? '#' + test : '') + '" -DskipTests=false'
   }
   // Vitest 的 -t 接受正则。直接运行文件，避免标题中的特殊字符改变过滤含义。
   return 'npm --prefix desktop test -- ' + path.slice('desktop/'.length)
