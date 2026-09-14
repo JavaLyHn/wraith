@@ -36,3 +36,4 @@
 {"source":"src/main/java/com/lyhn/wraith/browser/BrowserConnectHelp.java","focus":"区分 Chrome 端口不可达与 HTTP 错误，核对各自的连接指引","tests":["src/test/java/com/lyhn/wraith/browser/BrowserConnectHelpTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/browser/BrowserConnectivityCheck.java","focus":"验证浏览器版本端点探测和非法端口处理，默认自动连接应跳过旧探测","tests":["src/test/java/com/lyhn/wraith/browser/BrowserConnectivityCheckTest.java","src/test/java/com/lyhn/wraith/cli/MainBrowserCommandTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/browser/BrowserConnector.java","focus":"确认浏览器连接工具把请求交给注入的连接器处理","tests":["src/test/java/com/lyhn/wraith/tool/ToolRegistryTest.java"]}
+{"source":"src/main/java/com/lyhn/wraith/browser/BrowserGuard.java","focus":"共享模式应保护用户标签页，敏感写入不得复用整台服务器的免审授权","tests":["src/test/java/com/lyhn/wraith/browser/BrowserGuardTest.java","src/test/java/com/lyhn/wraith/hitl/HitlToolRegistryTest.java"]}
