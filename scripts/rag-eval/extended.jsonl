@@ -295,3 +295,6 @@
 {"group":"终端交互","q":"输入大写的斜杠命令前缀时，菜单怎么找出对应的小写候选项？","path":"cli/Main.java","method":"filterSlashCommands(String)"}
 {"group":"终端交互","q":"命令提示里有尖括号占位符时，哪里判断用户还需要填写参数？","path":"cli/Main.java","method":"slashCommandNeedsParameters(SlashCommandHint)"}
 {"group":"终端交互","q":"从菜单直接执行命令前，方括号里的可选参数说明是怎么去掉的？","path":"cli/Main.java","method":"slashCommandExecutableForm(SlashCommandHint)"}
+{"group":"终端交互","q":"同一行里有斜杠命令、文件引用和图片标记时，输入框怎样逐字符套用不同样式？","path":"cli/WraithHighlighter.java","method":"highlight(LineReader, String)"}
+{"group":"终端交互","q":"检查引号是否成对时，怎样跳过反斜杠转义的引号？","path":"cli/WraithHighlighter.java","method":"lastUnclosed(String, char)"}
+{"group":"终端交互","q":"输入图片路径时只写了左尖括号，终端怎么找到需要提醒用户补全的位置？","path":"cli/WraithHighlighter.java","method":"unclosedImageAngle(String)"}
