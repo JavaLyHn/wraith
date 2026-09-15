@@ -298,3 +298,6 @@
 {"group":"终端交互","q":"同一行里有斜杠命令、文件引用和图片标记时，输入框怎样逐字符套用不同样式？","path":"cli/WraithHighlighter.java","method":"highlight(LineReader, String)"}
 {"group":"终端交互","q":"检查引号是否成对时，怎样跳过反斜杠转义的引号？","path":"cli/WraithHighlighter.java","method":"lastUnclosed(String, char)"}
 {"group":"终端交互","q":"输入图片路径时只写了左尖括号，终端怎么找到需要提醒用户补全的位置？","path":"cli/WraithHighlighter.java","method":"unclosedImageAngle(String)"}
+{"group":"终端交互","q":"导出聊天记录时，工具输出超过八千字符的部分在哪里截断并注明原长度？","path":"cli/Main.java","method":"renderConversationExport(List<LlmClient.Message>, LocalDateTime)"}
+{"group":"终端交互","q":"工具结果本身就包含三连反引号，导出 Markdown 时怎么选外层代码围栏的长度？","path":"cli/Main.java","method":"markdownFenceFor(String)"}
+{"group":"终端交互","q":"导出工具参数时，空参数和解析失败的 JSON 分别怎样显示？","path":"cli/Main.java","method":"formatJsonArg(String)"}
