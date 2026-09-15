@@ -301,3 +301,6 @@
 {"group":"终端交互","q":"导出聊天记录时，工具输出超过八千字符的部分在哪里截断并注明原长度？","path":"cli/Main.java","method":"renderConversationExport(List<LlmClient.Message>, LocalDateTime)"}
 {"group":"终端交互","q":"工具结果本身就包含三连反引号，导出 Markdown 时怎么选外层代码围栏的长度？","path":"cli/Main.java","method":"markdownFenceFor(String)"}
 {"group":"终端交互","q":"导出工具参数时，空参数和解析失败的 JSON 分别怎样显示？","path":"cli/Main.java","method":"formatJsonArg(String)"}
+{"group":"终端渲染","q":"启动横幅如何挂到 JLine 首次读取输入的回调上，并保证只打印一次？","path":"render/inline/InlineRenderer.java","method":"installStartupScreen(List<String>)"}
+{"group":"终端渲染","q":"终端正在重绘或者输入结束时，怎样判断还能否把新消息显示到输入框上方？","path":"render/inline/InlineRenderer.java","method":"activePrintAboveReader()"}
+{"group":"终端渲染","q":"输出一段终端文本时，哪里决定走输入行上方显示还是直接写入输出流并刷新？","path":"render/inline/InlineRenderer.java","method":"emit(String)"}
