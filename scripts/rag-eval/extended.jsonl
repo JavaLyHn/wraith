@@ -16,3 +16,6 @@
 {"group":"任务编排","q":"首次生成的计划由哪个入口交给用户审阅后执行？","path":"agent/PlanExecuteAgent.java","method":"runWithPlan(String, StreamState)"}
 {"group":"任务编排","q":"在计划审阅页面取消或者补充意见，执行端分别会走哪条路径？","path":"agent/PlanExecuteAgent.java","method":"reviewAndExecutePlan(ExecutionPlan, StreamState)"}
 {"group":"任务编排","q":"步骤执行失败后如何把原目标、失败原因和已完成任务发给规划器？","path":"plan/Planner.java","method":"replan(ExecutionPlan, String)"}
+{"group":"任务编排","q":"已经就绪的任务如何按计划的拓扑顺序排列？","path":"agent/PlanExecuteAgent.java","method":"getExecutableTasksInOrder(ExecutionPlan)"}
+{"group":"任务编排","q":"同一批计划任务只有一个时会直接执行还是提交并行线程池？","path":"agent/PlanExecuteAgent.java","method":"executeTaskBatch(ExecutionPlan, List<Task>, StreamState)"}
+{"group":"任务编排","q":"每个计划步骤收到的提示里，前置任务的状态和输出是如何拼接的？","path":"agent/PlanExecuteAgent.java","method":"buildTaskContext(String, ExecutionPlan, Task)"}
