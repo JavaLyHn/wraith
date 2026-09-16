@@ -19,3 +19,6 @@
 {"group":"任务编排","q":"已经就绪的任务如何按计划的拓扑顺序排列？","path":"agent/PlanExecuteAgent.java","method":"getExecutableTasksInOrder(ExecutionPlan)"}
 {"group":"任务编排","q":"同一批计划任务只有一个时会直接执行还是提交并行线程池？","path":"agent/PlanExecuteAgent.java","method":"executeTaskBatch(ExecutionPlan, List<Task>, StreamState)"}
 {"group":"任务编排","q":"每个计划步骤收到的提示里，前置任务的状态和输出是如何拼接的？","path":"agent/PlanExecuteAgent.java","method":"buildTaskContext(String, ExecutionPlan, Task)"}
+{"group":"多智能体","q":"Team 只调度前置步骤全部完成的待办项，这个判断在哪里？","path":"agent/AgentOrchestrator.java","method":"getExecutableSteps(List<ExecutionStep>)"}
+{"group":"多智能体","q":"同时有十个就绪步骤但只有两个 worker，线程池并发数怎么算？","path":"agent/AgentOrchestrator.java","method":"runBatchParallel(List<ExecutionStep>, List<ExecutionStep>, Map<String, Integer>)"}
+{"group":"多智能体","q":"多个工作线程同时写回步骤状态时，哪里按步骤 ID 同步替换结果？","path":"agent/AgentOrchestrator.java","method":"updateStep(List<ExecutionStep>, String, ExecutionStep)"}
