@@ -22,3 +22,6 @@
 {"group":"多智能体","q":"Team 只调度前置步骤全部完成的待办项，这个判断在哪里？","path":"agent/AgentOrchestrator.java","method":"getExecutableSteps(List<ExecutionStep>)"}
 {"group":"多智能体","q":"同时有十个就绪步骤但只有两个 worker，线程池并发数怎么算？","path":"agent/AgentOrchestrator.java","method":"runBatchParallel(List<ExecutionStep>, List<ExecutionStep>, Map<String, Integer>)"}
 {"group":"多智能体","q":"多个工作线程同时写回步骤状态时，哪里按步骤 ID 同步替换结果？","path":"agent/AgentOrchestrator.java","method":"updateStep(List<ExecutionStep>, String, ExecutionStep)"}
+{"group":"多智能体","q":"审查模型返回的 JSON 缺少 approved 字段，会被当作通过吗？","path":"agent/AgentOrchestrator.java","method":"parseReviewApproval(String)"}
+{"group":"多智能体","q":"reviewer 提供的 issues 数组在哪里被整理成逐条修改意见？","path":"agent/AgentOrchestrator.java","method":"parseReviewIssues(String)"}
+{"group":"多智能体","q":"哪个步骤负责串起 worker 执行、reviewer 复核和失败重试？","path":"agent/AgentOrchestrator.java","method":"runStep(ExecutionStep, List<ExecutionStep>, Map<String, Integer>, SubAgent, SubAgent, String, PrintStream)"}
