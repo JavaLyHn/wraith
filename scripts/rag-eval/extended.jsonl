@@ -25,3 +25,5 @@
 {"group":"多智能体","q":"审查模型返回的 JSON 缺少 approved 字段，会被当作通过吗？","path":"agent/AgentOrchestrator.java","method":"parseReviewApproval(String)"}
 {"group":"多智能体","q":"reviewer 提供的 issues 数组在哪里被整理成逐条修改意见？","path":"agent/AgentOrchestrator.java","method":"parseReviewIssues(String)"}
 {"group":"多智能体","q":"哪个步骤负责串起 worker 执行、reviewer 复核和失败重试？","path":"agent/AgentOrchestrator.java","method":"runStep(ExecutionStep, List<ExecutionStep>, Map<String, Integer>, SubAgent, SubAgent, String, PrintStream)"}
+{"group":"多智能体","q":"拆给 worker 的描述丢了原请求的 URL，哪里会把完整目标再交给它？","path":"agent/AgentOrchestrator.java","method":"buildStepContext(List<ExecutionStep>, ExecutionStep)"}
+{"group":"多智能体","q":"多智能体有部分步骤没做完时，哪个方法决定最终答复里的状态提示？","path":"agent/AgentOrchestrator.java","method":"buildFinalResult(List<ExecutionStep>, boolean)"}
