@@ -27,3 +27,6 @@
 {"group":"多智能体","q":"哪个步骤负责串起 worker 执行、reviewer 复核和失败重试？","path":"agent/AgentOrchestrator.java","method":"runStep(ExecutionStep, List<ExecutionStep>, Map<String, Integer>, SubAgent, SubAgent, String, PrintStream)"}
 {"group":"多智能体","q":"拆给 worker 的描述丢了原请求的 URL，哪里会把完整目标再交给它？","path":"agent/AgentOrchestrator.java","method":"buildStepContext(List<ExecutionStep>, ExecutionStep)"}
 {"group":"多智能体","q":"多智能体有部分步骤没做完时，哪个方法决定最终答复里的状态提示？","path":"agent/AgentOrchestrator.java","method":"buildFinalResult(List<ExecutionStep>, boolean)"}
+{"group":"执行循环","q":"比较两轮工具调用是否重复时，签名包含函数名还是还会用上参数？","path":"agent/AgentBudget.java","method":"signatureOf(List<LlmClient.ToolCall>)"}
+{"group":"执行循环","q":"连续几轮执行同一组工具时，如何维护检测停滞的滑动窗口？","path":"agent/AgentBudget.java","method":"recordToolCalls(List<LlmClient.ToolCall>)"}
+{"group":"执行循环","q":"重复调用、Token 用尽和轮数上限同时触发时，优先按哪个原因退出？","path":"agent/AgentBudget.java","method":"check()"}
