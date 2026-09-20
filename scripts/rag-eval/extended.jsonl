@@ -30,3 +30,6 @@
 {"group":"执行循环","q":"比较两轮工具调用是否重复时，签名包含函数名还是还会用上参数？","path":"agent/AgentBudget.java","method":"signatureOf(List<LlmClient.ToolCall>)"}
 {"group":"执行循环","q":"连续几轮执行同一组工具时，如何维护检测停滞的滑动窗口？","path":"agent/AgentBudget.java","method":"recordToolCalls(List<LlmClient.ToolCall>)"}
 {"group":"执行循环","q":"重复调用、Token 用尽和轮数上限同时触发时，优先按哪个原因退出？","path":"agent/AgentBudget.java","method":"check()"}
+{"group":"执行循环","q":"初始化 Agent 的轮数上限和停滞窗口时读了哪些 JVM 参数？","path":"agent/AgentBudget.java","method":"fromLlmClient(LlmClient)"}
+{"group":"执行循环","q":"每次模型返回的输入、输出和缓存命中 Token 如何累加并过滤负数？","path":"agent/AgentBudget.java","method":"recordTokens(int, int, int)"}
+{"group":"执行循环","q":"用户看到的 Token 耗尽或达到硬性轮数限制的提示是谁生成的？","path":"agent/AgentBudget.java","method":"describeExit(ExitReason)"}
