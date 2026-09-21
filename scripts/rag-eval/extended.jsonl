@@ -33,3 +33,6 @@
 {"group":"执行循环","q":"初始化 Agent 的轮数上限和停滞窗口时读了哪些 JVM 参数？","path":"agent/AgentBudget.java","method":"fromLlmClient(LlmClient)"}
 {"group":"执行循环","q":"每次模型返回的输入、输出和缓存命中 Token 如何累加并过滤负数？","path":"agent/AgentBudget.java","method":"recordTokens(int, int, int)"}
 {"group":"执行循环","q":"用户看到的 Token 耗尽或达到硬性轮数限制的提示是谁生成的？","path":"agent/AgentBudget.java","method":"describeExit(ExitReason)"}
+{"group":"执行循环","q":"Plan 或 Team 的最终回答如何补进主对话，供下一轮继续追问？","path":"agent/Agent.java","method":"recordExternalTurn(String, String)"}
+{"group":"执行循环","q":"恢复旧对话时怎样保留当前系统提示并跳过存档里的 system 消息？","path":"agent/Agent.java","method":"restoreHistory(List<LlmClient.Message>)"}
+{"group":"执行循环","q":"清空 ReAct 历史时哪里同时清理短期记忆和待注入的技能内容？","path":"agent/Agent.java","method":"clearHistory()"}
