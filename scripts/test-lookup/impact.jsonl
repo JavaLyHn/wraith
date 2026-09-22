@@ -44,3 +44,4 @@
 {"source":"src/main/java/com/lyhn/wraith/cli/LocalPathMentionExpander.java","focus":"文件与目录引用应展开，越出项目根目录的路径和图片引用保持原样","tests":["src/test/java/com/lyhn/wraith/cli/LocalPathMentionExpanderTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/cli/Main.java","focus":"核对终端多行粘贴、历史回放、按用户轮次截断及后端初始化能力","tests":["src/test/java/com/lyhn/wraith/cli/MainInputNormalizationTest.java","src/test/java/com/lyhn/wraith/cli/MainReplayConversationTest.java","src/test/java/com/lyhn/wraith/cli/MainTruncateAtUserOrdinalTest.java","src/test/java/com/lyhn/wraith/cli/MainInitializeResultTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/cli/PlanReviewInputParser.java","focus":"区分计划审阅中空行执行、退出键取消和普通文字补充指令","tests":["src/test/java/com/lyhn/wraith/cli/PlanReviewInputParserTest.java"]}
+{"source":"src/main/java/com/lyhn/wraith/cli/ProjectMemoryInitializer.java","focus":"初始化项目记忆时默认保留原文件，仅强制模式允许覆盖","tests":["src/test/java/com/lyhn/wraith/cli/ProjectMemoryInitializerTest.java"]}
