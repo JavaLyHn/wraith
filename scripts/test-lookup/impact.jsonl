@@ -63,3 +63,4 @@
 {"source":"src/main/java/com/lyhn/wraith/context/curator/CurationStats.java","focus":"区分手动和自动压缩记录，费用未知时用量日志应省略金额","tests":["src/test/java/com/lyhn/wraith/context/curator/CurationStatsTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/context/curator/IncrementalSummarizer.java","focus":"验证多次压缩合并旧摘要并保护工具消息对，摘要失败时触发回退","tests":["src/test/java/com/lyhn/wraith/context/curator/IncrementalSummarizerTest.java","src/test/java/com/lyhn/wraith/context/curator/ContextCuratorTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/context/curator/ProtectionBoundary.java","focus":"核对保护区按用户轮次向前扩展并至少保留最近两轮","tests":["src/test/java/com/lyhn/wraith/context/curator/ProtectionBoundaryTest.java"]}
+{"source":"src/main/java/com/lyhn/wraith/context/curator/PrunePass.java","focus":"检查深度裁剪保留原文路径与工具调用编号，重复执行不再裁剪","tests":["src/test/java/com/lyhn/wraith/context/curator/PrunePassTest.java"]}
