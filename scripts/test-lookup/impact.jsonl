@@ -96,3 +96,4 @@
 {"source":"src/main/java/com/lyhn/wraith/gateway/wecom/WecomInbound.java","focus":"验证企业微信过滤群聊并将绑定用户的文本请求编号传入回复链路","tests":["src/test/java/com/lyhn/wraith/gateway/wecom/WecomInboundTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/gateway/wecom/WecomProvider.java","focus":"确认企业微信在后台启动长连接并用审批事件结束对应任务的等待","tests":["src/test/java/com/lyhn/wraith/gateway/wecom/WecomProviderTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/gateway/wecom/WecomWsClient.java","focus":"检查企业微信订阅状态上报、卡片事件路由及重连退避上限","tests":["src/test/java/com/lyhn/wraith/gateway/wecom/WecomWsClientLogicTest.java","src/test/java/com/lyhn/wraith/gateway/wecom/WecomProviderTest.java"]}
+{"source":"src/main/java/com/lyhn/wraith/gateway/weixin/WeixinApproval.java","focus":"核对微信审批提示中的工具名及单字母回复的大小写和空格处理","tests":["src/test/java/com/lyhn/wraith/gateway/weixin/WeixinApprovalTest.java"]}
