@@ -102,3 +102,4 @@
 {"source":"src/main/java/com/lyhn/wraith/wechat/WechatMessage.java","focus":"核对微信消息发送方校验和审批等待期间普通文本的分类","tests":["src/test/java/com/lyhn/wraith/gateway/weixin/WeixinInboundTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/gateway/weixin/WeixinProvider.java","focus":"核对微信后台轮询、审批答复清除挂起状态和用户不可达时自动拒绝","tests":["src/test/java/com/lyhn/wraith/gateway/weixin/WeixinProviderTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/git/GitStatus.java","focus":"验证分支进度、游离版本标识和文件变动总数在状态对象中正确呈现","tests":["src/test/java/com/lyhn/wraith/git/GitStatusReaderTest.java","src/test/java/com/lyhn/wraith/git/PorcelainV2ParserTest.java"]}
+{"source":"src/main/java/com/lyhn/wraith/git/GitStatusReader.java","focus":"检查未安装 Git、首次提交前及远端读取失败时分别保留哪些仓库状态","tests":["src/test/java/com/lyhn/wraith/git/GitStatusReaderTest.java"]}
