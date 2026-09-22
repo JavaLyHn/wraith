@@ -104,3 +104,4 @@
 {"source":"src/main/java/com/lyhn/wraith/git/GitStatus.java","focus":"验证分支进度、游离版本标识和文件变动总数在状态对象中正确呈现","tests":["src/test/java/com/lyhn/wraith/git/GitStatusReaderTest.java","src/test/java/com/lyhn/wraith/git/PorcelainV2ParserTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/git/GitStatusReader.java","focus":"检查未安装 Git、首次提交前及远端读取失败时分别保留哪些仓库状态","tests":["src/test/java/com/lyhn/wraith/git/GitStatusReaderTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/git/PorcelainV2Parser.java","focus":"核对改名记录选取新路径、暂存标志解析和远端地址去重","tests":["src/test/java/com/lyhn/wraith/git/PorcelainV2ParserTest.java"]}
+{"source":"src/main/java/com/lyhn/wraith/hitl/ApprovalPolicy.java","focus":"区分只读检索与高影响写操作的审批要求及工具风险等级","tests":["src/test/java/com/lyhn/wraith/hitl/ApprovalPolicyTest.java","src/test/java/com/lyhn/wraith/tool/ToolGatingTest.java","src/test/java/com/lyhn/wraith/documents/DocumentsVaultTest.java"]}
