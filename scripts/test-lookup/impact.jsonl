@@ -93,3 +93,4 @@
 {"source":"src/main/java/com/lyhn/wraith/gateway/spi/ImProvider.java","focus":"按网关配置创建对应消息通道，飞书与 QQ 同时启用时均可用","tests":["src/test/java/com/lyhn/wraith/gateway/GatewayDaemonProvidersTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/gateway/wecom/WecomApproval.java","focus":"检查企业微信审批卡按钮与会话关联，未知决定不解析为批准","tests":["src/test/java/com/lyhn/wraith/gateway/wecom/WecomApprovalTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/gateway/wecom/WecomFrames.java","focus":"核对企业微信回复复用请求编号、主动推送目标和审批卡事件字段","tests":["src/test/java/com/lyhn/wraith/gateway/wecom/WecomFramesTest.java","src/test/java/com/lyhn/wraith/gateway/wecom/WecomWsClientLogicTest.java"]}
+{"source":"src/main/java/com/lyhn/wraith/gateway/wecom/WecomInbound.java","focus":"验证企业微信过滤群聊并将绑定用户的文本请求编号传入回复链路","tests":["src/test/java/com/lyhn/wraith/gateway/wecom/WecomInboundTest.java"]}
