@@ -79,3 +79,4 @@
 {"source":"src/main/java/com/lyhn/wraith/gateway/bind/Openclaw.java","focus":"验证绑定凭据按既定格式加密再解密后可还原原文","tests":["src/test/java/com/lyhn/wraith/gateway/bind/OpenclawTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/gateway/feishu/FeishuApproval.java","focus":"检查飞书审批卡按钮携带会话标识，拒绝和始终允许能正确区分","tests":["src/test/java/com/lyhn/wraith/gateway/feishu/FeishuApprovalTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/gateway/feishu/FeishuInbound.java","focus":"核对飞书私聊配对、绑定后陌生人过滤和非文本消息提示","tests":["src/test/java/com/lyhn/wraith/gateway/feishu/FeishuInboundTest.java"]}
+{"source":"src/main/java/com/lyhn/wraith/gateway/feishu/FeishuPost.java","focus":"验证飞书富文本正确显示粗体和链接并转义特殊字符","tests":["src/test/java/com/lyhn/wraith/gateway/feishu/FeishuPostTest.java"]}
