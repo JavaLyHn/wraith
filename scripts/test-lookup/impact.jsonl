@@ -47,3 +47,4 @@
 {"source":"src/main/java/com/lyhn/wraith/cli/ProjectMemoryInitializer.java","focus":"初始化项目记忆时默认保留原文件，仅强制模式允许覆盖","tests":["src/test/java/com/lyhn/wraith/cli/ProjectMemoryInitializerTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/cli/ProviderDefaults.java","focus":"验证首次配置、删除当前默认项及移除全部供应商时的默认选择","tests":["src/test/java/com/lyhn/wraith/cli/ProviderDefaultSelfHealTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/cli/SkillCommandHandler.java","focus":"核对技能状态展示、元数据与正文查看以及启停设置保存","tests":["src/test/java/com/lyhn/wraith/cli/SkillCommandHandlerTest.java"]}
+{"source":"src/main/java/com/lyhn/wraith/cli/WraithCompleter.java","focus":"检查斜杠命令和图片路径补全，模型候选应跟随实时配置变化","tests":["src/test/java/com/lyhn/wraith/cli/WraithCompleterTest.java"]}
