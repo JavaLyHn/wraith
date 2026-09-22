@@ -113,3 +113,4 @@
 {"source":"src/main/java/com/lyhn/wraith/hitl/SwitchableHitlHandler.java","focus":"更换审批处理器后请求与清除授权操作都应转发到当前实例","tests":["src/test/java/com/lyhn/wraith/hitl/SwitchableHitlHandlerTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/hitl/TerminalHitlHandler.java","focus":"核对终端审批修改参数时的格式校验及多次无效输入后的拒绝行为","tests":["src/test/java/com/lyhn/wraith/hitl/TerminalHitlHandlerTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/image/ClipboardImage.java","focus":"读取剪贴板成功应返回现存文件，失败应返回非空错误说明","tests":["src/test/java/com/lyhn/wraith/image/ClipboardImageTest.java"]}
+{"source":"src/main/java/com/lyhn/wraith/image/ImageProcessor.java","focus":"验证透明图片处理、无损格式保留及超出接口大小限制后的格式回退","tests":["src/test/java/com/lyhn/wraith/image/ImageProcessorTest.java","src/test/java/com/lyhn/wraith/image/ImageReferenceParserTest.java","src/test/java/com/lyhn/wraith/llm/AbstractOpenAiCompatibleClientImageInputTest.java"]}
