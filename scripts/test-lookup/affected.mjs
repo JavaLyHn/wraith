@@ -45,7 +45,10 @@ function main(args) {
   if (opts.help) return console.log(usage)
   if (opts.stdin) {
     const input = readFileSync(0, 'utf8')
-    opts.paths = input.split(input.includes('\0') ? '\0' : /\r?\n/).filter(Boolean)
+    // 文本管道可能加 BOM 或补一行。NUL 记录内部的换行是文件名的一部分。
+    opts.paths = input.includes('\0')
+      ? input.replace(/\0\r?\n$/, '\0').split('\0').filter(Boolean)
+      : input.replace(/^\uFEFF/, '').split(/\r?\n/).filter(Boolean)
     if (!opts.paths.length && !opts.json) return console.log('未收到文件路径。')
   }
   const read = name => readFileSync(new URL(name, import.meta.url), 'utf8')

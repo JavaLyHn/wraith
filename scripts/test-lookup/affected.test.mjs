@@ -57,6 +57,17 @@ test('对未收录文件明确提示，不会误报无需测试', () => {
     { suites: [], unmapped: ['notes/sample.txt'] })
 })
 
+test('UTF-8 文本清单的 BOM 和 NUL 管道末尾的额外换行不属于路径', () => {
+  for (const input of ['\ufeff' + entry.source + '\r\n', entry.source + '\0\r\n']) {
+    const result = withInput(input, '--stdin', '--json')
+    assert.equal(result.status, 0, result.stderr)
+    assert.deepEqual(JSON.parse(result.stdout).unmapped, [])
+    assert.deepEqual(JSON.parse(result.stdout).suites.map(s => s.path), entry.tests)
+  }
+  const raw = withInput('\ufeffnotes.md\0\n\0', '--stdin', '--json')
+  assert.deepEqual(JSON.parse(raw.stdout).unmapped, ['\ufeffnotes.md', '\n'])
+})
+
 test('自检核实映射中的源文件和测试，帮助与错误参数有独立退出码', () => {
   const check = run('--check')
   assert.equal(check.status, 0, check.stderr)
