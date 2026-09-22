@@ -90,3 +90,4 @@
 {"source":"src/main/java/com/lyhn/wraith/gateway/qq/QqProvider.java","focus":"确认 QQ 定时审批卡进入待发队列，缺少操作建议时使用默认文案","tests":["src/test/java/com/lyhn/wraith/gateway/qq/QqProviderTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/gateway/qq/QqText.java","focus":"检查长文本优先按换行拆分，无换行时强制截段且消息序号保持有效","tests":["src/test/java/com/lyhn/wraith/gateway/qq/QqTextTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/gateway/qq/QqWsClient.java","focus":"核对 QQ 会话恢复参数、连续鉴权失败处理与私聊事件驱动回复","tests":["src/test/java/com/lyhn/wraith/gateway/qq/QqWsClientLogicTest.java","src/test/java/com/lyhn/wraith/gateway/qq/GatewayIntegrationTest.java","src/test/java/com/lyhn/wraith/gateway/qq/AutomationDeliveryFlushTest.java"]}
+{"source":"src/main/java/com/lyhn/wraith/gateway/spi/ImProvider.java","focus":"按网关配置创建对应消息通道，飞书与 QQ 同时启用时均可用","tests":["src/test/java/com/lyhn/wraith/gateway/GatewayDaemonProvidersTest.java"]}
