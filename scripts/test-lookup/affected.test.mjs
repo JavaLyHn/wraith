@@ -78,3 +78,17 @@ test('自检核实映射中的源文件和测试，帮助与错误参数有独�
     assert.equal(run(...args).status, 64, args.join(' '))
   }
 })
+
+test('已收录的测试文件自身有改动时也会被推荐，与源码建议合并', () => {
+  const direct = entry.tests[0]
+  const standalone = run('--json', direct)
+  assert.equal(standalone.status, 0, standalone.stderr)
+  const result = JSON.parse(standalone.stdout)
+  assert.deepEqual(result.unmapped, [])
+  assert.deepEqual(result.suites.map(s => s.path), [direct])
+  const mixed = JSON.parse(run('--json', entry.source, direct, direct).stdout)
+  assert.deepEqual(mixed.suites.map(s => s.path), entry.tests)
+  assert.deepEqual(mixed.suites[0].reasons.map(r => r.source), [entry.source, direct])
+  const unknown = 'desktop/test/NotInCatalog.test.ts'
+  assert.deepEqual(JSON.parse(run('--json', unknown).stdout), { suites: [], unmapped: [unknown] })
+})

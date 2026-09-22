@@ -54,6 +54,9 @@ function main(args) {
   const read = name => readFileSync(new URL(name, import.meta.url), 'utf8')
   const known = new Set(parseCatalog(read('cases.jsonl')).map(row => row.path))
   const index = parseImpact(read('impact.jsonl'), known)
+  if (!opts.check) {
+    for (const path of known) index.set(path, { tests: [path], focus: '测试文件本身有改动，请运行整个文件' })
+  }
   const result = recommend(index, opts.check ? [...index.keys()] : opts.paths)
   const base = new URL('../../', import.meta.url)
   const checkFile = path => {
