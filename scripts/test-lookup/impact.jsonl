@@ -52,3 +52,4 @@
 {"source":"src/main/java/com/lyhn/wraith/cli/WraithHistory.java","focus":"验证输入历史路径解析与持久化清理，并过滤密钥和图片载荷","tests":["src/test/java/com/lyhn/wraith/cli/WraithHistoryTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/config/ConfigPathDisplay.java","focus":"检查不同系统的用户目录表示、路径分隔符及自定义目录显示","tests":["src/test/java/com/lyhn/wraith/config/ConfigPathDisplayTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/config/ProviderNames.java","focus":"确认不同大小写的 Claude 别名均指向 Anthropic，拼写错误不映射","tests":["src/test/java/com/lyhn/wraith/config/ProviderNamesTest.java"]}
+{"source":"src/main/java/com/lyhn/wraith/config/ProviderResolver.java","focus":"检查默认供应商优先级、缺失密钥时跳过和环境变量候选去重","tests":["src/test/java/com/lyhn/wraith/config/ProviderResolverTest.java","src/test/java/com/lyhn/wraith/config/DefaultProviderInitialValueTest.java","src/test/java/com/lyhn/wraith/llm/LlmClientFactoryFallbackTest.java"]}
