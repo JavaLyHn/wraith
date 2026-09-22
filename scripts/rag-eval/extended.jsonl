@@ -36,3 +36,6 @@
 {"group":"执行循环","q":"Plan 或 Team 的最终回答如何补进主对话，供下一轮继续追问？","path":"agent/Agent.java","method":"recordExternalTurn(String, String)"}
 {"group":"执行循环","q":"恢复旧对话时怎样保留当前系统提示并跳过存档里的 system 消息？","path":"agent/Agent.java","method":"restoreHistory(List<LlmClient.Message>)"}
 {"group":"执行循环","q":"清空 ReAct 历史时哪里同时清理短期记忆和待注入的技能内容？","path":"agent/Agent.java","method":"clearHistory()"}
+{"group":"执行循环","q":"给模型的整个工具定义列表是怎样折算成 Token 的？","path":"agent/Agent.java","method":"estimateToolsSchemaTokens()"}
+{"group":"执行循环","q":"估算本轮上下文占用时，如何合并消息历史和工具描述的开销？","path":"agent/Agent.java","method":"estimateCurrentContextTokens()"}
+{"group":"执行循环","q":"在 CLI 查询上下文详情时，在哪里生成窗口容量和压缩阈值的文本？","path":"agent/Agent.java","method":"getContextStatus()"}
