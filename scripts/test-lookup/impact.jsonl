@@ -97,3 +97,6 @@
 {"source":"src/main/java/com/lyhn/wraith/gateway/wecom/WecomProvider.java","focus":"确认企业微信在后台启动长连接并用审批事件结束对应任务的等待","tests":["src/test/java/com/lyhn/wraith/gateway/wecom/WecomProviderTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/gateway/wecom/WecomWsClient.java","focus":"检查企业微信订阅状态上报、卡片事件路由及重连退避上限","tests":["src/test/java/com/lyhn/wraith/gateway/wecom/WecomWsClientLogicTest.java","src/test/java/com/lyhn/wraith/gateway/wecom/WecomProviderTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/gateway/weixin/WeixinApproval.java","focus":"核对微信审批提示中的工具名及单字母回复的大小写和空格处理","tests":["src/test/java/com/lyhn/wraith/gateway/weixin/WeixinApprovalTest.java"]}
+{"source":"src/main/java/com/lyhn/wraith/gateway/weixin/WeixinInbound.java","focus":"检查微信待审批时只接受绑定用户的有效回复，其他文本触发提醒","tests":["src/test/java/com/lyhn/wraith/gateway/weixin/WeixinInboundTest.java"]}
+{"source":"src/main/java/com/lyhn/wraith/wechat/WechatMediaItem.java","focus":"确认只含图片且无文字的微信消息被识别为非文本通知","tests":["src/test/java/com/lyhn/wraith/gateway/weixin/WeixinInboundTest.java"]}
+{"source":"src/main/java/com/lyhn/wraith/wechat/WechatMessage.java","focus":"核对微信消息发送方校验和审批等待期间普通文本的分类","tests":["src/test/java/com/lyhn/wraith/gateway/weixin/WeixinInboundTest.java"]}
