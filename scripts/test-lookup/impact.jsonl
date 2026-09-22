@@ -77,3 +77,4 @@
 {"source":"src/main/java/com/lyhn/wraith/gateway/SessionRouter.java","focus":"验证同一用户复用会话，不同用户独立路由且重置时关闭旧会话","tests":["src/test/java/com/lyhn/wraith/gateway/SessionRouterTest.java","src/test/java/com/lyhn/wraith/gateway/ImTurnDriverTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/gateway/bind/BindCommand.java","focus":"核对 QQ 绑定链接参数及二维码单行编码，避免桌面按行读取时截断","tests":["src/test/java/com/lyhn/wraith/gateway/bind/QqConnectQrTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/gateway/bind/Openclaw.java","focus":"验证绑定凭据按既定格式加密再解密后可还原原文","tests":["src/test/java/com/lyhn/wraith/gateway/bind/OpenclawTest.java"]}
+{"source":"src/main/java/com/lyhn/wraith/gateway/feishu/FeishuApproval.java","focus":"检查飞书审批卡按钮携带会话标识，拒绝和始终允许能正确区分","tests":["src/test/java/com/lyhn/wraith/gateway/feishu/FeishuApprovalTest.java"]}
