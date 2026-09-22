@@ -69,3 +69,4 @@
 {"source":"src/main/java/com/lyhn/wraith/context/curator/ToolTierPolicy.java","focus":"确认受保护工具在常规截短及应急裁剪中均保留结果","tests":["src/test/java/com/lyhn/wraith/context/curator/ToolTierPolicyTest.java","src/test/java/com/lyhn/wraith/context/curator/PrunePassTest.java","src/test/java/com/lyhn/wraith/context/curator/SnipPassTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/context/curator/WatermarkGauge.java","focus":"检查真实用量锚点、增量估算与切换模型后的水位回退","tests":["src/test/java/com/lyhn/wraith/context/curator/WatermarkGaugeTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/documents/DocumentsVault.java","focus":"验证资料库过滤隐藏文件和符号链接，并明确提示超长文档被截断","tests":["src/test/java/com/lyhn/wraith/documents/DocumentsVaultTest.java"]}
+{"source":"src/main/java/com/lyhn/wraith/gateway/Authorizer.java","focus":"消息网关仅允许绑定用户访问，未绑定时拒绝所有人","tests":["src/test/java/com/lyhn/wraith/gateway/AuthorizerTest.java"]}
