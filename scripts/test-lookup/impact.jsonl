@@ -82,3 +82,4 @@
 {"source":"src/main/java/com/lyhn/wraith/gateway/feishu/FeishuPost.java","focus":"验证飞书富文本正确显示粗体和链接并转义特殊字符","tests":["src/test/java/com/lyhn/wraith/gateway/feishu/FeishuPostTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/gateway/feishu/FeishuProvider.java","focus":"确认飞书定时审批卡发给绑定用户且携带审批编号，未绑定时跳过","tests":["src/test/java/com/lyhn/wraith/gateway/feishu/FeishuProviderTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/gateway/format/MarkdownLite.java","focus":"检查嵌套链接、未闭合标记和代码块的转换及飞书富文本样式","tests":["src/test/java/com/lyhn/wraith/gateway/format/MarkdownLiteTest.java","src/test/java/com/lyhn/wraith/gateway/feishu/FeishuPostTest.java"]}
+{"source":"src/main/java/com/lyhn/wraith/gateway/qq/Dedup.java","focus":"同一消息编号再次出现应判为重复，不应影响其他编号","tests":["src/test/java/com/lyhn/wraith/gateway/qq/QqEventsTest.java"]}
