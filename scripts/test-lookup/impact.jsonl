@@ -74,3 +74,4 @@
 {"source":"src/main/java/com/lyhn/wraith/gateway/GatewayRenderer.java","focus":"验证网关等待审批期间可接收按钮回复，推送失败或超时时拒绝请求","tests":["src/test/java/com/lyhn/wraith/gateway/GatewayRendererTest.java","src/test/java/com/lyhn/wraith/gateway/qq/GatewayIntegrationTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/gateway/GatewaySession.java","focus":"确认普通和流式回合均能获取最终助手正文并可保存会话","tests":["src/test/java/com/lyhn/wraith/gateway/GatewaySessionTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/gateway/ImTurnDriver.java","focus":"检查私聊消息触发回合和被动回复，新建命令重置会话且异常时反馈错误","tests":["src/test/java/com/lyhn/wraith/gateway/ImTurnDriverTest.java","src/test/java/com/lyhn/wraith/gateway/qq/GatewayIntegrationTest.java"]}
+{"source":"src/main/java/com/lyhn/wraith/gateway/SessionRouter.java","focus":"验证同一用户复用会话，不同用户独立路由且重置时关闭旧会话","tests":["src/test/java/com/lyhn/wraith/gateway/SessionRouterTest.java","src/test/java/com/lyhn/wraith/gateway/ImTurnDriverTest.java"]}
