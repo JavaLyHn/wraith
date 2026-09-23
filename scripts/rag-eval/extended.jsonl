@@ -39,3 +39,6 @@
 {"group":"执行循环","q":"给模型的整个工具定义列表是怎样折算成 Token 的？","path":"agent/Agent.java","method":"estimateToolsSchemaTokens()"}
 {"group":"执行循环","q":"估算本轮上下文占用时，如何合并消息历史和工具描述的开销？","path":"agent/Agent.java","method":"estimateCurrentContextTokens()"}
 {"group":"执行循环","q":"在 CLI 查询上下文详情时，在哪里生成窗口容量和压缩阈值的文本？","path":"agent/Agent.java","method":"getContextStatus()"}
+{"group":"执行循环","q":"为什么模型还在回复时点手动压缩会提示 busy？","path":"agent/Agent.java","method":"compactHistoryNow()"}
+{"group":"执行循环","q":"自动整理对话历史时，哪里在新版上下文管理器和旧压缩流程间选择？","path":"agent/Agent.java","method":"maybeCompactHistory()"}
+{"group":"执行循环","q":"关闭新上下文管理器以后，旧的自动压缩从哪获取触发阈值？","path":"agent/Agent.java","method":"legacyAutoCompact()"}
