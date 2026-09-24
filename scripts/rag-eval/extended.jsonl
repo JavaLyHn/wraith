@@ -42,3 +42,5 @@
 {"group":"执行循环","q":"为什么模型还在回复时点手动压缩会提示 busy？","path":"agent/Agent.java","method":"compactHistoryNow()"}
 {"group":"执行循环","q":"自动整理对话历史时，哪里在新版上下文管理器和旧压缩流程间选择？","path":"agent/Agent.java","method":"maybeCompactHistory()"}
 {"group":"执行循环","q":"关闭新上下文管理器以后，旧的自动压缩从哪获取触发阈值？","path":"agent/Agent.java","method":"legacyAutoCompact()"}
+{"group":"执行循环","q":"工具返回的截图怎样和文字说明组合成一条可供模型读取的用户消息？","path":"agent/Agent.java","method":"appendImageToolMessages(List<ToolExecutionResult>)"}
+{"group":"执行循环","q":"新一轮开始前，在哪移除历史消息中占用空间的图片内容？","path":"agent/Agent.java","method":"pruneHistoricalImagePayloads()"}
