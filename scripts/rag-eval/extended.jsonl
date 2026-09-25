@@ -44,3 +44,6 @@
 {"group":"执行循环","q":"关闭新上下文管理器以后，旧的自动压缩从哪获取触发阈值？","path":"agent/Agent.java","method":"legacyAutoCompact()"}
 {"group":"执行循环","q":"工具返回的截图怎样和文字说明组合成一条可供模型读取的用户消息？","path":"agent/Agent.java","method":"appendImageToolMessages(List<ToolExecutionResult>)"}
 {"group":"执行循环","q":"新一轮开始前，在哪移除历史消息中占用空间的图片内容？","path":"agent/Agent.java","method":"pruneHistoricalImagePayloads()"}
+{"group":"会话存储","q":"模型还没回答，侧边栏怎么就能出现刚发送的新会话？","path":"session/SessionStore.java","method":"beginTurn(String)"}
+{"group":"会话存储","q":"没有手动命名的对话怎样从第一条有效用户输入提取标题？","path":"session/SessionStore.java","method":"deriveTitle(List<LlmClient.Message>)"}
+{"group":"会话存储","q":"点击新建对话时，在什么地方重置上一个会话的编号、名称和星标？","path":"session/SessionStore.java","method":"startNew()"}
