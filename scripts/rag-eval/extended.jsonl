@@ -304,3 +304,6 @@
 {"group":"终端渲染","q":"启动横幅如何挂到 JLine 首次读取输入的回调上，并保证只打印一次？","path":"render/inline/InlineRenderer.java","method":"installStartupScreen(List<String>)"}
 {"group":"终端渲染","q":"终端正在重绘或者输入结束时，怎样判断还能否把新消息显示到输入框上方？","path":"render/inline/InlineRenderer.java","method":"activePrintAboveReader()"}
 {"group":"终端渲染","q":"输出一段终端文本时，哪里决定走输入行上方显示还是直接写入输出流并刷新？","path":"render/inline/InlineRenderer.java","method":"emit(String)"}
+{"group":"终端渲染","q":"上下文窗口大小为零或已用量超出容量时，底部进度条如何计算百分比和填充格数？","path":"render/inline/BottomStatusBar.java","method":"contextGauge(StatusInfo)"}
+{"group":"终端渲染","q":"状态栏的 ctx 文本怎样组合档位标记、进度条、已用量和总容量？","path":"render/inline/BottomStatusBar.java","method":"contextSegment(StatusInfo)"}
+{"group":"终端渲染","q":"有时状态栏只显示 in 和 out，什么条件下才会额外显示 cache？","path":"render/inline/BottomStatusBar.java","method":"appendUsageField(AttributedStringBuilder, StatusInfo)"}
