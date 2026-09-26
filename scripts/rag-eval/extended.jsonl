@@ -307,3 +307,6 @@
 {"group":"终端渲染","q":"上下文窗口大小为零或已用量超出容量时，底部进度条如何计算百分比和填充格数？","path":"render/inline/BottomStatusBar.java","method":"contextGauge(StatusInfo)"}
 {"group":"终端渲染","q":"状态栏的 ctx 文本怎样组合档位标记、进度条、已用量和总容量？","path":"render/inline/BottomStatusBar.java","method":"contextSegment(StatusInfo)"}
 {"group":"终端渲染","q":"有时状态栏只显示 in 和 out，什么条件下才会额外显示 cache？","path":"render/inline/BottomStatusBar.java","method":"appendUsageField(AttributedStringBuilder, StatusInfo)"}
+{"group":"终端渲染","q":"终端渲染 Markdown 表格时，如何扣除边框和间距，再根据表头分配各列宽度？","path":"util/TerminalMarkdownRenderer.java","method":"allocateTableWidths(List<List<String>>, int[], int)"}
+{"group":"终端渲染","q":"表格已经超出可用宽度时，怎么选出还能继续缩窄的那一列？","path":"util/TerminalMarkdownRenderer.java","method":"widestShrinkableColumn(int[])"}
+{"group":"终端渲染","q":"表格还有一格空余空间时，怎样判断哪一列距离完整显示内容还差得最多？","path":"util/TerminalMarkdownRenderer.java","method":"widestUnmetColumn(int[], int[])"}
