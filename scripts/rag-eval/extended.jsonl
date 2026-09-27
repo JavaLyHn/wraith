@@ -50,3 +50,6 @@
 {"group":"会话存储","q":"保存整个会话时，在哪个方法过滤掉系统消息？","path":"session/SessionStore.java","method":"persist(List<LlmClient.Message>)"}
 {"group":"会话存储","q":"助手的推理内容和多次工具调用怎样编码成会话文件中的 JSON？","path":"session/SessionMessageCodec.java","method":"toJson(ObjectMapper, LlmClient.Message)"}
 {"group":"会话存储","q":"读回一条历史记录时怎样还原调用参数和对应的 toolCallId？","path":"session/SessionMessageCodec.java","method":"fromJson(JsonNode)"}
+{"group":"会话存储","q":"只想预览某个会话的消息，不切换当前会话，应该看哪个读取方法？","path":"session/SessionStore.java","method":"peek(String)"}
+{"group":"会话存储","q":"重新打开旧聊天时，在哪里把创建时间和星标等信息恢复到当前会话？","path":"session/SessionStore.java","method":"resume(String)"}
+{"group":"会话存储","q":"从历史对话创建副本时，新编号怎么生成，旧图片又如何处理？","path":"session/SessionStore.java","method":"branch(String)"}
