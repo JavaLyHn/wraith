@@ -313,3 +313,6 @@
 {"group":"终端渲染","q":"终端表格里一个汉字为什么占两格，而组合音标不额外占格？","path":"util/TerminalMarkdownRenderer.java","method":"codePointWidth(int)"}
 {"group":"终端渲染","q":"单元格里有一长串没有空格的中文时，怎样按实际显示宽度折成多行？","path":"util/TerminalMarkdownRenderer.java","method":"wrapCell(String, int)"}
 {"group":"终端渲染","q":"中英文混排时，单元格右边需要补多少空格才能让竖线对齐？","path":"util/TerminalMarkdownRenderer.java","method":"padRightDisplay(String, int)"}
+{"group":"终端渲染","q":"收到完整的 Markdown 表格后，哪里跳过表头分隔行并决定用网格还是列表排版？","path":"util/TerminalMarkdownRenderer.java","method":"flushPendingTable()"}
+{"group":"终端渲染","q":"两列表格中只有一个单元格特别长，为什么整张表也可能切换成键值布局？","path":"util/TerminalMarkdownRenderer.java","method":"shouldRenderAsKeyValue(List<List<String>>)"}
+{"group":"终端渲染","q":"表格转成键值列表后，左列如何突出显示，右列为空时是否还会多占一行？","path":"util/TerminalMarkdownRenderer.java","method":"renderKeyValueTable(List<List<String>>)"}
