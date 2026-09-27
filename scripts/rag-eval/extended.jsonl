@@ -310,3 +310,6 @@
 {"group":"终端渲染","q":"终端渲染 Markdown 表格时，如何扣除边框和间距，再根据表头分配各列宽度？","path":"util/TerminalMarkdownRenderer.java","method":"allocateTableWidths(List<List<String>>, int[], int)"}
 {"group":"终端渲染","q":"表格已经超出可用宽度时，怎么选出还能继续缩窄的那一列？","path":"util/TerminalMarkdownRenderer.java","method":"widestShrinkableColumn(int[])"}
 {"group":"终端渲染","q":"表格还有一格空余空间时，怎样判断哪一列距离完整显示内容还差得最多？","path":"util/TerminalMarkdownRenderer.java","method":"widestUnmetColumn(int[], int[])"}
+{"group":"终端渲染","q":"终端表格里一个汉字为什么占两格，而组合音标不额外占格？","path":"util/TerminalMarkdownRenderer.java","method":"codePointWidth(int)"}
+{"group":"终端渲染","q":"单元格里有一长串没有空格的中文时，怎样按实际显示宽度折成多行？","path":"util/TerminalMarkdownRenderer.java","method":"wrapCell(String, int)"}
+{"group":"终端渲染","q":"中英文混排时，单元格右边需要补多少空格才能让竖线对齐？","path":"util/TerminalMarkdownRenderer.java","method":"padRightDisplay(String, int)"}
