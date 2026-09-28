@@ -53,3 +53,6 @@
 {"group":"会话存储","q":"只想预览某个会话的消息，不切换当前会话，应该看哪个读取方法？","path":"session/SessionStore.java","method":"peek(String)"}
 {"group":"会话存储","q":"重新打开旧聊天时，在哪里把创建时间和星标等信息恢复到当前会话？","path":"session/SessionStore.java","method":"resume(String)"}
 {"group":"会话存储","q":"从历史对话创建副本时，新编号怎么生成，旧图片又如何处理？","path":"session/SessionStore.java","method":"branch(String)"}
+{"group":"会话存储","q":"取消归档时在哪里把存档时间清空？","path":"session/SessionStore.java","method":"setArchived(String, boolean)"}
+{"group":"会话存储","q":"为什么自动化任务的对话和归档会话不会出现在常规列表里？","path":"session/SessionStore.java","method":"list(int)"}
+{"group":"会话存储","q":"归档页面的会话按归档时间还是最后一次消息时间排序？","path":"session/SessionStore.java","method":"listArchived(int)"}
