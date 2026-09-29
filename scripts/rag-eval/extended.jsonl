@@ -316,3 +316,6 @@
 {"group":"终端渲染","q":"收到完整的 Markdown 表格后，哪里跳过表头分隔行并决定用网格还是列表排版？","path":"util/TerminalMarkdownRenderer.java","method":"flushPendingTable()"}
 {"group":"终端渲染","q":"两列表格中只有一个单元格特别长，为什么整张表也可能切换成键值布局？","path":"util/TerminalMarkdownRenderer.java","method":"shouldRenderAsKeyValue(List<List<String>>)"}
 {"group":"终端渲染","q":"表格转成键值列表后，左列如何突出显示，右列为空时是否还会多占一行？","path":"util/TerminalMarkdownRenderer.java","method":"renderKeyValueTable(List<List<String>>)"}
+{"group":"终端渲染","q":"同时配置了 JVM 渲染参数、WRAITH_RENDERER 和旧版 WRAITH_TUI 时，启动优先使用哪个模式？","path":"render/RendererFactory.java","method":"resolveMode()"}
+{"group":"终端渲染","q":"终端声明 TERM 为 dumb，但用户明确要求启用 ANSI，哪个条件优先？","path":"render/inline/TerminalCapabilities.java","method":"supportsAnsi(String, String, Map<String, String>)"}
+{"group":"终端渲染","q":"指定了 inline 却看到纯文本界面，哪里负责切换渲染器并输出诊断建议？","path":"render/RendererFactory.java","method":"create(Mode, Terminal)"}
