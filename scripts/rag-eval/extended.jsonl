@@ -56,3 +56,6 @@
 {"group":"会话存储","q":"取消归档时在哪里把存档时间清空？","path":"session/SessionStore.java","method":"setArchived(String, boolean)"}
 {"group":"会话存储","q":"为什么自动化任务的对话和归档会话不会出现在常规列表里？","path":"session/SessionStore.java","method":"list(int)"}
 {"group":"会话存储","q":"归档页面的会话按归档时间还是最后一次消息时间排序？","path":"session/SessionStore.java","method":"listArchived(int)"}
+{"group":"会话存储","q":"界面上的工具执行事件怎样按回合序号追加到会话卡片文件？","path":"session/SessionStore.java","method":"appendCard(String, int, String)"}
+{"group":"会话存储","q":"加载历史会话时从哪里逐行读出此前保存的动作卡片？","path":"session/SessionStore.java","method":"readCards(String)"}
+{"group":"会话存储","q":"根据会话 ID 删除聊天时哪个方法会一并删除卡片记录？","path":"session/SessionStore.java","method":"deleteById(String)"}
