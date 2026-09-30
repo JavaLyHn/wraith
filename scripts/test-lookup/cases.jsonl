@@ -93,3 +93,4 @@
 {"path":"src/test/java/com/lyhn/wraith/config/WraithConfigSttTest.java","test":"blankFieldsFallBackToDefaults","q":"语音识别的服务商和模型名都留空时用哪套默认配置？"}
 {"path":"src/test/java/com/lyhn/wraith/context/ContextProfileTest.java","test":"smallWindowDisablesMcpResourceIndexInjection","q":"上下文窗口较小时是否会停止注入 MCP 资源索引？"}
 {"path":"src/test/java/com/lyhn/wraith/context/PricingTableTest.java","test":"costFormulaSplitsCacheHitMiss","q":"模型费用如何分别计算命中缓存和未命中的输入令牌？"}
+{"path":"src/test/java/com/lyhn/wraith/context/PricingTableViewTest.java","test":"configEntriesArePrefixSeedsAreExact","q":"计价列表中用户自定义价格和预置价格如何区分前缀匹配与精确匹配？"}
