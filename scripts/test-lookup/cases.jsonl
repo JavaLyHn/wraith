@@ -96,3 +96,4 @@
 {"path":"src/test/java/com/lyhn/wraith/context/PricingTableViewTest.java","test":"configEntriesArePrefixSeedsAreExact","q":"计价列表中用户自定义价格和预置价格如何区分前缀匹配与精确匹配？"}
 {"path":"src/test/java/com/lyhn/wraith/context/curator/CalibratedTokenCounterTest.java","test":"modelsAreIsolated","q":"按真实用量校准令牌估算后不同模型的统计会互相影响吗？"}
 {"path":"src/test/java/com/lyhn/wraith/context/curator/ContextCuratorTest.java","test":"tier3FailureRunsEmergencyAndCoolsDown","q":"三级上下文压缩生成摘要失败后如何触发应急裁剪和冷却？"}
+{"path":"src/test/java/com/lyhn/wraith/context/curator/CurationStatsTest.java","test":"usageLineCarriesCostOnlyWhenKnown","q":"模型价格未知时用量统计日志会不会把费用误记为零？"}
