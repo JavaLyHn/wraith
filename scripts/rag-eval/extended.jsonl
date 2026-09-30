@@ -352,3 +352,6 @@
 {"group":"桌面会话","q":"桌面端新建会话时，在哪里检查工作目录是否存在并返回临时会话编号？","path":"runtime/appserver/AppServer.java","method":"handleSessionStart(JsonRpc.Incoming)"}
 {"group":"桌面会话","q":"重新打开历史对话后，桌面端从哪个响应里拿到实际生效的模型、回退标志和动作卡片？","path":"runtime/appserver/AppServer.java","method":"handleSessionResume(JsonRpc.Incoming)"}
 {"group":"桌面会话","q":"在侧栏预览另一段聊天时，哪个接口能返回消息和卡片，同时保持当前会话不变？","path":"runtime/appserver/AppServer.java","method":"handleSessionPeek(JsonRpc.Incoming)"}
+{"group":"桌面会话","q":"桌面端点击停止后，哪段 RPC 分发代码向正在执行本轮任务的线程发出中断？","path":"runtime/appserver/AppServer.java","method":"dispatch(JsonRpc.Incoming)"}
+{"group":"桌面会话","q":"为什么桌面端在模型还在回复时不能回退到指定的用户消息？","path":"runtime/appserver/AppServer.java","method":"handleSessionRewind(JsonRpc.Incoming)"}
+{"group":"桌面会话","q":"上一轮结束清理取消状态时，怎样避免把新一轮已经注册的取消标记一起清掉？","path":"runtime/CancellationContext.java","method":"clear(CancellationToken)"}
