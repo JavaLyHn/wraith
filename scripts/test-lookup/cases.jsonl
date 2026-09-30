@@ -111,3 +111,4 @@
 {"path":"src/test/java/com/lyhn/wraith/gateway/GatewayRendererTest.java","test":"pushFailureFailsClosedInsteadOfHanging","q":"网关审批消息推送失败时如何避免工具一直等待用户回复？"}
 {"path":"src/test/java/com/lyhn/wraith/gateway/GatewaySessionTest.java","test":"runTurnRecoversTextOnStreamingPath","q":"网关会话采用流式输出时怎样获得最终助手回复文本？"}
 {"path":"src/test/java/com/lyhn/wraith/gateway/ImTurnDriverTest.java","test":"newCommandResetsSession","q":"即时消息通道收到新建会话命令后会重置当前对话吗？"}
+{"path":"src/test/java/com/lyhn/wraith/gateway/SessionRouterTest.java","test":"resolveCreatesOnceThenReuses","q":"消息网关重复路由同一会话时会复用第一次创建的实例吗？"}
