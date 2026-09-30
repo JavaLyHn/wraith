@@ -132,3 +132,4 @@
 {"path":"src/test/java/com/lyhn/wraith/gateway/wecom/WecomFramesTest.java","test":"parseCardEventExtractsKeyTaskOperator","q":"企业微信卡片回调中如何提取按钮标识、任务编号和操作人？"}
 {"path":"src/test/java/com/lyhn/wraith/gateway/wecom/WecomInboundTest.java","test":"ownerTextProcessesWithReqIdAsMsgId","q":"企业微信收到绑定用户的文本消息时会把请求编号当作消息编号吗？"}
 {"path":"src/test/java/com/lyhn/wraith/gateway/wecom/WecomProviderTest.java","test":"onEventCompletesScheduledApprovalFuture","q":"企业微信收到审批事件后如何唤醒正在等待的定时任务？"}
+{"path":"src/test/java/com/lyhn/wraith/gateway/wecom/WecomWsClientLogicTest.java","test":"handleFrameEmitsAuthFailedOnBadSubscribeResp","q":"企业微信长连接订阅失败时会向上层报告鉴权失败吗？"}
