@@ -125,3 +125,4 @@
 {"path":"src/test/java/com/lyhn/wraith/gateway/qq/QqApiClientTest.java","test":"multiChunkPutsMsgIdOnFirstChunkOnly","q":"QQ 长回复拆成多条发送时是不是只有第一条带原消息编号？"}
 {"path":"src/test/java/com/lyhn/wraith/gateway/qq/QqApprovalTest.java","test":"parseMapsDecisions","q":"QQ 审批按钮的仅本次允许、始终允许和拒绝分别映射到什么决定？"}
 {"path":"src/test/java/com/lyhn/wraith/gateway/qq/QqEventsTest.java","test":"dedupCatchesRepeat","q":"QQ 网关怎样识别同一个消息事件被重复投递？"}
+{"path":"src/test/java/com/lyhn/wraith/gateway/qq/QqProviderTest.java","test":"surfaceScheduledApprovalEnqueuesApprovalPending","q":"QQ 定时任务需要用户批准时如何将审批请求加入待发队列？"}
