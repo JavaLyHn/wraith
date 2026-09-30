@@ -331,3 +331,6 @@
 {"group":"终端渲染","q":"有些计划审阅选项附带说明文字，弹出菜单前怎样计算一共要预留几行？","path":"render/inline/InteractiveSelector.java","method":"calculateHeight(List<ChoiceOption>)"}
 {"group":"终端渲染","q":"选择菜单中的中文选项过长时，如何按终端显示宽度裁切并留出最后一列？","path":"render/inline/InteractiveSelector.java","method":"fit(String, int)"}
 {"group":"终端渲染","q":"在终端选择菜单里，数字键、方向键、J 和 K 分别怎样映射成选择操作？","path":"render/inline/InteractiveSelector.java","method":"handleKey(int, int, int)"}
+{"group":"终端渲染","q":"流式思考预览出现连续空行和多余空格时，哪里将它们整理成可显示的行？","path":"render/inline/InlineActivityDisplay.java","method":"reasoningLines()"}
+{"group":"终端渲染","q":"实时思考缓冲区达到字符上限后，保留开头的文字还是最近收到的内容？","path":"render/inline/InlineActivityDisplay.java","method":"trimReasoning()"}
+{"group":"终端渲染","q":"终端更新实时活动区域时，如何按上次绘制的行数逐行擦除并复位光标？","path":"render/inline/InlineActivityDisplay.java","method":"clearRenderedArea(PrintWriter)"}
