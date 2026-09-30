@@ -130,3 +130,4 @@
 {"path":"src/test/java/com/lyhn/wraith/gateway/qq/QqWsClientLogicTest.java","test":"resumeCarriesSessionAndSeq","q":"QQ 长连接断开后如何带上原会话标识和消息序号恢复连接？"}
 {"path":"src/test/java/com/lyhn/wraith/gateway/wecom/WecomApprovalTest.java","test":"cardJsonIsButtonInteractionWithSessionKeyAndThreeButtons","q":"企业微信的审批卡怎样把三个操作按钮与当前会话关联起来？"}
 {"path":"src/test/java/com/lyhn/wraith/gateway/wecom/WecomFramesTest.java","test":"parseCardEventExtractsKeyTaskOperator","q":"企业微信卡片回调中如何提取按钮标识、任务编号和操作人？"}
+{"path":"src/test/java/com/lyhn/wraith/gateway/wecom/WecomInboundTest.java","test":"ownerTextProcessesWithReqIdAsMsgId","q":"企业微信收到绑定用户的文本消息时会把请求编号当作消息编号吗？"}
