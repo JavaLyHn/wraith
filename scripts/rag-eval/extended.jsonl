@@ -325,3 +325,6 @@
 {"group":"终端渲染","q":"同一批工具调用里交替出现多次搜索和读取，终端如何按名称归类并保留首次出现的顺序？","path":"render/inline/ToolCallRenderer.java","method":"group(List<LlmClient.ToolCall>)"}
 {"group":"终端渲染","q":"展开工具调用记录时，每个工具标题下的具体参数提示是怎样逐条生成的？","path":"render/inline/ToolCallRenderer.java","method":"expandedLines(Map<String, List<LlmClient.ToolCall>>)"}
 {"group":"终端渲染","q":"终端展开详情里，MCP 工具的服务名、工具名和重复次数怎样组合成标签？","path":"render/inline/ToolCallRenderer.java","method":"formatMcpLabel(String, int)"}
+{"group":"终端渲染","q":"新的工具调用块出现后，原有折叠块在哪里被标记为冻结？","path":"render/inline/BlockRegistry.java","method":"register(FoldableBlock)"}
+{"group":"终端渲染","q":"用户要求展开最近一块内容时，怎样从已注册的块中选出目标并处理空列表？","path":"render/inline/BlockRegistry.java","method":"toggleLastForRedraw()"}
+{"group":"终端渲染","q":"按下 Ctrl+O 后，哪个入口根据折叠状态是否改变决定要不要重绘对话记录？","path":"render/inline/InlineRenderer.java","method":"toggleLastBlock()"}
