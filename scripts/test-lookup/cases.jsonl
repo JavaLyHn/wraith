@@ -116,3 +116,4 @@
 {"path":"src/test/java/com/lyhn/wraith/gateway/bind/QqConnectQrTest.java","test":"标记必须是单行_否则桌面按行解析会截断","q":"桌面端按行读取 QQ 绑定二维码时如何避免标记被截断？"}
 {"path":"src/test/java/com/lyhn/wraith/gateway/feishu/FeishuApprovalTest.java","test":"cardJsonIsValidCard2AndCarriesSessionKeyInEveryButton","q":"飞书审批卡的每个按钮是否都携带对应的会话标识？"}
 {"path":"src/test/java/com/lyhn/wraith/gateway/feishu/FeishuInboundTest.java","test":"unknownSenderWhenUnboundGetsPairingEcho","q":"飞书机器人未绑定时陌生用户发私聊会收到配对提示吗？"}
+{"path":"src/test/java/com/lyhn/wraith/gateway/feishu/FeishuPostTest.java","test":"linkRunIsAnchorTagWithHref","q":"飞书富文本如何保留消息中超链接的目标地址？"}
