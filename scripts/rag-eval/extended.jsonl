@@ -384,3 +384,6 @@
 {"group":"运行时接口","q":"Runtime API 新建对话时，在哪里保存创建时间并追加第一条对话创建事件？","path":"runtime/api/RuntimeThreadStore.java","method":"createThread()"}
 {"group":"运行时接口","q":"通过 HTTP 提交消息后，为什么还没等到模型回复就能收到状态为运行中的 202 响应？","path":"runtime/api/RuntimeApiServer.java","method":"handleTurn(HttpExchange, String)"}
 {"group":"运行时接口","q":"后台执行一次对话请求后，回复正文、完成事件和异常信息分别在什么情况下写入事件库？","path":"runtime/api/RuntimeApiServer.java","method":"runTurn(String, String, String)"}
+{"group":"运行时接口","q":"拉取运行时事件时，如果 after 参数没传或填成了非数字，服务端从哪个位置开始读取？","path":"runtime/api/RuntimeApiServer.java","method":"parseAfter(String)"}
+{"group":"运行时接口","q":"重连后怎样按编号升序只取出上次已读位置之后的事件，并还原每条记录的创建时间？","path":"runtime/api/RuntimeThreadStore.java","method":"events(String, long)"}
+{"group":"运行时接口","q":"运行时事件的编号、类型和正文怎样拼成 SSE 文本，相邻事件之间如何分隔？","path":"runtime/api/RuntimeApiServer.java","method":"formatSse(List<RuntimeEvent>)"}
