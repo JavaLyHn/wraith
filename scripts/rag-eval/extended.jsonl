@@ -370,3 +370,6 @@
 {"group":"桌面事件","q":"计划里的任务怎样按执行顺序转换成桌面清单需要的编号、描述和依赖列表？","path":"runtime/appserver/EventStreamPlanListener.java","method":"stepsOf(ExecutionPlan)"}
 {"group":"桌面事件","q":"计划步骤开始输出正文时，哪里先结束思考状态，再把文字送到对应步骤下方？","path":"runtime/appserver/EventStreamStepListener.java","method":"onContentDelta(String)"}
 {"group":"桌面事件","q":"某个计划步骤只返回了思考片段就结束，桌面端靠哪个回调关闭仍在显示的思考块？","path":"runtime/appserver/EventStreamStepListener.java","method":"finish()"}
+{"group":"桌面事件","q":"团队计划中某一步的依赖列表为空值时，发给桌面卡片前如何转换成空数组？","path":"runtime/appserver/EventStreamTeamListener.java","method":"planParsed(List<StepInfo>)"}
+{"group":"桌面事件","q":"规划者、执行者和评审者同时输出文字时，哪个监听器按角色把增量分发到不同的卡片区域？","path":"runtime/appserver/EventStreamTeamStreamListener.java","method":"onContentDelta(String)"}
+{"group":"桌面事件","q":"团队步骤完成时，哪里把复核通过标志、重试次数和执行结果放进同一条通知？","path":"runtime/appserver/EventStreamRenderer.java","method":"emitTeamStepCompleted(String, String, String, String, boolean, int)"}
