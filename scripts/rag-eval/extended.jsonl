@@ -340,3 +340,6 @@
 {"group":"全屏终端","q":"全屏文件树怎样把默认忽略列表与个人目录里的 filetree-ignore.txt 合并？","path":"tui/pane/FileTreePane.java","method":"loadIgnorePatterns(WraithConfig)"}
 {"group":"全屏终端","q":"文件树忽略配置中的星号模式和普通文件名分别用什么方式匹配？","path":"tui/pane/FileTreePane.java","method":"matchesIgnore(String, List<String>)"}
 {"group":"全屏终端","q":"刷新全屏终端的文件树时，目录条目从哪里经过过滤和排序再显示到列表中？","path":"tui/pane/FileTreePane.java","method":"loadFiles(Path)"}
+{"group":"全屏终端","q":"全屏聊天界面在哪里把助手缓冲区的内容渲染到对话末尾并自动滚到底部？","path":"tui/pane/CenterPane.java","method":"flushAssistantBuffer()"}
+{"group":"全屏终端","q":"一条回复既有代码块、粗体又有行内代码，全屏界面按照什么顺序处理这些格式？","path":"tui/pane/CenterPane.java","method":"renderMarkdown(String)"}
+{"group":"全屏终端","q":"Markdown 代码块只有开头没有结束围栏时，全屏界面会把哪段文本交给语法着色器？","path":"tui/pane/CenterPane.java","method":"highlightCodeBlocks(String)"}
