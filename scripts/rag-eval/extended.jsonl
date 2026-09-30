@@ -387,3 +387,6 @@
 {"group":"运行时接口","q":"拉取运行时事件时，如果 after 参数没传或填成了非数字，服务端从哪个位置开始读取？","path":"runtime/api/RuntimeApiServer.java","method":"parseAfter(String)"}
 {"group":"运行时接口","q":"重连后怎样按编号升序只取出上次已读位置之后的事件，并还原每条记录的创建时间？","path":"runtime/api/RuntimeThreadStore.java","method":"events(String, long)"}
 {"group":"运行时接口","q":"运行时事件的编号、类型和正文怎样拼成 SSE 文本，相邻事件之间如何分隔？","path":"runtime/api/RuntimeApiServer.java","method":"formatSse(List<RuntimeEvent>)"}
+{"group":"联网检索","q":"同时配置多个搜索服务但没有指定首选项时，按什么优先级选择后端？","path":"web/SearchProviderFactory.java","method":"pickProvider(String, String, String, String)"}
+{"group":"联网检索","q":"搜索功能还没配置时，向用户介绍可选服务和临时替代方案的提示在哪里生成？","path":"web/UnconfiguredSearchProvider.java","method":"unavailableHint()"}
+{"group":"联网检索","q":"本地已经启动 SearXNG 和只安装了 Docker 这两种情况下，为什么搜索配置提示会不同？","path":"web/UnconfiguredSearchProvider.java","method":"detectionAdvice()"}
