@@ -379,3 +379,5 @@
 {"group":"资料与版本","q":"新建仓库还没提交过代码时，为什么状态栏会跳过与 HEAD 比较行数的操作？","path":"git/GitStatusReader.java","method":"read(String, CommandRunner)"}
 {"group":"资料与版本","q":"状态栏显示的本地分支领先和落后上游多少次提交，是从哪行 Git 输出中提取的？","path":"git/PorcelainV2Parser.java","method":"parse(String, String, String, String)"}
 {"group":"资料与版本","q":"切换到游离 HEAD 后，哪里从分支信息中提取七位提交编号用于展示？","path":"git/PorcelainV2Parser.java","method":"shortOid(String)"}
+{"group":"资料与版本","q":"文件重命名后，如何从 Git 状态记录中取出带空格的新路径，并排除旧路径和相似度分数？","path":"git/PorcelainV2Parser.java","method":"entry(String)"}
+{"group":"资料与版本","q":"同一远端有 fetch 和 push 两行记录时，桌面端为什么只展示一个条目？","path":"git/PorcelainV2Parser.java","method":"parseRemotes(String)"}
