@@ -373,3 +373,6 @@
 {"group":"桌面事件","q":"团队计划中某一步的依赖列表为空值时，发给桌面卡片前如何转换成空数组？","path":"runtime/appserver/EventStreamTeamListener.java","method":"planParsed(List<StepInfo>)"}
 {"group":"桌面事件","q":"规划者、执行者和评审者同时输出文字时，哪个监听器按角色把增量分发到不同的卡片区域？","path":"runtime/appserver/EventStreamTeamStreamListener.java","method":"onContentDelta(String)"}
 {"group":"桌面事件","q":"团队步骤完成时，哪里把复核通过标志、重试次数和执行结果放进同一条通知？","path":"runtime/appserver/EventStreamRenderer.java","method":"emitTeamStepCompleted(String, String, String, String, boolean, int)"}
+{"group":"资料与版本","q":"用户自定义 Wraith 配置目录后，资料库实际会放在哪个子目录？","path":"documents/DocumentsVault.java","method":"dir()"}
+{"group":"资料与版本","q":"列出资料库里的日报时，哪里读取文件修改时间并把最近更新的排在最前面？","path":"documents/DocumentsVault.java","method":"list()"}
+{"group":"资料与版本","q":"文档太长只能读取开头时，哪段代码会在正文末尾注明原始大小和实际读取上限？","path":"documents/DocumentsVault.java","method":"read(String)"}
