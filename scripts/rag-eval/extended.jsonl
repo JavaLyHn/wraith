@@ -376,3 +376,6 @@
 {"group":"资料与版本","q":"用户自定义 Wraith 配置目录后，资料库实际会放在哪个子目录？","path":"documents/DocumentsVault.java","method":"dir()"}
 {"group":"资料与版本","q":"列出资料库里的日报时，哪里读取文件修改时间并把最近更新的排在最前面？","path":"documents/DocumentsVault.java","method":"list()"}
 {"group":"资料与版本","q":"文档太长只能读取开头时，哪段代码会在正文末尾注明原始大小和实际读取上限？","path":"documents/DocumentsVault.java","method":"read(String)"}
+{"group":"资料与版本","q":"新建仓库还没提交过代码时，为什么状态栏会跳过与 HEAD 比较行数的操作？","path":"git/GitStatusReader.java","method":"read(String, CommandRunner)"}
+{"group":"资料与版本","q":"状态栏显示的本地分支领先和落后上游多少次提交，是从哪行 Git 输出中提取的？","path":"git/PorcelainV2Parser.java","method":"parse(String, String, String, String)"}
+{"group":"资料与版本","q":"切换到游离 HEAD 后，哪里从分支信息中提取七位提交编号用于展示？","path":"git/PorcelainV2Parser.java","method":"shortOid(String)"}
