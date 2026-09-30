@@ -343,3 +343,6 @@
 {"group":"全屏终端","q":"全屏聊天界面在哪里把助手缓冲区的内容渲染到对话末尾并自动滚到底部？","path":"tui/pane/CenterPane.java","method":"flushAssistantBuffer()"}
 {"group":"全屏终端","q":"一条回复既有代码块、粗体又有行内代码，全屏界面按照什么顺序处理这些格式？","path":"tui/pane/CenterPane.java","method":"renderMarkdown(String)"}
 {"group":"全屏终端","q":"Markdown 代码块只有开头没有结束围栏时，全屏界面会把哪段文本交给语法着色器？","path":"tui/pane/CenterPane.java","method":"highlightCodeBlocks(String)"}
+{"group":"全屏终端","q":"一行代码以注释符号开头但又包含双引号时，哪种高亮规则先执行？","path":"tui/highlight/CodeHighlighter.java","method":"highlightLine(String, String[], String)"}
+{"group":"全屏终端","q":"字符串里含有转义双引号和语言关键字时，怎样避免把字符串内部误当成普通代码？","path":"tui/highlight/CodeHighlighter.java","method":"highlightWithStrings(String, String[], String)"}
+{"group":"全屏终端","q":"一行代码没有字符串字面量时，如何按空白和运算符切分并突出显示关键字和数字？","path":"tui/highlight/CodeHighlighter.java","method":"highlightTokens(String, String[], String)"}
