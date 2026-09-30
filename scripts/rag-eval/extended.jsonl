@@ -358,3 +358,6 @@
 {"group":"桌面会话","q":"同时拖入文本文件和截图时，后端怎样分别构造文字前缀、图片消息片段和文件名列表？","path":"runtime/appserver/TurnAttachments.java","method":"resolve(JsonNode)"}
 {"group":"桌面会话","q":"桌面附件读取失败时，为什么前端先收到回合开始通知再收到失败通知，模型却没有被调用？","path":"runtime/appserver/AppServer.java","method":"handleTurn(JsonRpc.Incoming)"}
 {"group":"桌面会话","q":"本轮流式回复没有输出正文，但执行函数返回了一段报错文字，什么条件下会补发给桌面端？","path":"runtime/appserver/AppServer.java","method":"shouldEmitFallback(boolean, String)"}
+{"group":"桌面事件","q":"模型一次请求多个工具时，桌面端如何逐个收到调用编号、工具名称和参数 JSON？","path":"runtime/appserver/EventStreamRenderer.java","method":"appendToolCalls(List<LlmClient.ToolCall>)"}
+{"group":"桌面事件","q":"两个命令同时输出日志时，桌面端根据哪些事件字段区分调用来源和输出流？","path":"runtime/appserver/EventStreamRenderer.java","method":"appendToolOutputDelta(String, String, String)"}
+{"group":"桌面事件","q":"工具执行结束后，成功标志和进程退出码在哪里与原调用编号一起发给前端？","path":"runtime/appserver/EventStreamRenderer.java","method":"appendToolResult(String, boolean, int)"}
