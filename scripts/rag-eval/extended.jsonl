@@ -361,3 +361,6 @@
 {"group":"桌面事件","q":"模型一次请求多个工具时，桌面端如何逐个收到调用编号、工具名称和参数 JSON？","path":"runtime/appserver/EventStreamRenderer.java","method":"appendToolCalls(List<LlmClient.ToolCall>)"}
 {"group":"桌面事件","q":"两个命令同时输出日志时，桌面端根据哪些事件字段区分调用来源和输出流？","path":"runtime/appserver/EventStreamRenderer.java","method":"appendToolOutputDelta(String, String, String)"}
 {"group":"桌面事件","q":"工具执行结束后，成功标志和进程退出码在哪里与原调用编号一起发给前端？","path":"runtime/appserver/EventStreamRenderer.java","method":"appendToolResult(String, boolean, int)"}
+{"group":"桌面事件","q":"录制计划和团队卡片时，哪个判断会排除需要用户当场处理的计划审阅请求？","path":"runtime/appserver/EventStreamRenderer.java","method":"isCardMethod(String)"}
+{"group":"桌面事件","q":"回放记录里同一步骤连续输出的大量短文本是在哪里合并成长片段的？","path":"runtime/appserver/EventStreamRenderer.java","method":"coalesce(List<Map<String, Object>>)"}
+{"group":"桌面事件","q":"两条输出事件的文字不同，怎样检查其余参数来判断它们能否合并？","path":"runtime/appserver/EventStreamRenderer.java","method":"sameChannel(Map<String, Object>, Map<String, Object>)"}
