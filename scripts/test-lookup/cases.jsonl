@@ -104,3 +104,4 @@
 {"path":"src/test/java/com/lyhn/wraith/context/curator/SpillingTruncatorTest.java","test":"spillFailureDegradesToPlainTruncation","q":"长工具结果写入外部存储失败后能否回退到普通截断？"}
 {"path":"src/test/java/com/lyhn/wraith/context/curator/ToolTierPolicyTest.java","test":"protectedToolsAreNotCompressible","q":"为什么加载技能、保存记忆和回滚回合的工具结果不会被压缩？"}
 {"path":"src/test/java/com/lyhn/wraith/context/curator/WatermarkGaugeTest.java","test":"anchorInvalidatesOnModelSwitch","q":"更换模型之后上下文水位还会沿用旧模型的真实用量吗？"}
+{"path":"src/test/java/com/lyhn/wraith/documents/DocumentsVaultTest.java","test":"truncatesOversizedDocumentAndSaysSo","q":"读取超出大小限制的资料库文档时如何提示正文已被截断？"}
