@@ -119,3 +119,4 @@
 {"path":"src/test/java/com/lyhn/wraith/gateway/feishu/FeishuPostTest.java","test":"linkRunIsAnchorTagWithHref","q":"飞书富文本如何保留消息中超链接的目标地址？"}
 {"path":"src/test/java/com/lyhn/wraith/gateway/feishu/FeishuProviderTest.java","test":"surfaceScheduledApprovalSendsCardToOwnerWithApprovalId","q":"飞书定时审批消息如何将审批编号随卡片发给已绑定的用户？"}
 {"path":"src/test/java/com/lyhn/wraith/gateway/format/MarkdownLiteTest.java","test":"unclosedMarkersStayLiteral","q":"网关转换轻量 Markdown 时没闭合的格式标记会按原文显示吗？"}
+{"path":"src/test/java/com/lyhn/wraith/gateway/qq/AutomationDeliveryFlushTest.java","test":"c2cInbound_flushesAllPending_exactlyOnePost","q":"收到 QQ 私聊后能否把多条待投递的自动化结果合并为一次发送？"}
