@@ -123,3 +123,4 @@
 {"path":"src/test/java/com/lyhn/wraith/gateway/qq/GatewayIntegrationTest.java","test":"interactionFrameAcksAndRoutesApprovalToRenderer","q":"QQ 网关收到交互事件后如何先确认接收再把审批交给渲染器？"}
 {"path":"src/test/java/com/lyhn/wraith/gateway/qq/QqApiClientKeyboardTest.java","test":"keyboardBodyWrapsTextInMarkdownObject","q":"QQ 发送带审批按钮的消息时正文为什么要放进 Markdown 对象？"}
 {"path":"src/test/java/com/lyhn/wraith/gateway/qq/QqApiClientTest.java","test":"multiChunkPutsMsgIdOnFirstChunkOnly","q":"QQ 长回复拆成多条发送时是不是只有第一条带原消息编号？"}
+{"path":"src/test/java/com/lyhn/wraith/gateway/qq/QqApprovalTest.java","test":"parseMapsDecisions","q":"QQ 审批按钮的仅本次允许、始终允许和拒绝分别映射到什么决定？"}
