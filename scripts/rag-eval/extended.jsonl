@@ -346,3 +346,6 @@
 {"group":"全屏终端","q":"一行代码以注释符号开头但又包含双引号时，哪种高亮规则先执行？","path":"tui/highlight/CodeHighlighter.java","method":"highlightLine(String, String[], String)"}
 {"group":"全屏终端","q":"字符串里含有转义双引号和语言关键字时，怎样避免把字符串内部误当成普通代码？","path":"tui/highlight/CodeHighlighter.java","method":"highlightWithStrings(String, String[], String)"}
 {"group":"全屏终端","q":"一行代码没有字符串字面量时，如何按空白和运算符切分并突出显示关键字和数字？","path":"tui/highlight/CodeHighlighter.java","method":"highlightTokens(String, String[], String)"}
+{"group":"桌面会话","q":"桌面端传来的 JSON-RPC 请求编号可能是数字或字符串，后端如何保留原来的类型？","path":"runtime/appserver/JsonRpc.java","method":"parse(String)"}
+{"group":"桌面会话","q":"标准输入里混进一行损坏的 JSON 后，为什么后续桌面请求还能继续处理？","path":"runtime/appserver/AppServer.java","method":"serve()"}
+{"group":"桌面会话","q":"多个工作线程同时向桌面推送消息时，哪里保证每行都是一条完整的 JSON？","path":"runtime/appserver/JsonRpcWriter.java","method":"writeLine(Object)"}
