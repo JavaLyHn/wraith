@@ -322,3 +322,6 @@
 {"group":"终端渲染","q":"文件修改前后的两组文本行，怎样通过动态规划区分保留行、新增行和删除行？","path":"render/inline/InlineDiffRenderer.java","method":"computeDiff(String[], String[])"}
 {"group":"终端渲染","q":"两次修改中间隔着多行未改动的代码，满足什么条件就拆成两个差异片段？","path":"render/inline/InlineDiffRenderer.java","method":"groupIntoHunks(List<DiffOp>, String[], String[])"}
 {"group":"终端渲染","q":"展示已有文件的修改时，哪里给新增行和删除行分别加上颜色与正负号？","path":"render/inline/InlineDiffRenderer.java","method":"renderUnifiedDiff(String, String)"}
+{"group":"终端渲染","q":"同一批工具调用里交替出现多次搜索和读取，终端如何按名称归类并保留首次出现的顺序？","path":"render/inline/ToolCallRenderer.java","method":"group(List<LlmClient.ToolCall>)"}
+{"group":"终端渲染","q":"展开工具调用记录时，每个工具标题下的具体参数提示是怎样逐条生成的？","path":"render/inline/ToolCallRenderer.java","method":"expandedLines(Map<String, List<LlmClient.ToolCall>>)"}
+{"group":"终端渲染","q":"终端展开详情里，MCP 工具的服务名、工具名和重复次数怎样组合成标签？","path":"render/inline/ToolCallRenderer.java","method":"formatMcpLabel(String, int)"}
