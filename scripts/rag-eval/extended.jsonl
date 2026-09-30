@@ -328,3 +328,6 @@
 {"group":"终端渲染","q":"新的工具调用块出现后，原有折叠块在哪里被标记为冻结？","path":"render/inline/BlockRegistry.java","method":"register(FoldableBlock)"}
 {"group":"终端渲染","q":"用户要求展开最近一块内容时，怎样从已注册的块中选出目标并处理空列表？","path":"render/inline/BlockRegistry.java","method":"toggleLastForRedraw()"}
 {"group":"终端渲染","q":"按下 Ctrl+O 后，哪个入口根据折叠状态是否改变决定要不要重绘对话记录？","path":"render/inline/InlineRenderer.java","method":"toggleLastBlock()"}
+{"group":"终端渲染","q":"有些计划审阅选项附带说明文字，弹出菜单前怎样计算一共要预留几行？","path":"render/inline/InteractiveSelector.java","method":"calculateHeight(List<ChoiceOption>)"}
+{"group":"终端渲染","q":"选择菜单中的中文选项过长时，如何按终端显示宽度裁切并留出最后一列？","path":"render/inline/InteractiveSelector.java","method":"fit(String, int)"}
+{"group":"终端渲染","q":"在终端选择菜单里，数字键、方向键、J 和 K 分别怎样映射成选择操作？","path":"render/inline/InteractiveSelector.java","method":"handleKey(int, int, int)"}
