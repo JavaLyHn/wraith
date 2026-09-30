@@ -337,3 +337,6 @@
 {"group":"全屏终端","q":"全屏终端里已有任务执行时，为什么还可以输入取消命令，但普通问题会被拦下？","path":"tui/TuiSessionController.java","method":"submit(String)"}
 {"group":"全屏终端","q":"全屏界面如何在同一个快照流程里分派 ReAct、Plan 和 Team，并在结束后恢复状态栏？","path":"tui/TuiSessionController.java","method":"runAgentTask(String, RunMode)"}
 {"group":"全屏终端","q":"全屏终端怎样合并任务打印到标准输出的文本和最终返回值，并在异常后恢复输出流？","path":"tui/TuiSessionController.java","method":"captureStdout(ThrowingSupplier<String>)"}
+{"group":"全屏终端","q":"全屏文件树怎样把默认忽略列表与个人目录里的 filetree-ignore.txt 合并？","path":"tui/pane/FileTreePane.java","method":"loadIgnorePatterns(WraithConfig)"}
+{"group":"全屏终端","q":"文件树忽略配置中的星号模式和普通文件名分别用什么方式匹配？","path":"tui/pane/FileTreePane.java","method":"matchesIgnore(String, List<String>)"}
+{"group":"全屏终端","q":"刷新全屏终端的文件树时，目录条目从哪里经过过滤和排序再显示到列表中？","path":"tui/pane/FileTreePane.java","method":"loadFiles(Path)"}
