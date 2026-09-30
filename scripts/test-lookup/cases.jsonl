@@ -128,3 +128,4 @@
 {"path":"src/test/java/com/lyhn/wraith/gateway/qq/QqProviderTest.java","test":"surfaceScheduledApprovalEnqueuesApprovalPending","q":"QQ 定时任务需要用户批准时如何将审批请求加入待发队列？"}
 {"path":"src/test/java/com/lyhn/wraith/gateway/qq/QqTextTest.java","test":"splitsOnNewlineWithinLimit","q":"QQ 回复超过四千字符时会优先在限制内的换行处拆分吗？"}
 {"path":"src/test/java/com/lyhn/wraith/gateway/qq/QqWsClientLogicTest.java","test":"resumeCarriesSessionAndSeq","q":"QQ 长连接断开后如何带上原会话标识和消息序号恢复连接？"}
+{"path":"src/test/java/com/lyhn/wraith/gateway/wecom/WecomApprovalTest.java","test":"cardJsonIsButtonInteractionWithSessionKeyAndThreeButtons","q":"企业微信的审批卡怎样把三个操作按钮与当前会话关联起来？"}
