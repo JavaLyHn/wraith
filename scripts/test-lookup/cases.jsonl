@@ -95,3 +95,4 @@
 {"path":"src/test/java/com/lyhn/wraith/context/PricingTableTest.java","test":"costFormulaSplitsCacheHitMiss","q":"模型费用如何分别计算命中缓存和未命中的输入令牌？"}
 {"path":"src/test/java/com/lyhn/wraith/context/PricingTableViewTest.java","test":"configEntriesArePrefixSeedsAreExact","q":"计价列表中用户自定义价格和预置价格如何区分前缀匹配与精确匹配？"}
 {"path":"src/test/java/com/lyhn/wraith/context/curator/CalibratedTokenCounterTest.java","test":"modelsAreIsolated","q":"按真实用量校准令牌估算后不同模型的统计会互相影响吗？"}
+{"path":"src/test/java/com/lyhn/wraith/context/curator/ContextCuratorTest.java","test":"tier3FailureRunsEmergencyAndCoolsDown","q":"三级上下文压缩生成摘要失败后如何触发应急裁剪和冷却？"}
