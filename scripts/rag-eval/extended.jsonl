@@ -355,3 +355,6 @@
 {"group":"桌面会话","q":"桌面端点击停止后，哪段 RPC 分发代码向正在执行本轮任务的线程发出中断？","path":"runtime/appserver/AppServer.java","method":"dispatch(JsonRpc.Incoming)"}
 {"group":"桌面会话","q":"为什么桌面端在模型还在回复时不能回退到指定的用户消息？","path":"runtime/appserver/AppServer.java","method":"handleSessionRewind(JsonRpc.Incoming)"}
 {"group":"桌面会话","q":"上一轮结束清理取消状态时，怎样避免把新一轮已经注册的取消标记一起清掉？","path":"runtime/CancellationContext.java","method":"clear(CancellationToken)"}
+{"group":"桌面会话","q":"同时拖入文本文件和截图时，后端怎样分别构造文字前缀、图片消息片段和文件名列表？","path":"runtime/appserver/TurnAttachments.java","method":"resolve(JsonNode)"}
+{"group":"桌面会话","q":"桌面附件读取失败时，为什么前端先收到回合开始通知再收到失败通知，模型却没有被调用？","path":"runtime/appserver/AppServer.java","method":"handleTurn(JsonRpc.Incoming)"}
+{"group":"桌面会话","q":"本轮流式回复没有输出正文，但执行函数返回了一段报错文字，什么条件下会补发给桌面端？","path":"runtime/appserver/AppServer.java","method":"shouldEmitFallback(boolean, String)"}
