@@ -122,3 +122,4 @@
 {"path":"src/test/java/com/lyhn/wraith/gateway/qq/AutomationDeliveryFlushTest.java","test":"c2cInbound_flushesAllPending_exactlyOnePost","q":"收到 QQ 私聊后能否把多条待投递的自动化结果合并为一次发送？"}
 {"path":"src/test/java/com/lyhn/wraith/gateway/qq/GatewayIntegrationTest.java","test":"interactionFrameAcksAndRoutesApprovalToRenderer","q":"QQ 网关收到交互事件后如何先确认接收再把审批交给渲染器？"}
 {"path":"src/test/java/com/lyhn/wraith/gateway/qq/QqApiClientKeyboardTest.java","test":"keyboardBodyWrapsTextInMarkdownObject","q":"QQ 发送带审批按钮的消息时正文为什么要放进 Markdown 对象？"}
+{"path":"src/test/java/com/lyhn/wraith/gateway/qq/QqApiClientTest.java","test":"multiChunkPutsMsgIdOnFirstChunkOnly","q":"QQ 长回复拆成多条发送时是不是只有第一条带原消息编号？"}
