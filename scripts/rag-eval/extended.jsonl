@@ -364,3 +364,6 @@
 {"group":"桌面事件","q":"录制计划和团队卡片时，哪个判断会排除需要用户当场处理的计划审阅请求？","path":"runtime/appserver/EventStreamRenderer.java","method":"isCardMethod(String)"}
 {"group":"桌面事件","q":"回放记录里同一步骤连续输出的大量短文本是在哪里合并成长片段的？","path":"runtime/appserver/EventStreamRenderer.java","method":"coalesce(List<Map<String, Object>>)"}
 {"group":"桌面事件","q":"两条输出事件的文字不同，怎样检查其余参数来判断它们能否合并？","path":"runtime/appserver/EventStreamRenderer.java","method":"sameChannel(Map<String, Object>, Map<String, Object>)"}
+{"group":"桌面事件","q":"桌面端等待用户审阅计划时，如果执行线程被中断，如何结束等待并移除挂起的审阅记录？","path":"runtime/appserver/EventStreamRenderer.java","method":"requestPlanReview(String, String, java.util.List<java.util.Map<String, Object>>)"}
+{"group":"桌面事件","q":"前端提交计划修改意见时，后端怎样读取反馈文字，并处理没有传决策的情况？","path":"runtime/appserver/AppServer.java","method":"handlePlanReviewRespond(JsonRpc.Incoming)"}
+{"group":"桌面事件","q":"桌面端迟到的审阅回复已经找不到对应的等待任务，为什么不会触发第二次执行？","path":"runtime/appserver/EventStreamRenderer.java","method":"resolvePlanReview(String, String, String)"}
