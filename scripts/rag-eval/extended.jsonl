@@ -334,3 +334,6 @@
 {"group":"终端渲染","q":"流式思考预览出现连续空行和多余空格时，哪里将它们整理成可显示的行？","path":"render/inline/InlineActivityDisplay.java","method":"reasoningLines()"}
 {"group":"终端渲染","q":"实时思考缓冲区达到字符上限后，保留开头的文字还是最近收到的内容？","path":"render/inline/InlineActivityDisplay.java","method":"trimReasoning()"}
 {"group":"终端渲染","q":"终端更新实时活动区域时，如何按上次绘制的行数逐行擦除并复位光标？","path":"render/inline/InlineActivityDisplay.java","method":"clearRenderedArea(PrintWriter)"}
+{"group":"全屏终端","q":"全屏终端里已有任务执行时，为什么还可以输入取消命令，但普通问题会被拦下？","path":"tui/TuiSessionController.java","method":"submit(String)"}
+{"group":"全屏终端","q":"全屏界面如何在同一个快照流程里分派 ReAct、Plan 和 Team，并在结束后恢复状态栏？","path":"tui/TuiSessionController.java","method":"runAgentTask(String, RunMode)"}
+{"group":"全屏终端","q":"全屏终端怎样合并任务打印到标准输出的文本和最终返回值，并在异常后恢复输出流？","path":"tui/TuiSessionController.java","method":"captureStdout(ThrowingSupplier<String>)"}
