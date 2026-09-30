@@ -136,3 +136,4 @@
 {"path":"src/test/java/com/lyhn/wraith/gateway/weixin/WeixinApprovalTest.java","test":"parseYaN","q":"微信审批回复里大写的允许选项和带空格的拒绝选项能被识别吗？"}
 {"path":"src/test/java/com/lyhn/wraith/gateway/weixin/WeixinInboundTest.java","test":"pendingApprovalOtherTextIsNudge","q":"微信等待审批时用户发来无关文本会得到操作提醒吗？"}
 {"path":"src/test/java/com/lyhn/wraith/gateway/weixin/WeixinProviderTest.java","test":"surfaceScheduledApprovalUnreachableAutoRejects","q":"微信联系不到用户时定时任务发出的审批请求会自动拒绝吗？"}
+{"path":"src/test/java/com/lyhn/wraith/git/GitStatusReaderTest.java","test":"remoteFailureDoesNotPoisonTheRestOfTheResult","q":"读取 Git 远端信息失败会导致其他仓库状态一起丢失吗？"}
