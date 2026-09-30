@@ -59,3 +59,6 @@
 {"group":"会话存储","q":"界面上的工具执行事件怎样按回合序号追加到会话卡片文件？","path":"session/SessionStore.java","method":"appendCard(String, int, String)"}
 {"group":"会话存储","q":"加载历史会话时从哪里逐行读出此前保存的动作卡片？","path":"session/SessionStore.java","method":"readCards(String)"}
 {"group":"会话存储","q":"根据会话 ID 删除聊天时哪个方法会一并删除卡片记录？","path":"session/SessionStore.java","method":"deleteById(String)"}
+{"group":"会话存储","q":"还没创建会话编号时，工具输出的存放目录从哪获得？","path":"session/SessionStore.java","method":"artifactDir()"}
+{"group":"会话存储","q":"工具返回的完整长文本在哪里单独写入当前会话目录？","path":"session/SessionCurationSink.java","method":"writeToolLog(String, CharSequence)"}
+{"group":"会话存储","q":"会话的上下文统计数据从哪追加进 context-metrics.jsonl？","path":"session/SessionCurationSink.java","method":"appendMetrics(String)"}
