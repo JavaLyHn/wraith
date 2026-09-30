@@ -100,3 +100,4 @@
 {"path":"src/test/java/com/lyhn/wraith/context/curator/IncrementalSummarizerTest.java","test":"secondSummarizeMergesOldSummaryIntoPrompt","q":"第二次增量压缩对话时会把上一版摘要合并进新提示词吗？"}
 {"path":"src/test/java/com/lyhn/wraith/context/curator/ProtectionBoundaryTest.java","test":"protectsAtLeastLastTwoUserRounds","q":"上下文裁剪如何保证最近两轮用户对话不会被压缩？"}
 {"path":"src/test/java/com/lyhn/wraith/context/curator/PrunePassTest.java","test":"snippedToolBecomesPlaceholderKeepingPointer","q":"已截短的工具输出被进一步裁剪成占位符时还能找到原文吗？"}
+{"path":"src/test/java/com/lyhn/wraith/context/curator/SnipPassTest.java","test":"userPlainTextNeverTouchedButHugeCodeblockClipped","q":"用户消息包含超长代码块时能否只截代码而保留全部文字要求？"}
