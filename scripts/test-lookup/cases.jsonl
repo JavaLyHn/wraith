@@ -108,3 +108,4 @@
 {"path":"src/test/java/com/lyhn/wraith/gateway/AuthorizerTest.java","test":"nullOwnerDeniesAll","q":"消息网关尚未绑定所有者时是否拒绝所有用户的请求？"}
 {"path":"src/test/java/com/lyhn/wraith/gateway/GatewayDaemonInboxTest.java","test":"approvalResponseWithNoLiveFutureStillCleansCard","q":"网关收到审批答复时等待对象已消失还能清掉残留审批卡吗？"}
 {"path":"src/test/java/com/lyhn/wraith/gateway/GatewayDaemonProvidersTest.java","test":"buildsBothProvidersWhenBothConfigured","q":"网关同时配置了飞书和 QQ 时会创建两个通道实例吗？"}
+{"path":"src/test/java/com/lyhn/wraith/gateway/GatewayRendererTest.java","test":"pushFailureFailsClosedInsteadOfHanging","q":"网关审批消息推送失败时如何避免工具一直等待用户回复？"}
