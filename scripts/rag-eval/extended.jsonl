@@ -393,3 +393,6 @@
 {"group":"联网检索","q":"SearXNG 返回一些标题和摘要都为空的条目时，这些条目会占用返回结果名额吗？","path":"web/SearxngSearchProvider.java","method":"parse(String, int)"}
 {"group":"联网检索","q":"Google 搜索没有返回常规网页结果时，哪里会尝试用精选摘要补上一条结果？","path":"web/SerpApiSearchProvider.java","method":"parse(String, int)"}
 {"group":"联网检索","q":"DuckDuckGo 搜索页里摘要数量少于标题数量时，剩余链接如何与摘要配对？","path":"web/DuckDuckGoSearchProvider.java","method":"parse(String, int)"}
+{"group":"联网检索","q":"抓取网页时，如果响应正文没有声明字符集，默认使用什么编码解码？","path":"web/WebFetcher.java","method":"resolveCharset(Response, ResponseBody)"}
+{"group":"联网检索","q":"读取网页响应时，最后一批字节超过剩余容量会被整个丢弃还是只保留一部分？","path":"web/WebFetcher.java","method":"readBounded(InputStream)"}
+{"group":"联网检索","q":"网页的 title 为空时，提取器会从正文中选择哪个标题作为替代？","path":"web/HtmlExtractor.java","method":"pickTitle(Document)"}
