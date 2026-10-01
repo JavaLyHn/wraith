@@ -62,3 +62,6 @@
 {"group":"会话存储","q":"还没创建会话编号时，工具输出的存放目录从哪获得？","path":"session/SessionStore.java","method":"artifactDir()"}
 {"group":"会话存储","q":"工具返回的完整长文本在哪里单独写入当前会话目录？","path":"session/SessionCurationSink.java","method":"writeToolLog(String, CharSequence)"}
 {"group":"会话存储","q":"会话的上下文统计数据从哪追加进 context-metrics.jsonl？","path":"session/SessionCurationSink.java","method":"appendMetrics(String)"}
+{"group":"记忆管理","q":"短期记忆已经超出 Token 上限，最后一条还会被删掉吗？","path":"memory/ConversationMemory.java","method":"store(MemoryEntry)"}
+{"group":"记忆管理","q":"淘汰最早的对话条目时怎样同步扣减已用 Token？","path":"memory/ConversationMemory.java","method":"evictOldest()"}
+{"group":"记忆管理","q":"历史条目压成摘要后，摘要是怎么回到有序记忆集合里的？","path":"memory/ConversationMemory.java","method":"injectSummary(MemoryEntry)"}
