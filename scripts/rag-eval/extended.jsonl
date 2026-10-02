@@ -65,3 +65,6 @@
 {"group":"记忆管理","q":"短期记忆已经超出 Token 上限，最后一条还会被删掉吗？","path":"memory/ConversationMemory.java","method":"store(MemoryEntry)"}
 {"group":"记忆管理","q":"淘汰最早的对话条目时怎样同步扣减已用 Token？","path":"memory/ConversationMemory.java","method":"evictOldest()"}
 {"group":"记忆管理","q":"历史条目压成摘要后，摘要是怎么回到有序记忆集合里的？","path":"memory/ConversationMemory.java","method":"injectSummary(MemoryEntry)"}
+{"group":"记忆管理","q":"压缩旧消息时哪个步骤把历史分成每五条一组并分别生成摘要？","path":"memory/ContextCompressor.java","method":"mapPhase(List<MemoryEntry>)"}
+{"group":"记忆管理","q":"多段短期记忆摘要如何被拼接并合并为更短的文本？","path":"memory/ContextCompressor.java","method":"reducePhase(List<String>)"}
+{"group":"记忆管理","q":"提取长期记忆时，如何排除只在当前回合成立的临时指令？","path":"memory/ContextCompressor.java","method":"isPersistentFactCandidate(String)"}
