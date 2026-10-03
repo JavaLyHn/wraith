@@ -139,3 +139,4 @@
 {"source":"src/main/java/com/lyhn/wraith/mcp/jsonrpc/JsonRpcClient.java","focus":"按数字请求编号匹配响应并把服务端错误转换成带错误码的异常","tests":["src/test/java/com/lyhn/wraith/mcp/jsonrpc/JsonRpcClientTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/mcp/jsonrpc/JsonRpcException.java","focus":"确认远端方法不存在时抛出的协议异常保留原始错误码","tests":["src/test/java/com/lyhn/wraith/mcp/jsonrpc/JsonRpcClientTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/mcp/transport/McpTransport.java","focus":"通过本地回环传输确认请求编号配对和协议错误响应传递","tests":["src/test/java/com/lyhn/wraith/mcp/jsonrpc/JsonRpcClientTest.java"]}
+{"source":"src/main/java/com/lyhn/wraith/mcp/mention/AtMentionCompleter.java","focus":"输入资源引用前缀时只建议匹配项，普通文字不触发补全","tests":["src/test/java/com/lyhn/wraith/mcp/mention/AtMentionCompleterTest.java"]}
