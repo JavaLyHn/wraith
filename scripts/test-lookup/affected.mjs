@@ -4,12 +4,13 @@ import { parseCatalog } from './catalog.mjs'
 import { parseImpact, recommend } from './impact.mjs'
 
 const usage = [
-  'node scripts/test-lookup/affected.mjs [--json] <仓库相对路径> [更多文件...]',
-  'git diff --name-only -z HEAD | node scripts/test-lookup/affected.mjs --stdin [--json]',
+  'node scripts/test-lookup/affected.mjs [--json] [--strict] <仓库相对路径> [更多文件...]',
+  'git diff --name-only -z HEAD | node scripts/test-lookup/affected.mjs --stdin [--json] [--strict]',
   'node scripts/test-lookup/affected.mjs --check',
   'node scripts/test-lookup/affected.mjs --help',
   '',
-  '按已改动的源码文件列出建议运行的测试和检查要点。只生成命令，不执行测试。',
+  '按改动的源码或测试文件列出回归建议。只生成命令，不执行测试。',
+  '--strict 在遇到未收录路径时返回 2，仍然输出已知测试。',
   '例如 node scripts/test-lookup/affected.mjs src/main/java/com/lyhn/wraith/plan/ExecutionPlan.java'
 ].join('\n')
 
@@ -17,7 +18,7 @@ function options(args) {
   const { values, positionals, tokens } = parseArgs({
     args, allowPositionals: true, tokens: true,
     options: {
-      json: { type: 'boolean' }, stdin: { type: 'boolean' },
+      json: { type: 'boolean' }, stdin: { type: 'boolean' }, strict: { type: 'boolean' },
       help: { type: 'boolean', short: 'h' }, check: { type: 'boolean' }
     }
   })
@@ -69,6 +70,7 @@ function main(args) {
     for (const source of index.keys()) checkFile(source)
     return console.log('已核对 ' + index.size + ' 个源文件和 ' + result.suites.length + ' 个测试文件。')
   }
+  if (opts.strict && result.unmapped.length) process.exitCode = 2
   if (opts.json) return console.log(JSON.stringify(result, null, 2))
   for (const suite of result.suites) {
     console.log(suite.path)

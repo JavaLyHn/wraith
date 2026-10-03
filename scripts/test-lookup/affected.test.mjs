@@ -92,3 +92,14 @@ test('已收录的测试文件自身有改动时也会被推荐，与源码建�
   const unknown = 'desktop/test/NotInCatalog.test.ts'
   assert.deepEqual(JSON.parse(run('--json', unknown).stdout), { suites: [], unmapped: [unknown] })
 })
+
+test('严格模式保留全部结果，让自动化脚本通过退出码识别未收录文件', () => {
+  const partial = run('--strict', '--json', entry.source, 'new.ts')
+  assert.equal(partial.status, 2, partial.stderr)
+  const result = JSON.parse(partial.stdout)
+  assert.deepEqual(result.unmapped, ['new.ts'])
+  assert.deepEqual(result.suites.map(s => s.path), entry.tests)
+  assert.equal(run('--strict', entry.source).status, 0)
+  assert.equal(withInput('new.ts\n', '--stdin', '--strict').status, 2)
+  assert.equal(run('--check', '--strict').status, 64)
+})
