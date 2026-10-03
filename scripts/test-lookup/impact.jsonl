@@ -156,3 +156,4 @@
 {"source":"src/main/java/com/lyhn/wraith/memory/ContextCompressor.java","focus":"确认提取稳定事实时排除临时任务和模型猜测","tests":["src/test/java/com/lyhn/wraith/memory/ContextCompressorExtractTest.java","src/test/java/com/lyhn/wraith/memory/MemoryExtractionServiceTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/memory/ConversationHistoryCompactor.java","focus":"压缩切分保留工具调用和结果配对且摘要失败时原历史不变","tests":["src/test/java/com/lyhn/wraith/memory/ConversationHistoryCompactorTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/memory/ConversationMemory.java","focus":"验证超预算时先淘汰最早的会话记忆并正确更新用量","tests":["src/test/java/com/lyhn/wraith/memory/ConversationMemoryTest.java","src/test/java/com/lyhn/wraith/memory/MemoryRetrieverTest.java"]}
+{"source":"src/main/java/com/lyhn/wraith/memory/ExplicitMemoryHints.java","focus":"区分明确要求记住浏览器偏好与本次仅复用登录状态","tests":["src/test/java/com/lyhn/wraith/memory/ExplicitMemoryHintsTest.java"]}
