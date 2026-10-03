@@ -143,3 +143,5 @@
 {"source":"src/main/java/com/lyhn/wraith/mcp/mention/AtMentionExpander.java","focus":"检查同一输入的多处资源从右到左展开，读取失败时插入错误块","tests":["src/test/java/com/lyhn/wraith/mcp/mention/AtMentionExpanderTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/mcp/mention/AtMentionParser.java","focus":"核对连续资源引用的分隔规则，忽略引号中的字面量和无效引用","tests":["src/test/java/com/lyhn/wraith/mcp/mention/AtMentionParserTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/mcp/notifications/NotificationRouter.java","focus":"验证已注册通知按顺序分发，未知方法和带编号的请求不触发监听器","tests":["src/test/java/com/lyhn/wraith/mcp/notifications/NotificationRouterTest.java"]}
+{"source":"src/main/java/com/lyhn/wraith/mcp/protocol/McpCallToolResult.java","focus":"验证工具返回的小图作为附件传递，过大的图片回退为文字提示","tests":["src/test/java/com/lyhn/wraith/mcp/protocol/McpCallToolResultTest.java"]}
+{"source":"src/main/java/com/lyhn/wraith/mcp/protocol/McpContent.java","focus":"核对图片内容块的类型和载荷处理，空数据不得生成图片附件","tests":["src/test/java/com/lyhn/wraith/mcp/protocol/McpCallToolResultTest.java"]}
