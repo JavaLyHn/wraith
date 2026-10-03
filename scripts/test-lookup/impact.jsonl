@@ -146,3 +146,4 @@
 {"source":"src/main/java/com/lyhn/wraith/mcp/protocol/McpCallToolResult.java","focus":"验证工具返回的小图作为附件传递，过大的图片回退为文字提示","tests":["src/test/java/com/lyhn/wraith/mcp/protocol/McpCallToolResultTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/mcp/protocol/McpContent.java","focus":"核对图片内容块的类型和载荷处理，空数据不得生成图片附件","tests":["src/test/java/com/lyhn/wraith/mcp/protocol/McpCallToolResultTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/mcp/protocol/McpSchemaSanitizer.java","focus":"检查不支持的模式字段被移除，多选一结构降级为带说明的对象","tests":["src/test/java/com/lyhn/wraith/mcp/protocol/McpSchemaSanitizerTest.java"]}
+{"source":"src/main/java/com/lyhn/wraith/mcp/protocol/McpToolDescriptor.java","focus":"核对工具描述的服务名前缀和参数结构，刷新单个服务不应误删其他工具","tests":["src/test/java/com/lyhn/wraith/mcp/McpClientTest.java","src/test/java/com/lyhn/wraith/mcp/McpToolRegistrationTest.java","src/test/java/com/lyhn/wraith/mcp/McpServerManagerTest.java"]}
