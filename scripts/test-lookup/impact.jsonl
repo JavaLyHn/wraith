@@ -159,3 +159,4 @@
 {"source":"src/main/java/com/lyhn/wraith/memory/ExplicitMemoryHints.java","focus":"区分明确要求记住浏览器偏好与本次仅复用登录状态","tests":["src/test/java/com/lyhn/wraith/memory/ExplicitMemoryHintsTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/memory/LongTermMemory.java","focus":"覆盖中文检索和重载后已被替换的旧记忆不再召回","tests":["src/test/java/com/lyhn/wraith/memory/LongTermMemoryTest.java","src/test/java/com/lyhn/wraith/memory/LongTermMemorySupersedeTest.java","src/test/java/com/lyhn/wraith/memory/MemoryRetrieverTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/memory/MemoryEntry.java","focus":"检查中英文混排与空文本的令牌估算和记忆条目元数据","tests":["src/test/java/com/lyhn/wraith/memory/MemoryEntryTest.java","src/test/java/com/lyhn/wraith/memory/ConversationMemoryTest.java"]}
+{"source":"src/main/java/com/lyhn/wraith/memory/MemoryExtractionService.java","focus":"区分精确重复与相似候选并过滤敏感内容和已排队事实","tests":["src/test/java/com/lyhn/wraith/memory/MemoryExtractionServiceTest.java"]}
