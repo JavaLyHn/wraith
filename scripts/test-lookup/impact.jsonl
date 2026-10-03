@@ -168,3 +168,4 @@
 {"source":"src/main/java/com/lyhn/wraith/memory/TokenBudget.java","focus":"检查剩余令牌计算与用户设置的压缩触发比例是否一致","tests":["src/test/java/com/lyhn/wraith/memory/TokenBudgetTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/plan/ExecutionPlan.java","focus":"确保前置任务完成后才调度依赖步骤并按层划分并行批次","tests":["src/test/java/com/lyhn/wraith/plan/ExecutionPlanTest.java","src/test/java/com/lyhn/wraith/agent/PlanProgressWiringTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/plan/PlanJson.java","focus":"覆盖代码围栏和说明文字中的计划解析及字符串内括号处理","tests":["src/test/java/com/lyhn/wraith/plan/PlanJsonTest.java"]}
+{"source":"src/main/java/com/lyhn/wraith/plan/Planner.java","focus":"区分简单目标快速规划与带额外上下文时调用模型的路径","tests":["src/test/java/com/lyhn/wraith/plan/PlannerTest.java","src/test/java/com/lyhn/wraith/plan/PlannerContextInjectionTest.java"]}
