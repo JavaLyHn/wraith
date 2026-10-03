@@ -134,3 +134,4 @@
 {"source":"src/main/java/com/lyhn/wraith/mcp/McpServerManager.java","focus":"验证慢服务不阻塞其他调用，切换工作区和重新挂接时正确更新工具注册","tests":["src/test/java/com/lyhn/wraith/mcp/McpServerManagerTest.java","src/test/java/com/lyhn/wraith/runtime/appserver/AppServerMcpTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/mcp/McpServerStatus.java","focus":"核对服务启动等待超时后的状态、就绪事件与失败原因上报","tests":["src/test/java/com/lyhn/wraith/mcp/McpServerManagerTest.java","src/test/java/com/lyhn/wraith/runtime/appserver/AppServerMcpTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/mcp/config/McpConfigLoader.java","focus":"检查用户与项目配置合并、环境变量展开及显式停用内置服务的优先级","tests":["src/test/java/com/lyhn/wraith/mcp/config/McpConfigLoaderTest.java","src/test/java/com/lyhn/wraith/mcp/config/BuiltInBrowserServerTest.java"]}
+{"source":"src/main/java/com/lyhn/wraith/mcp/config/McpConfigWriter.java","focus":"切换到标准输入输出传输时清除旧网络字段，损坏配置不得覆盖","tests":["src/test/java/com/lyhn/wraith/mcp/config/McpConfigWriterTest.java"]}
