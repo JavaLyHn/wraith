@@ -142,3 +142,4 @@
 {"source":"src/main/java/com/lyhn/wraith/mcp/mention/AtMentionCompleter.java","focus":"输入资源引用前缀时只建议匹配项，普通文字不触发补全","tests":["src/test/java/com/lyhn/wraith/mcp/mention/AtMentionCompleterTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/mcp/mention/AtMentionExpander.java","focus":"检查同一输入的多处资源从右到左展开，读取失败时插入错误块","tests":["src/test/java/com/lyhn/wraith/mcp/mention/AtMentionExpanderTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/mcp/mention/AtMentionParser.java","focus":"核对连续资源引用的分隔规则，忽略引号中的字面量和无效引用","tests":["src/test/java/com/lyhn/wraith/mcp/mention/AtMentionParserTest.java"]}
+{"source":"src/main/java/com/lyhn/wraith/mcp/notifications/NotificationRouter.java","focus":"验证已注册通知按顺序分发，未知方法和带编号的请求不触发监听器","tests":["src/test/java/com/lyhn/wraith/mcp/notifications/NotificationRouterTest.java"]}
