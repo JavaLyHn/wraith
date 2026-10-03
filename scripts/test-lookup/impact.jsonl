@@ -117,3 +117,4 @@
 {"source":"src/main/java/com/lyhn/wraith/image/ImageReferenceParser.java","focus":"检查含空格和中文的图片路径解析、剪贴板标记移除及附件序列化","tests":["src/test/java/com/lyhn/wraith/image/ImageReferenceParserTest.java","src/test/java/com/lyhn/wraith/llm/AbstractOpenAiCompatibleClientImageInputTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/llm/AbstractOpenAiCompatibleClient.java","focus":"核对多模态消息块顺序、流式推理字段别名及空响应的可见错误","tests":["src/test/java/com/lyhn/wraith/llm/AbstractOpenAiCompatibleClientImageInputTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/llm/AnthropicClient.java","focus":"验证协议路由、工具定义转换和连续工具结果合并到同一用户消息","tests":["src/test/java/com/lyhn/wraith/llm/AnthropicClientTest.java","src/test/java/com/lyhn/wraith/llm/LlmClientFactoryRoutingTest.java"]}
+{"source":"src/main/java/com/lyhn/wraith/llm/CompositeStreamListener.java","focus":"核对多个流式监听器接收增量、结束和重置信号的顺序与输出状态","tests":["src/test/java/com/lyhn/wraith/llm/CompositeStreamListenerTest.java"]}
