@@ -130,3 +130,6 @@
 {"source":"src/main/java/com/lyhn/wraith/lsp/LspDiagnosticReport.java","focus":"诊断报告应包含出错文件名和错误级别，文件修正后报告应为空","tests":["src/test/java/com/lyhn/wraith/lsp/LspManagerTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/lsp/LspManager.java","focus":"检查编辑后收集 Java 语法问题并在修正文件时清除积压诊断","tests":["src/test/java/com/lyhn/wraith/lsp/LspManagerTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/mcp/McpClient.java","focus":"验证初始化握手顺序、工具清单转换和资源能力缺失时的兼容处理","tests":["src/test/java/com/lyhn/wraith/mcp/McpClientTest.java","src/test/java/com/lyhn/wraith/mcp/McpServerManagerTest.java"]}
+{"source":"src/main/java/com/lyhn/wraith/mcp/McpServer.java","focus":"检查服务器重启后重新注册工具，桌面端可读取当前命令和启动参数","tests":["src/test/java/com/lyhn/wraith/mcp/McpServerManagerTest.java","src/test/java/com/lyhn/wraith/runtime/appserver/AppServerMcpTest.java"]}
+{"source":"src/main/java/com/lyhn/wraith/mcp/McpServerManager.java","focus":"验证慢服务不阻塞其他调用，切换工作区和重新挂接时正确更新工具注册","tests":["src/test/java/com/lyhn/wraith/mcp/McpServerManagerTest.java","src/test/java/com/lyhn/wraith/runtime/appserver/AppServerMcpTest.java"]}
+{"source":"src/main/java/com/lyhn/wraith/mcp/McpServerStatus.java","focus":"核对服务启动等待超时后的状态、就绪事件与失败原因上报","tests":["src/test/java/com/lyhn/wraith/mcp/McpServerManagerTest.java","src/test/java/com/lyhn/wraith/runtime/appserver/AppServerMcpTest.java"]}
