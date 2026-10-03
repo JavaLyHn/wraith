@@ -164,3 +164,4 @@
 {"source":"src/main/java/com/lyhn/wraith/memory/MemoryRetriever.java","focus":"确认召回仅注入本项目和全局事实且不重复当前对话","tests":["src/test/java/com/lyhn/wraith/memory/MemoryRetrieverTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/memory/MemorySafety.java","focus":"区分真正的凭据内容与只提到密码管理器的用户偏好","tests":["src/test/java/com/lyhn/wraith/memory/MemorySafetyTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/memory/PendingFact.java","focus":"验证候选事实重载后的项目可见性和替换旧记忆的审批过程","tests":["src/test/java/com/lyhn/wraith/memory/PendingMemoryStoreTest.java","src/test/java/com/lyhn/wraith/memory/MemoryManagerPendingTest.java","src/test/java/com/lyhn/wraith/memory/MemoryExtractionServiceTest.java"]}
+{"source":"src/main/java/com/lyhn/wraith/memory/PendingMemoryStore.java","focus":"核对待确认队列跨重启持久化和按项目筛选结果","tests":["src/test/java/com/lyhn/wraith/memory/PendingMemoryStoreTest.java","src/test/java/com/lyhn/wraith/memory/MemoryExtractionServiceTest.java"]}
