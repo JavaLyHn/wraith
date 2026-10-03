@@ -154,3 +154,4 @@
 {"source":"src/main/java/com/lyhn/wraith/mcp/transport/StdioTransport.java","focus":"核对标准错误中 UTF-8 与 GBK 文本的解码顺序和异常回退","tests":["src/test/java/com/lyhn/wraith/mcp/transport/StdioStderrDecodeTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/mcp/transport/StreamableHttpTransport.java","focus":"检查多条流式消息分发以及会话标识的复用和关闭","tests":["src/test/java/com/lyhn/wraith/mcp/transport/StreamableHttpTransportTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/memory/ContextCompressor.java","focus":"确认提取稳定事实时排除临时任务和模型猜测","tests":["src/test/java/com/lyhn/wraith/memory/ContextCompressorExtractTest.java","src/test/java/com/lyhn/wraith/memory/MemoryExtractionServiceTest.java"]}
+{"source":"src/main/java/com/lyhn/wraith/memory/ConversationHistoryCompactor.java","focus":"压缩切分保留工具调用和结果配对且摘要失败时原历史不变","tests":["src/test/java/com/lyhn/wraith/memory/ConversationHistoryCompactorTest.java"]}
