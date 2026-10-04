@@ -68,3 +68,6 @@
 {"group":"记忆管理","q":"压缩旧消息时哪个步骤把历史分成每五条一组并分别生成摘要？","path":"memory/ContextCompressor.java","method":"mapPhase(List<MemoryEntry>)"}
 {"group":"记忆管理","q":"多段短期记忆摘要如何被拼接并合并为更短的文本？","path":"memory/ContextCompressor.java","method":"reducePhase(List<String>)"}
 {"group":"记忆管理","q":"提取长期记忆时，如何排除只在当前回合成立的临时指令？","path":"memory/ContextCompressor.java","method":"isPersistentFactCandidate(String)"}
+{"group":"记忆管理","q":"哪里读取控制自动记忆提取的系统属性及默认值？","path":"memory/MemoryManager.java","method":"autoExtractEnabled()"}
+{"group":"记忆管理","q":"清空会话后异步提取还能看到旧消息，调用线程在哪里提前复制了历史？","path":"memory/MemoryManager.java","method":"triggerAutoExtractionAsync(String)"}
+{"group":"记忆管理","q":"从会话提取的事实经过哪些检查才会进入待确认列表？","path":"memory/MemoryExtractionService.java","method":"extractFromSession(List<MemoryEntry>, String, String, Supplier<String>, String)"}
