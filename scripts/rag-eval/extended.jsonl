@@ -71,3 +71,6 @@
 {"group":"记忆管理","q":"哪里读取控制自动记忆提取的系统属性及默认值？","path":"memory/MemoryManager.java","method":"autoExtractEnabled()"}
 {"group":"记忆管理","q":"清空会话后异步提取还能看到旧消息，调用线程在哪里提前复制了历史？","path":"memory/MemoryManager.java","method":"triggerAutoExtractionAsync(String)"}
 {"group":"记忆管理","q":"从会话提取的事实经过哪些检查才会进入待确认列表？","path":"memory/MemoryExtractionService.java","method":"extractFromSession(List<MemoryEntry>, String, String, Supplier<String>, String)"}
+{"group":"记忆管理","q":"两个窗口同时接受同一条候选记忆，怎样避免重复写入？","path":"memory/MemoryManager.java","method":"approvePending(String)"}
+{"group":"记忆管理","q":"用新偏好替换旧偏好时，怎么确认旧事实属于当前项目可见范围？","path":"memory/MemoryManager.java","method":"approvePendingReplacing(String, String)"}
+{"group":"记忆管理","q":"用户拒绝一条待确认事实时哪个方法负责校验可见性并移除它？","path":"memory/MemoryManager.java","method":"rejectPending(String)"}
