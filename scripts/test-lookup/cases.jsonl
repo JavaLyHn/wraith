@@ -161,3 +161,4 @@
 {"path":"src/test/java/com/lyhn/wraith/mcp/McpClientTest.java","test":"initializeSendsHandshakeAndInitializedNotification","q":"MCP 客户端握手完成后是否还会向服务端发送初始化完成通知？"}
 {"path":"src/test/java/com/lyhn/wraith/mcp/McpServerManagerTest.java","test":"boundedStartupWaitReturnsWhileSlowServerContinuesStarting","q":"有个 MCP 服务启动很慢，等待超时后还会继续在后台初始化吗？"}
 {"path":"src/test/java/com/lyhn/wraith/mcp/McpToolRegistrationTest.java","test":"replaceMcpToolsForServerAtomicallyReplacesOnlyThatServer","q":"刷新某台 MCP 服务器的工具清单时会误删其他服务器的工具吗？"}
+{"path":"src/test/java/com/lyhn/wraith/mcp/config/BuiltInBrowserServerTest.java","test":"userDisableWins","q":"用户手动禁用浏览器 MCP 后，加载内置服务时会重新启用它吗？"}
