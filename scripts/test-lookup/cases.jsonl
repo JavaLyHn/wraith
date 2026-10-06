@@ -178,3 +178,4 @@
 {"path":"src/test/java/com/lyhn/wraith/mcp/transport/StreamableHttpTransportTest.java","test":"capturesAndReusesSessionIdHeader","q":"MCP 服务通过 HTTP 返回会话标识后，下次请求还能复用它吗？"}
 {"path":"src/test/java/com/lyhn/wraith/memory/ContextCompressorExtractTest.java","test":"extractsDurableFactsAndFiltersEphemeral","q":"压缩上下文提取长期事实时，怎样过滤只在当前任务有效的信息？"}
 {"path":"src/test/java/com/lyhn/wraith/memory/ConversationHistoryCompactorTest.java","test":"preservesToolCallPairAtSplitBoundary","q":"历史对话压缩的切分点恰好落在工具调用和结果之间时，如何保留配对？"}
+{"path":"src/test/java/com/lyhn/wraith/memory/ConversationMemoryTest.java","test":"shouldEvictOldestWhenOverBudget","q":"会话记忆超过容量预算时，最早写入的条目会先被淘汰吗？"}
