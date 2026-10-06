@@ -196,3 +196,4 @@
 {"path":"src/test/java/com/lyhn/wraith/plan/PlannerTest.java","test":"createsMinimalPlanForSimpleGoalWithoutCallingLlm","q":"只给一个简单目标时，规划器能否直接生成最小计划而不请求模型？"}
 {"path":"src/test/java/com/lyhn/wraith/policy/AuditLogTest.java","test":"truncatesOversizedArgs","q":"工具调用参数太长时，写入审计日志前会截断吗？"}
 {"path":"src/test/java/com/lyhn/wraith/policy/AuditReadAcrossDaysTest.java","test":"fillsUpToNAcrossDaysNewestDayFirst","q":"审计日志跨天补齐最近几条记录后是否仍按时间升序返回？"}
+{"path":"src/test/java/com/lyhn/wraith/policy/CommandGuardTest.java","test":"allowsBenignCommands","q":"普通只读终端命令会被命令策略误拦截吗？"}
