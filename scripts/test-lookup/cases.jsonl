@@ -138,3 +138,4 @@
 {"path":"src/test/java/com/lyhn/wraith/gateway/weixin/WeixinProviderTest.java","test":"surfaceScheduledApprovalUnreachableAutoRejects","q":"微信联系不到用户时定时任务发出的审批请求会自动拒绝吗？"}
 {"path":"src/test/java/com/lyhn/wraith/git/GitStatusReaderTest.java","test":"remoteFailureDoesNotPoisonTheRestOfTheResult","q":"读取 Git 远端信息失败会导致其他仓库状态一起丢失吗？"}
 {"path":"src/test/java/com/lyhn/wraith/git/PorcelainV2ParserTest.java","test":"renameRecordTakesTheNewPath","q":"解析 Git 文件重命名记录时状态列表应显示旧路径还是新路径？"}
+{"path":"src/test/java/com/lyhn/wraith/hitl/ApprovalPolicyTest.java","test":"deterministicCodeSearchDoesNotRequireApproval","q":"使用精确代码搜索工具定位源码时是否需要人工批准？"}
