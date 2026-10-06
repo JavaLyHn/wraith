@@ -168,3 +168,4 @@
 {"path":"src/test/java/com/lyhn/wraith/mcp/mention/AtMentionCompleterTest.java","test":"filtersByPrefix","q":"输入部分 MCP 资源名后，补全菜单会按前缀过滤吗？"}
 {"path":"src/test/java/com/lyhn/wraith/mcp/mention/AtMentionExpanderTest.java","test":"insertsErrorBlockWhenReadFails","q":"用户引用的 MCP 资源读取失败时，展开后的消息里如何展示错误？"}
 {"path":"src/test/java/com/lyhn/wraith/mcp/mention/AtMentionParserTest.java","test":"ignoresMentionsInsideQuotes","q":"命令行输入中被引号包住的资源引用会触发解析吗？"}
+{"path":"src/test/java/com/lyhn/wraith/mcp/notifications/NotificationRouterTest.java","test":"ignoresMessagesWithIdBecauseTheyAreRequestsOrResponses","q":"带请求编号的 JSON-RPC 消息会被当成通知分发吗？"}
