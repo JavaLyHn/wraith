@@ -145,3 +145,4 @@
 {"path":"src/test/java/com/lyhn/wraith/hitl/RendererHitlHandlerTest.java","test":"nullResultFromRendererBecomesReject","q":"交互渲染器没有返回任何审批结果时会默认拒绝调用吗？"}
 {"path":"src/test/java/com/lyhn/wraith/hitl/SwitchableHitlHandlerTest.java","test":"delegatesToCurrentHandlerAndForwardsSessionStateOperations","q":"切换审批处理器后清空会话授权的操作会转发给新的处理器吗？"}
 {"path":"src/test/java/com/lyhn/wraith/hitl/TerminalHitlHandlerTest.java","test":"mInputWithInvalidJsonReprompts","q":"终端审批时选择修改参数却输入无效 JSON 会要求重新填写吗？"}
+{"path":"src/test/java/com/lyhn/wraith/image/ClipboardImageTest.java","test":"grabAlwaysReturnsResultAndNeverThrows","q":"剪贴板图片读取失败时能否返回错误说明而不抛异常？"}
