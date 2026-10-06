@@ -190,3 +190,4 @@
 {"path":"src/test/java/com/lyhn/wraith/memory/MemorySafetyTest.java","test":"allowsBenign","q":"用户只提到偏好使用密码管理器，会被记忆安全检查误判为敏感信息吗？"}
 {"path":"src/test/java/com/lyhn/wraith/memory/PendingMemoryStoreTest.java","test":"listFiltersByProjectPlusGlobal","q":"查看待确认记忆列表时，会同时显示当前项目和全局候选吗？"}
 {"path":"src/test/java/com/lyhn/wraith/memory/TokenBudgetTest.java","test":"shouldRespectCustomTriggerRatio","q":"自定义上下文压缩比例后，Token 预算何时判定需要压缩？"}
+{"path":"src/test/java/com/lyhn/wraith/plan/ExecutionPlanTest.java","test":"executionBatchesFollowDagLayers","q":"执行计划里的任务按依赖图分层后，每一批可以运行哪些步骤？"}
