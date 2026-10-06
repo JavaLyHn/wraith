@@ -193,3 +193,4 @@
 {"path":"src/test/java/com/lyhn/wraith/plan/ExecutionPlanTest.java","test":"executionBatchesFollowDagLayers","q":"执行计划里的任务按依赖图分层后，每一批可以运行哪些步骤？"}
 {"path":"src/test/java/com/lyhn/wraith/plan/PlanJsonTest.java","test":"bracesInsideStrings","q":"规划模型返回的字符串里含有大括号，提取计划 JSON 会提前截断吗？"}
 {"path":"src/test/java/com/lyhn/wraith/plan/PlannerContextInjectionTest.java","test":"simpleGoal_nonBlankContext_bypassesFastPath_andInjectsContext","q":"简单目标附带额外上下文时，会跳过快速规划并把上下文传给模型吗？"}
+{"path":"src/test/java/com/lyhn/wraith/plan/PlannerTest.java","test":"createsMinimalPlanForSimpleGoalWithoutCallingLlm","q":"只给一个简单目标时，规划器能否直接生成最小计划而不请求模型？"}
