@@ -149,3 +149,4 @@
 {"path":"src/test/java/com/lyhn/wraith/image/ImageProcessorTest.java","test":"fallsBackToJpegOnlyWhenPngExceedsApiLimit","q":"处理图片附件时是否只有无损 PNG 超过接口限制才会转成 JPEG？"}
 {"path":"src/test/java/com/lyhn/wraith/image/ImageReferenceParserTest.java","test":"barePathStopsAtFullWidthPunctuation","q":"粘贴图片路径后紧跟中文标点时怎样避免把标点算进文件名？"}
 {"path":"src/test/java/com/lyhn/wraith/llm/AbstractOpenAiCompatibleClientImageInputTest.java","test":"deepseekClientUsesHttp11ForStreamingCalls","q":"DeepSeek 的流式对话请求是否固定使用 HTTP/1.1？"}
+{"path":"src/test/java/com/lyhn/wraith/llm/AnthropicClientTest.java","test":"buildRequestCoalescesConsecutiveToolResultsIntoSingleUserMessage","q":"向 Anthropic 回传多个连续工具结果时会合并成一条用户消息吗？"}
