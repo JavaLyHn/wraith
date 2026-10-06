@@ -155,3 +155,4 @@
 {"path":"src/test/java/com/lyhn/wraith/llm/GenericOpenAiClientTest.java","test":"appendsChatCompletionsToBaseUrl","q":"给自定义 OpenAI 服务只填基础地址，聊天接口路径会自动补齐吗？"}
 {"path":"src/test/java/com/lyhn/wraith/llm/LlmClientFactoryFallbackTest.java","test":"firstConfiguredWinsWhenNoDefault","q":"配了多家模型但没指定默认项时，启动会选哪一家？"}
 {"path":"src/test/java/com/lyhn/wraith/llm/LlmClientFactoryRoutingTest.java","test":"explicitOpenAiProtocolIsHonoredForAnthropicNamedProvider","q":"服务商名为 Anthropic 却明确指定 OpenAI 协议，会创建哪种客户端？"}
+{"path":"src/test/java/com/lyhn/wraith/llm/LlmClientFactoryTest.java","test":"createsKimiClientFromMoonshotAliasAndCustomBaseUrl","q":"用 Moonshot 别名配置 Kimi 后还能使用自定义服务地址吗？"}
