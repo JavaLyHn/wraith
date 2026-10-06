@@ -153,3 +153,4 @@
 {"path":"src/test/java/com/lyhn/wraith/llm/CompositeStreamListenerTest.java","test":"hasStreamedOutput_trueIfAnyMemberReturnsTrue","q":"组合流监听器中只有一个已输出正文，整轮算已输出吗？"}
 {"path":"src/test/java/com/lyhn/wraith/llm/FreeLlmApiClientReasoningEchoTest.java","test":"omitsReasoningContentWhenModelNeverProducedAny","q":"FreeLlmApi 模型没返回推理内容时，历史消息还会带推理字段吗？"}
 {"path":"src/test/java/com/lyhn/wraith/llm/GenericOpenAiClientTest.java","test":"appendsChatCompletionsToBaseUrl","q":"给自定义 OpenAI 服务只填基础地址，聊天接口路径会自动补齐吗？"}
+{"path":"src/test/java/com/lyhn/wraith/llm/LlmClientFactoryFallbackTest.java","test":"firstConfiguredWinsWhenNoDefault","q":"配了多家模型但没指定默认项时，启动会选哪一家？"}
