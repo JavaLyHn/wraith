@@ -191,3 +191,4 @@
 {"path":"src/test/java/com/lyhn/wraith/memory/PendingMemoryStoreTest.java","test":"listFiltersByProjectPlusGlobal","q":"查看待确认记忆列表时，会同时显示当前项目和全局候选吗？"}
 {"path":"src/test/java/com/lyhn/wraith/memory/TokenBudgetTest.java","test":"shouldRespectCustomTriggerRatio","q":"自定义上下文压缩比例后，Token 预算何时判定需要压缩？"}
 {"path":"src/test/java/com/lyhn/wraith/plan/ExecutionPlanTest.java","test":"executionBatchesFollowDagLayers","q":"执行计划里的任务按依赖图分层后，每一批可以运行哪些步骤？"}
+{"path":"src/test/java/com/lyhn/wraith/plan/PlanJsonTest.java","test":"bracesInsideStrings","q":"规划模型返回的字符串里含有大括号，提取计划 JSON 会提前截断吗？"}
