@@ -204,3 +204,4 @@
 {"path":"src/test/java/com/lyhn/wraith/policy/sandbox/PowerShellBomTest.java","test":"materializedLauncherKeepsBom","q":"从资源中释放 PowerShell 启动脚本后，文件头的编码标记还在吗？"}
 {"path":"src/test/java/com/lyhn/wraith/policy/sandbox/SandboxProbeVerdictTest.java","test":"conclusionMustNotClaimHealthyWhenLauncherFailed","q":"沙箱启动器本身运行失败时，诊断结论会误报隔离正常吗？"}
 {"path":"src/test/java/com/lyhn/wraith/policy/sandbox/SeatbeltProfileTest.java","test":"networkOnProfileOmitsNetworkDenyButKeepsWriteConfinement","q":"给 macOS 沙箱开放网络后，原有的写入范围限制还有效吗？"}
+{"path":"src/test/java/com/lyhn/wraith/policy/sandbox/ShellCommandTest.java","test":"windowsFallsBackToBareCmd","q":"Windows 没有配置命令解释器环境变量时，会回退到哪个终端？"}
