@@ -187,3 +187,4 @@
 {"path":"src/test/java/com/lyhn/wraith/memory/MemoryManagerPendingTest.java","test":"approveIsAtomicClaim_secondApproveOfSameIdFails","q":"同一条待确认记忆被连续审批两次，能防止重复入库吗？"}
 {"path":"src/test/java/com/lyhn/wraith/memory/MemoryManagerTest.java","test":"shouldCompressBeforeShortTermMemoryEvictsOldEntries","q":"短期记忆快满时，会先压缩内容再淘汰旧条目吗？"}
 {"path":"src/test/java/com/lyhn/wraith/memory/MemoryRetrieverTest.java","test":"shouldNotInjectCurrentShortTermConversationAsMemoryContext","q":"召回记忆构建提示词时，会重复注入当前会话的短期对话吗？"}
+{"path":"src/test/java/com/lyhn/wraith/memory/MemorySafetyTest.java","test":"allowsBenign","q":"用户只提到偏好使用密码管理器，会被记忆安全检查误判为敏感信息吗？"}
