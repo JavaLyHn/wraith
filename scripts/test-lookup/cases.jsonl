@@ -171,3 +171,4 @@
 {"path":"src/test/java/com/lyhn/wraith/mcp/notifications/NotificationRouterTest.java","test":"ignoresMessagesWithIdBecauseTheyAreRequestsOrResponses","q":"带请求编号的 JSON-RPC 消息会被当成通知分发吗？"}
 {"path":"src/test/java/com/lyhn/wraith/mcp/protocol/McpCallToolResultTest.java","test":"oversizedImageFallsBackToTextOnly","q":"MCP 工具返回的图片过大时，能否只把文字传给模型？"}
 {"path":"src/test/java/com/lyhn/wraith/mcp/protocol/McpSchemaSanitizerTest.java","test":"downgradesAnyOfAndOneOfToObjectDescription","q":"MCP 参数中的多选一联合类型如何转换为模型能接受的结构？"}
+{"path":"src/test/java/com/lyhn/wraith/mcp/resources/McpResourceCacheTest.java","test":"invalidatedServerReturnsEmptyUntilRefreshed","q":"将 MCP 服务器的资源缓存标为失效后，刷新前还能读到旧列表吗？"}
