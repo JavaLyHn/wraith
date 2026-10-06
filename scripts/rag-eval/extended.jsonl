@@ -399,3 +399,6 @@
 {"group":"联网检索","q":"网页主容器的样式名里有 sidebar 时，如何避免把占了大半页的正文一起删掉？","path":"web/HtmlExtractor.java","method":"cleanNoise(Document)"}
 {"group":"联网检索","q":"页面带有 article 或 main 标签时，什么条件下会直接采用该区域，什么情况下还要比较其他候选？","path":"web/HtmlExtractor.java","method":"pickMainElement(Document)"}
 {"group":"联网检索","q":"网页导航区文字很多却很难被选作正文，链接文字占比是怎样影响评分的？","path":"web/HtmlExtractor.java","method":"score(Element)"}
+{"group":"联网检索","q":"把网页转成 Markdown 时，如何区分行内代码和需要保留换行的整段代码？","path":"web/HtmlExtractor.java","method":"renderElement(Element, StringBuilder, boolean)"}
+{"group":"联网检索","q":"网页有序列表的编号从哪里生成，列表项中的多行文字又怎样合并成一行？","path":"web/HtmlExtractor.java","method":"renderList(Element, StringBuilder, boolean)"}
+{"group":"联网检索","q":"网页表格单元格中本身带有竖线时，如何避免转换成 Markdown 后意外多出一列？","path":"web/HtmlExtractor.java","method":"renderTable(Element, StringBuilder)"}
