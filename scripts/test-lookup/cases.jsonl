@@ -159,3 +159,4 @@
 {"path":"src/test/java/com/lyhn/wraith/llm/ReasoningEchoAcrossClientsTest.java","test":"echoesOnToolCallTurn","q":"助手发起工具调用的那一轮，推理内容能随历史消息一起回传吗？"}
 {"path":"src/test/java/com/lyhn/wraith/lsp/LspManagerTest.java","test":"clearsDiagnosticsWhenFileBecomesValid","q":"Java 文件语法修正后，LSP 会清除之前的错误诊断吗？"}
 {"path":"src/test/java/com/lyhn/wraith/mcp/McpClientTest.java","test":"initializeSendsHandshakeAndInitializedNotification","q":"MCP 客户端握手完成后是否还会向服务端发送初始化完成通知？"}
+{"path":"src/test/java/com/lyhn/wraith/mcp/McpServerManagerTest.java","test":"boundedStartupWaitReturnsWhileSlowServerContinuesStarting","q":"有个 MCP 服务启动很慢，等待超时后还会继续在后台初始化吗？"}
