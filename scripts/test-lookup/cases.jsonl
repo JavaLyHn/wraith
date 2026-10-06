@@ -182,3 +182,4 @@
 {"path":"src/test/java/com/lyhn/wraith/memory/ExplicitMemoryHintsTest.java","test":"ignoresBrowserPreferenceWithoutExplicitRememberIntent","q":"用户只说偏好某个浏览器却没要求记住，会提取为长期偏好吗？"}
 {"path":"src/test/java/com/lyhn/wraith/memory/LongTermMemorySupersedeTest.java","test":"supersededExcludedFromGetAllAndSearchButKeptById","q":"被新记忆替换的旧事实还能通过编号查到吗？"}
 {"path":"src/test/java/com/lyhn/wraith/memory/LongTermMemoryTest.java","test":"shouldSearchChineseWithoutRelyingOnSpaces","q":"长期记忆中的中文句子没有空格，按关键词还能搜到吗？"}
+{"path":"src/test/java/com/lyhn/wraith/memory/MemoryEntryTest.java","test":"shouldEstimateTokensForMixedContent","q":"一条记忆里中英文混排时如何估算占用的 Token？"}
