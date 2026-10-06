@@ -202,3 +202,4 @@
 {"path":"src/test/java/com/lyhn/wraith/policy/sandbox/AppContainerSupportTest.java","test":"windowsWithoutPowershellIsNotReady","q":"Windows 缺少 PowerShell 时，沙箱可用性检查会报告未就绪吗？"}
 {"path":"src/test/java/com/lyhn/wraith/policy/sandbox/CommandSandboxTest.java","test":"notAvailable_failsOpenToPlainBashWithWarning","q":"命令沙箱不可用时，会回退到普通终端执行并给出警告吗？"}
 {"path":"src/test/java/com/lyhn/wraith/policy/sandbox/PowerShellBomTest.java","test":"materializedLauncherKeepsBom","q":"从资源中释放 PowerShell 启动脚本后，文件头的编码标记还在吗？"}
+{"path":"src/test/java/com/lyhn/wraith/policy/sandbox/SandboxProbeVerdictTest.java","test":"conclusionMustNotClaimHealthyWhenLauncherFailed","q":"沙箱启动器本身运行失败时，诊断结论会误报隔离正常吗？"}
