@@ -74,3 +74,6 @@
 {"group":"记忆管理","q":"两个窗口同时接受同一条候选记忆，怎样避免重复写入？","path":"memory/MemoryManager.java","method":"approvePending(String)"}
 {"group":"记忆管理","q":"用新偏好替换旧偏好时，怎么确认旧事实属于当前项目可见范围？","path":"memory/MemoryManager.java","method":"approvePendingReplacing(String, String)"}
 {"group":"记忆管理","q":"用户拒绝一条待确认事实时哪个方法负责校验可见性并移除它？","path":"memory/MemoryManager.java","method":"rejectPending(String)"}
+{"group":"记忆管理","q":"保存长期记忆时如何判断已有一条内容完全相同的记录？","path":"memory/LongTermMemory.java","method":"store(MemoryEntry)"}
+{"group":"记忆管理","q":"全局记忆能跨仓库使用，项目记忆却不能，这个范围判断在哪？","path":"memory/LongTermMemory.java","method":"isVisibleInProject(MemoryEntry, String)"}
+{"group":"记忆管理","q":"保留旧事实用于审计时，如何给它加上已被新事实替代的标记？","path":"memory/LongTermMemory.java","method":"markSuperseded(String)"}
