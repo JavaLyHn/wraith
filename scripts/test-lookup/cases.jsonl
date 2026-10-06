@@ -176,3 +176,4 @@
 {"path":"src/test/java/com/lyhn/wraith/mcp/transport/StdioResolutionHintTest.java","test":"hintNamesPathAndRestartWhenUnresolvedOnWindows","q":"Windows 找不到 MCP 启动命令时，报错会提示检查环境变量并重启吗？"}
 {"path":"src/test/java/com/lyhn/wraith/mcp/transport/StdioStderrDecodeTest.java","test":"decodesGbkBytesFromWindowsShell","q":"Windows 子进程的标准错误使用 GBK 编码，中文日志怎么避免乱码？"}
 {"path":"src/test/java/com/lyhn/wraith/mcp/transport/StreamableHttpTransportTest.java","test":"capturesAndReusesSessionIdHeader","q":"MCP 服务通过 HTTP 返回会话标识后，下次请求还能复用它吗？"}
+{"path":"src/test/java/com/lyhn/wraith/memory/ContextCompressorExtractTest.java","test":"extractsDurableFactsAndFiltersEphemeral","q":"压缩上下文提取长期事实时，怎样过滤只在当前任务有效的信息？"}
