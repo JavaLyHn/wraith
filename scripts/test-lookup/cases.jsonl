@@ -144,3 +144,4 @@
 {"path":"src/test/java/com/lyhn/wraith/hitl/HitlToolRegistryTest.java","test":"sensitiveBrowserToolBypassesApprovedAllByServerCache","q":"浏览器敏感操作是否仍要逐次审批，即使已批准整个 MCP 服务？"}
 {"path":"src/test/java/com/lyhn/wraith/hitl/RendererHitlHandlerTest.java","test":"nullResultFromRendererBecomesReject","q":"交互渲染器没有返回任何审批结果时会默认拒绝调用吗？"}
 {"path":"src/test/java/com/lyhn/wraith/hitl/SwitchableHitlHandlerTest.java","test":"delegatesToCurrentHandlerAndForwardsSessionStateOperations","q":"切换审批处理器后清空会话授权的操作会转发给新的处理器吗？"}
+{"path":"src/test/java/com/lyhn/wraith/hitl/TerminalHitlHandlerTest.java","test":"mInputWithInvalidJsonReprompts","q":"终端审批时选择修改参数却输入无效 JSON 会要求重新填写吗？"}
