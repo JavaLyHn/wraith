@@ -166,3 +166,4 @@
 {"path":"src/test/java/com/lyhn/wraith/mcp/config/McpConfigWriterTest.java","test":"upsertClearsHttpFieldsWhenWritingStdio","q":"把 MCP 服务从 HTTP 改成标准输入输出后，旧的网络配置会被清掉吗？"}
 {"path":"src/test/java/com/lyhn/wraith/mcp/jsonrpc/JsonRpcClientTest.java","test":"mapsJsonRpcErrorToException","q":"收到 JSON-RPC 错误响应时，调用方会拿到异常吗？"}
 {"path":"src/test/java/com/lyhn/wraith/mcp/mention/AtMentionCompleterTest.java","test":"filtersByPrefix","q":"输入部分 MCP 资源名后，补全菜单会按前缀过滤吗？"}
+{"path":"src/test/java/com/lyhn/wraith/mcp/mention/AtMentionExpanderTest.java","test":"insertsErrorBlockWhenReadFails","q":"用户引用的 MCP 资源读取失败时，展开后的消息里如何展示错误？"}
