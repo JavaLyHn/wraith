@@ -205,3 +205,4 @@
 {"path":"src/test/java/com/lyhn/wraith/policy/sandbox/SandboxProbeVerdictTest.java","test":"conclusionMustNotClaimHealthyWhenLauncherFailed","q":"沙箱启动器本身运行失败时，诊断结论会误报隔离正常吗？"}
 {"path":"src/test/java/com/lyhn/wraith/policy/sandbox/SeatbeltProfileTest.java","test":"networkOnProfileOmitsNetworkDenyButKeepsWriteConfinement","q":"给 macOS 沙箱开放网络后，原有的写入范围限制还有效吗？"}
 {"path":"src/test/java/com/lyhn/wraith/policy/sandbox/ShellCommandTest.java","test":"windowsFallsBackToBareCmd","q":"Windows 没有配置命令解释器环境变量时，会回退到哪个终端？"}
+{"path":"src/test/java/com/lyhn/wraith/prompt/ConfigDirInPromptTest.java","test":"windowsForbidsTilde","q":"Windows 上生成的系统提示词会提醒模型别用波浪号表示配置目录吗？"}
