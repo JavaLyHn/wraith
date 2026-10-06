@@ -183,3 +183,4 @@
 {"path":"src/test/java/com/lyhn/wraith/memory/LongTermMemorySupersedeTest.java","test":"supersededExcludedFromGetAllAndSearchButKeptById","q":"被新记忆替换的旧事实还能通过编号查到吗？"}
 {"path":"src/test/java/com/lyhn/wraith/memory/LongTermMemoryTest.java","test":"shouldSearchChineseWithoutRelyingOnSpaces","q":"长期记忆中的中文句子没有空格，按关键词还能搜到吗？"}
 {"path":"src/test/java/com/lyhn/wraith/memory/MemoryEntryTest.java","test":"shouldEstimateTokensForMixedContent","q":"一条记忆里中英文混排时如何估算占用的 Token？"}
+{"path":"src/test/java/com/lyhn/wraith/memory/MemoryExtractionServiceTest.java","test":"dropsExactDuplicateAndAttachesNearestForSimilar","q":"自动提取的记忆与已有内容相似时，如何区分重复项和待确认项？"}
