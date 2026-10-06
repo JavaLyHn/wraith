@@ -198,3 +198,4 @@
 {"path":"src/test/java/com/lyhn/wraith/policy/AuditReadAcrossDaysTest.java","test":"fillsUpToNAcrossDaysNewestDayFirst","q":"审计日志跨天补齐最近几条记录后是否仍按时间升序返回？"}
 {"path":"src/test/java/com/lyhn/wraith/policy/CommandGuardTest.java","test":"allowsBenignCommands","q":"普通只读终端命令会被命令策略误拦截吗？"}
 {"path":"src/test/java/com/lyhn/wraith/policy/PathGuardTest.java","test":"allowsNonExistingTargetForCreate","q":"在工作区新建文件时，目标还不存在能通过路径校验吗？"}
+{"path":"src/test/java/com/lyhn/wraith/policy/sandbox/AppContainerPipeSecurityTest.java","test":"daclMustGrantTheCreatingProcess","q":"Windows 沙箱启动器创建管道后，访问控制列表是否允许创建进程使用？"}
