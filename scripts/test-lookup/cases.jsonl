@@ -174,3 +174,4 @@
 {"path":"src/test/java/com/lyhn/wraith/mcp/resources/McpResourceCacheTest.java","test":"invalidatedServerReturnsEmptyUntilRefreshed","q":"将 MCP 服务器的资源缓存标为失效后，刷新前还能读到旧列表吗？"}
 {"path":"src/test/java/com/lyhn/wraith/mcp/transport/StdioCommandTest.java","test":"windows_裸名_npx_解析成_npx_cmd_的完整路径","q":"Windows 上用裸命令 npx 启动 MCP 服务时如何找到对应的脚本路径？"}
 {"path":"src/test/java/com/lyhn/wraith/mcp/transport/StdioResolutionHintTest.java","test":"hintNamesPathAndRestartWhenUnresolvedOnWindows","q":"Windows 找不到 MCP 启动命令时，报错会提示检查环境变量并重启吗？"}
+{"path":"src/test/java/com/lyhn/wraith/mcp/transport/StdioStderrDecodeTest.java","test":"decodesGbkBytesFromWindowsShell","q":"Windows 子进程的标准错误使用 GBK 编码，中文日志怎么避免乱码？"}
