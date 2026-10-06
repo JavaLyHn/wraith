@@ -185,3 +185,4 @@
 {"path":"src/test/java/com/lyhn/wraith/memory/MemoryEntryTest.java","test":"shouldEstimateTokensForMixedContent","q":"一条记忆里中英文混排时如何估算占用的 Token？"}
 {"path":"src/test/java/com/lyhn/wraith/memory/MemoryExtractionServiceTest.java","test":"dropsExactDuplicateAndAttachesNearestForSimilar","q":"自动提取的记忆与已有内容相似时，如何区分重复项和待确认项？"}
 {"path":"src/test/java/com/lyhn/wraith/memory/MemoryManagerPendingTest.java","test":"approveIsAtomicClaim_secondApproveOfSameIdFails","q":"同一条待确认记忆被连续审批两次，能防止重复入库吗？"}
+{"path":"src/test/java/com/lyhn/wraith/memory/MemoryManagerTest.java","test":"shouldCompressBeforeShortTermMemoryEvictsOldEntries","q":"短期记忆快满时，会先压缩内容再淘汰旧条目吗？"}
