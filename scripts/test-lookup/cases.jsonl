@@ -170,3 +170,4 @@
 {"path":"src/test/java/com/lyhn/wraith/mcp/mention/AtMentionParserTest.java","test":"ignoresMentionsInsideQuotes","q":"命令行输入中被引号包住的资源引用会触发解析吗？"}
 {"path":"src/test/java/com/lyhn/wraith/mcp/notifications/NotificationRouterTest.java","test":"ignoresMessagesWithIdBecauseTheyAreRequestsOrResponses","q":"带请求编号的 JSON-RPC 消息会被当成通知分发吗？"}
 {"path":"src/test/java/com/lyhn/wraith/mcp/protocol/McpCallToolResultTest.java","test":"oversizedImageFallsBackToTextOnly","q":"MCP 工具返回的图片过大时，能否只把文字传给模型？"}
+{"path":"src/test/java/com/lyhn/wraith/mcp/protocol/McpSchemaSanitizerTest.java","test":"downgradesAnyOfAndOneOfToObjectDescription","q":"MCP 参数中的多选一联合类型如何转换为模型能接受的结构？"}
