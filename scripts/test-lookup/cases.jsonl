@@ -146,3 +146,4 @@
 {"path":"src/test/java/com/lyhn/wraith/hitl/SwitchableHitlHandlerTest.java","test":"delegatesToCurrentHandlerAndForwardsSessionStateOperations","q":"切换审批处理器后清空会话授权的操作会转发给新的处理器吗？"}
 {"path":"src/test/java/com/lyhn/wraith/hitl/TerminalHitlHandlerTest.java","test":"mInputWithInvalidJsonReprompts","q":"终端审批时选择修改参数却输入无效 JSON 会要求重新填写吗？"}
 {"path":"src/test/java/com/lyhn/wraith/image/ClipboardImageTest.java","test":"grabAlwaysReturnsResultAndNeverThrows","q":"剪贴板图片读取失败时能否返回错误说明而不抛异常？"}
+{"path":"src/test/java/com/lyhn/wraith/image/ImageProcessorTest.java","test":"fallsBackToJpegOnlyWhenPngExceedsApiLimit","q":"处理图片附件时是否只有无损 PNG 超过接口限制才会转成 JPEG？"}
