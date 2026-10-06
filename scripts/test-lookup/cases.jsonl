@@ -207,3 +207,4 @@
 {"path":"src/test/java/com/lyhn/wraith/policy/sandbox/ShellCommandTest.java","test":"windowsFallsBackToBareCmd","q":"Windows 没有配置命令解释器环境变量时，会回退到哪个终端？"}
 {"path":"src/test/java/com/lyhn/wraith/prompt/ConfigDirInPromptTest.java","test":"windowsForbidsTilde","q":"Windows 上生成的系统提示词会提醒模型别用波浪号表示配置目录吗？"}
 {"path":"src/test/java/com/lyhn/wraith/prompt/CurrentModeInPromptTest.java","test":"historyStatementsAreExplicitlyInvalidated","q":"用户切换模式后，提示词如何避免模型沿用历史对话里的旧模式？"}
+{"path":"src/test/java/com/lyhn/wraith/prompt/ProjectMemoryLoaderTest.java","test":"expandsRelativeImportsInsideAllowedRootOnly","q":"项目记忆文件引用相对路径时，会展开允许目录之外的文档吗？"}
