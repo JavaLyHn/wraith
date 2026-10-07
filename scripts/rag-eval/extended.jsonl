@@ -77,3 +77,6 @@
 {"group":"记忆管理","q":"保存长期记忆时如何判断已有一条内容完全相同的记录？","path":"memory/LongTermMemory.java","method":"store(MemoryEntry)"}
 {"group":"记忆管理","q":"全局记忆能跨仓库使用，项目记忆却不能，这个范围判断在哪？","path":"memory/LongTermMemory.java","method":"isVisibleInProject(MemoryEntry, String)"}
 {"group":"记忆管理","q":"保留旧事实用于审计时，如何给它加上已被新事实替代的标记？","path":"memory/LongTermMemory.java","method":"markSuperseded(String)"}
+{"group":"记忆管理","q":"搜索用户偏好时，中文查询从哪里开始分词并去重？","path":"memory/MemoryQueryTokenizer.java","method":"tokenize(String)"}
+{"group":"记忆管理","q":"多个记忆关键词只命中一个就算匹配吗？","path":"memory/MemoryQueryTokenizer.java","method":"matches(String, Set<String>)"}
+{"group":"记忆管理","q":"对指定项目执行长期记忆关键词搜索时，在哪组合范围过滤和条数限制？","path":"memory/LongTermMemory.java","method":"search(String, int, String)"}
