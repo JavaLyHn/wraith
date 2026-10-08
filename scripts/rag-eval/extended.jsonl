@@ -80,3 +80,6 @@
 {"group":"记忆管理","q":"搜索用户偏好时，中文查询从哪里开始分词并去重？","path":"memory/MemoryQueryTokenizer.java","method":"tokenize(String)"}
 {"group":"记忆管理","q":"多个记忆关键词只命中一个就算匹配吗？","path":"memory/MemoryQueryTokenizer.java","method":"matches(String, Set<String>)"}
 {"group":"记忆管理","q":"对指定项目执行长期记忆关键词搜索时，在哪组合范围过滤和条数限制？","path":"memory/LongTermMemory.java","method":"search(String, int, String)"}
+{"group":"记忆管理","q":"记忆只匹配部分词时，时间衰减如何影响它的相关性得分？","path":"memory/MemoryRetriever.java","method":"computeRelevanceScore(MemoryEntry, String)"}
+{"group":"记忆管理","q":"长期记忆召回在哪按相关性筛选并截取指定数量？","path":"memory/MemoryRetriever.java","method":"retrieveLongTerm(String, int, String)"}
+{"group":"记忆管理","q":"将相关长期记忆拼成提示文本时，下一条放不进 Token 预算会怎样？","path":"memory/MemoryRetriever.java","method":"buildContextForQuery(String, int, String)"}
