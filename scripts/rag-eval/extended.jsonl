@@ -405,3 +405,6 @@
 {"group":"消息网关","q":"同一个用户连续发送多条 IM 消息时，网关在哪里复用已有会话？","path":"gateway/SessionRouter.java","method":"resolve(String)"}
 {"group":"消息网关","q":"用户开启新对话后，旧会话如何从网关缓存中移除并关闭？","path":"gateway/SessionRouter.java","method":"reset(String)"}
 {"group":"消息网关","q":"网关收到普通消息后，哪里把任务提交给线程池，并在模型返回空内容时给出提示？","path":"gateway/ImTurnDriver.java","method":"onMessage(InboundMsg)"}
+{"group":"消息网关","q":"网关转换 Markdown 时，为什么代码块里的空行会保留，正文中的连续空行却合并了？","path":"gateway/format/MarkdownLite.java","method":"parse(String)"}
+{"group":"消息网关","q":"聊天回复里既有加粗又有行内代码，哪段逻辑让反引号内的星号保持原样？","path":"gateway/format/MarkdownLite.java","method":"parseInline(String, boolean, boolean)"}
+{"group":"消息网关","q":"把已解析的富文本转成纯文本时，链接地址与显示文字相同会重复显示吗？","path":"gateway/format/MarkdownLite.java","method":"toPlainText(List<Line>)"}
