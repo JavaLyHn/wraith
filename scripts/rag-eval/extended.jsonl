@@ -408,3 +408,6 @@
 {"group":"消息网关","q":"网关转换 Markdown 时，为什么代码块里的空行会保留，正文中的连续空行却合并了？","path":"gateway/format/MarkdownLite.java","method":"parse(String)"}
 {"group":"消息网关","q":"聊天回复里既有加粗又有行内代码，哪段逻辑让反引号内的星号保持原样？","path":"gateway/format/MarkdownLite.java","method":"parseInline(String, boolean, boolean)"}
 {"group":"消息网关","q":"把已解析的富文本转成纯文本时，链接地址与显示文字相同会重复显示吗？","path":"gateway/format/MarkdownLite.java","method":"toPlainText(List<Line>)"}
+{"group":"消息网关","q":"飞书机器人收到群聊消息和非文本私聊消息时，分别在哪决定忽略还是提示？","path":"gateway/feishu/FeishuInbound.java","method":"classify(String, String, String, String, String, boolean, boolean, long)"}
+{"group":"消息网关","q":"从飞书消息的 JSON 内容中读取文字时，格式损坏或缺少 text 字段会返回什么？","path":"gateway/feishu/FeishuInbound.java","method":"extractText(String)"}
+{"group":"消息网关","q":"飞书机器人怎样在指定消息上添加表情回执，消息编号为空时会发出请求吗？","path":"gateway/feishu/FeishuProvider.java","method":"sendReaction(com.lark.oapi.Client, String, String)"}
