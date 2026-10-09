@@ -83,3 +83,6 @@
 {"group":"记忆管理","q":"记忆只匹配部分词时，时间衰减如何影响它的相关性得分？","path":"memory/MemoryRetriever.java","method":"computeRelevanceScore(MemoryEntry, String)"}
 {"group":"记忆管理","q":"长期记忆召回在哪按相关性筛选并截取指定数量？","path":"memory/MemoryRetriever.java","method":"retrieveLongTerm(String, int, String)"}
 {"group":"记忆管理","q":"将相关长期记忆拼成提示文本时，下一条放不进 Token 预算会怎样？","path":"memory/MemoryRetriever.java","method":"buildContextForQuery(String, int, String)"}
+{"group":"上下文压缩","q":"如何根据模型实际输入用量修正本地 Token 估算系数？","path":"context/curator/CalibratedTokenCounter.java","method":"calibrate(String, long, long)"}
+{"group":"上下文压缩","q":"历史消息的原始 Token 估算在哪里乘以当前模型的校准因子？","path":"context/curator/CalibratedTokenCounter.java","method":"estimate(String, List<Message>)"}
+{"group":"上下文压缩","q":"模型切换后估算上下文占用时，怎样判断还能不能沿用上次真实用量？","path":"context/curator/WatermarkGauge.java","method":"read(String, long)"}
