@@ -86,3 +86,6 @@
 {"group":"上下文压缩","q":"如何根据模型实际输入用量修正本地 Token 估算系数？","path":"context/curator/CalibratedTokenCounter.java","method":"calibrate(String, long, long)"}
 {"group":"上下文压缩","q":"历史消息的原始 Token 估算在哪里乘以当前模型的校准因子？","path":"context/curator/CalibratedTokenCounter.java","method":"estimate(String, List<Message>)"}
 {"group":"上下文压缩","q":"模型切换后估算上下文占用时，怎样判断还能不能沿用上次真实用量？","path":"context/curator/WatermarkGauge.java","method":"read(String, long)"}
+{"group":"上下文压缩","q":"收到真实输入 Token 时在哪里同时记录模型标识和调用时的历史估算？","path":"context/curator/WatermarkGauge.java","method":"onRealUsage(String, long, long)"}
+{"group":"上下文压缩","q":"上下文占用比例刚好等于压缩阈值时，在哪判定进入哪一档？","path":"context/curator/WatermarkGauge.java","method":"tierOf(double)"}
+{"group":"上下文压缩","q":"窗口超过阈值后需要释放多少 Token 才能降回目标水位？","path":"context/curator/WatermarkGauge.java","method":"tokensToRelease(Reading)"}
