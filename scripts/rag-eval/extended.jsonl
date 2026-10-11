@@ -411,3 +411,6 @@
 {"group":"消息网关","q":"飞书机器人收到群聊消息和非文本私聊消息时，分别在哪决定忽略还是提示？","path":"gateway/feishu/FeishuInbound.java","method":"classify(String, String, String, String, String, boolean, boolean, long)"}
 {"group":"消息网关","q":"从飞书消息的 JSON 内容中读取文字时，格式损坏或缺少 text 字段会返回什么？","path":"gateway/feishu/FeishuInbound.java","method":"extractText(String)"}
 {"group":"消息网关","q":"飞书机器人怎样在指定消息上添加表情回执，消息编号为空时会发出请求吗？","path":"gateway/feishu/FeishuProvider.java","method":"sendReaction(com.lark.oapi.Client, String, String)"}
+{"group":"消息网关","q":"飞书纯文字回复含有引号和换行符，在哪把它序列化为消息内容？","path":"gateway/feishu/FeishuProvider.java","method":"textContentJson(String)"}
+{"group":"消息网关","q":"飞书富文本里的空行、超链接和粗斜体怎样转换成按行组织的内容数组？","path":"gateway/feishu/FeishuPost.java","method":"contentJson(List<MarkdownLite.Line>)"}
+{"group":"消息网关","q":"飞书富文本内容构造完毕后，哪里指定接收人和消息类型并调用 SDK 发送？","path":"gateway/feishu/FeishuProvider.java","method":"sendPost(com.lark.oapi.Client, String, String)"}
