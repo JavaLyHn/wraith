@@ -89,3 +89,6 @@
 {"group":"上下文压缩","q":"收到真实输入 Token 时在哪里同时记录模型标识和调用时的历史估算？","path":"context/curator/WatermarkGauge.java","method":"onRealUsage(String, long, long)"}
 {"group":"上下文压缩","q":"上下文占用比例刚好等于压缩阈值时，在哪判定进入哪一档？","path":"context/curator/WatermarkGauge.java","method":"tierOf(double)"}
 {"group":"上下文压缩","q":"窗口超过阈值后需要释放多少 Token 才能降回目标水位？","path":"context/curator/WatermarkGauge.java","method":"tokensToRelease(Reading)"}
+{"group":"上下文压缩","q":"压缩时如何把保护范围延伸到整条用户消息并至少保留最近两轮？","path":"context/curator/ProtectionBoundary.java","method":"protectedFrom(List<Message>, long)"}
+{"group":"上下文压缩","q":"只有工具调用 ID 的结果消息，如何找到对应的工具名称？","path":"context/curator/ProtectionBoundary.java","method":"toolNamesById(List<Message>)"}
+{"group":"上下文压缩","q":"轻量压缩时怎么保留工具结果开头并跳过带图的用户消息？","path":"context/curator/SnipPass.java","method":"apply(List<Message>, int, ToolTierPolicy, long)"}
