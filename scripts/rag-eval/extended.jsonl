@@ -414,3 +414,6 @@
 {"group":"消息网关","q":"飞书纯文字回复含有引号和换行符，在哪把它序列化为消息内容？","path":"gateway/feishu/FeishuProvider.java","method":"textContentJson(String)"}
 {"group":"消息网关","q":"飞书富文本里的空行、超链接和粗斜体怎样转换成按行组织的内容数组？","path":"gateway/feishu/FeishuPost.java","method":"contentJson(List<MarkdownLite.Line>)"}
 {"group":"消息网关","q":"飞书富文本内容构造完毕后，哪里指定接收人和消息类型并调用 SDK 发送？","path":"gateway/feishu/FeishuProvider.java","method":"sendPost(com.lark.oapi.Client, String, String)"}
+{"group":"消息网关","q":"QQ 私聊事件中的发送人、正文和消息编号如何转换成网关统一的入站消息？","path":"gateway/qq/QqEvents.java","method":"parseC2C(JsonNode)"}
+{"group":"消息网关","q":"QQ 回复超过单条字数限制时，如何优先在换行处断开并避免下一段开头多出空行？","path":"gateway/qq/QqText.java","method":"chunk(String, int)"}
+{"group":"消息网关","q":"QQ 消息序号达到 65535 后，下一条消息如何原子地从 1 重新计数？","path":"gateway/qq/QqText.java","method":"nextMsgSeq(AtomicInteger)"}
