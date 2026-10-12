@@ -92,3 +92,6 @@
 {"group":"上下文压缩","q":"压缩时如何把保护范围延伸到整条用户消息并至少保留最近两轮？","path":"context/curator/ProtectionBoundary.java","method":"protectedFrom(List<Message>, long)"}
 {"group":"上下文压缩","q":"只有工具调用 ID 的结果消息，如何找到对应的工具名称？","path":"context/curator/ProtectionBoundary.java","method":"toolNamesById(List<Message>)"}
 {"group":"上下文压缩","q":"轻量压缩时怎么保留工具结果开头并跳过带图的用户消息？","path":"context/curator/SnipPass.java","method":"apply(List<Message>, int, ToolTierPolicy, long)"}
+{"group":"上下文压缩","q":"已经压缩过一轮后，怎样在历史中找到上一次摘要的位置？","path":"context/curator/IncrementalSummarizer.java","method":"findSummaryIdx(List<Message>)"}
+{"group":"上下文压缩","q":"做增量摘要时如何将旧摘要和新增历史合并，保留受保护的最近部分？","path":"context/curator/IncrementalSummarizer.java","method":"summarize(List<Message>, int, String, long)"}
+{"group":"上下文压缩","q":"发送给增量摘要模型的历史文本在哪里按消息角色展开？","path":"context/curator/IncrementalSummarizer.java","method":"renderTranscript(List<Message>)"}
