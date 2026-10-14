@@ -98,3 +98,6 @@
 {"group":"代码定位","q":"搜索代码时没有传 pattern，会在哪里被拦下并返回提示？","path":"tool/ToolRegistry.java","method":"grepCode(Map<String, String>)"}
 {"group":"代码定位","q":"搜索结果里显示的引擎名称和 partial 原因是在哪里拼出来的？","path":"tool/ToolRegistry.java","method":"renderGrepMatches(CodeSearchResult, String, int)"}
 {"group":"代码定位","q":"怎么把 grep 命中的文件和行号转成建议执行的 read_file 参数？","path":"tool/ToolRegistry.java","method":"appendSuggestedReads(StringBuilder, List<GrepMatch>)"}
+{"group":"代码定位","q":"什么条件下会给 rg 加上忽略大小写和固定字符串参数？","path":"tool/RipgrepCodeSearchEngine.java","method":"command(CodeSearchRequest)"}
+{"group":"代码定位","q":"ripgrep 输出的 JSON 事件如何组装为带前后文的匹配结果？","path":"tool/RipgrepCodeSearchEngine.java","method":"parseOutput(InputStream, Process, CodeSearchRequest)"}
+{"group":"代码定位","q":"Windows 上搜索出来的路径开头有点和反斜杠，在哪统一成仓库相对路径？","path":"tool/RipgrepCodeSearchEngine.java","method":"pathText(JsonNode)"}
