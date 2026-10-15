@@ -101,3 +101,6 @@
 {"group":"代码定位","q":"什么条件下会给 rg 加上忽略大小写和固定字符串参数？","path":"tool/RipgrepCodeSearchEngine.java","method":"command(CodeSearchRequest)"}
 {"group":"代码定位","q":"ripgrep 输出的 JSON 事件如何组装为带前后文的匹配结果？","path":"tool/RipgrepCodeSearchEngine.java","method":"parseOutput(InputStream, Process, CodeSearchRequest)"}
 {"group":"代码定位","q":"Windows 上搜索出来的路径开头有点和反斜杠，在哪统一成仓库相对路径？","path":"tool/RipgrepCodeSearchEngine.java","method":"pathText(JsonNode)"}
+{"group":"代码定位","q":"不使用外部 rg 时，哪个方法把同一个搜索请求交给 Java 扫描器？","path":"tool/RipgrepCodeSearchEngine.java","method":"fallback(CodeSearchRequest)"}
+{"group":"代码定位","q":"Java 扫描器如何通过文件开头的空字节跳过二进制内容？","path":"tool/JavaCodeSearchEngine.java","method":"isLikelyBinary(Path)"}
+{"group":"代码定位","q":"内置扫描引擎逐文件搜索时，在哪维护单文件的匹配条数？","path":"tool/JavaCodeSearchEngine.java","method":"collectMatches(Path, Path, Pattern, CodeSearchRequest, List<GrepMatch>, Map<String, Integer>, boolean[])"}
