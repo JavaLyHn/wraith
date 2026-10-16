@@ -420,3 +420,6 @@
 {"group":"消息网关","q":"企业微信同一条 WebSocket 连接收到订阅结果、卡片事件和普通消息时，按什么顺序分发？","path":"gateway/wecom/WecomWsClient.java","method":"handleFrame(String, OnInbound, OnStatus, OnEvent)"}
 {"group":"消息网关","q":"企业微信消息回调里的请求编号、会话类型和文本内容分别从哪些 JSON 字段取出？","path":"gateway/wecom/WecomFrames.java","method":"parseCallback(String)"}
 {"group":"消息网关","q":"企业微信单聊文字转为统一消息时，用于原路回复的是请求编号还是消息编号？","path":"gateway/wecom/WecomInbound.java","method":"classify(WecomFrames.Inbound, boolean, boolean, long)"}
+{"group":"消息网关","q":"企业微信被动回复 Markdown 时，如何把原始请求编号放进响应帧？","path":"gateway/wecom/WecomFrames.java","method":"respondMarkdownFrame(String, String)"}
+{"group":"消息网关","q":"企业微信机器人主动向指定会话推送 Markdown 时，在哪里生成新请求编号并填写会话 ID？","path":"gateway/wecom/WecomFrames.java","method":"sendMarkdownFrame(String, String)"}
+{"group":"消息网关","q":"企业微信连接建立后，在哪里安排每 30 秒发一次心跳并避免重复启动定时器？","path":"gateway/wecom/WecomWsClient.java","method":"startHeartbeat(WebSocket)"}
