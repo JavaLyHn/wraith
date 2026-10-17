@@ -107,3 +107,6 @@
 {"group":"代码定位","q":"编辑结束后，怎么判断这个文件是否需要运行诊断？","path":"lsp/LspManager.java","method":"runPostEditLspHook(String, Path)"}
 {"group":"代码定位","q":"没启动独立语言服务器时，在哪里用 JavaParser 查语法错误？","path":"lsp/LspManager.java","method":"diagnoseJava(String, Path)"}
 {"group":"代码定位","q":"改完代码得到的诊断报告如何自动进入下一轮 ReAct 对话？","path":"agent/Agent.java","method":"injectPendingLspDiagnostics()"}
+{"group":"代码定位","q":"如何一次性取出并清空本轮积攒的各文件诊断结果？","path":"lsp/LspManager.java","method":"flushPendingDiagnostics()"}
+{"group":"代码定位","q":"多条诊断超过显示上限时，哪里把它们整理成一份报告？","path":"lsp/LspDiagnosticFormatter.java","method":"format(List<LspDiagnostic>)"}
+{"group":"代码定位","q":"诊断信息里的严重程度标签是怎么映射成显示文本的？","path":"lsp/LspDiagnosticFormatter.java","method":"severityLabel(LspSeverity)"}
