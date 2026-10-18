@@ -110,3 +110,6 @@
 {"group":"代码定位","q":"如何一次性取出并清空本轮积攒的各文件诊断结果？","path":"lsp/LspManager.java","method":"flushPendingDiagnostics()"}
 {"group":"代码定位","q":"多条诊断超过显示上限时，哪里把它们整理成一份报告？","path":"lsp/LspDiagnosticFormatter.java","method":"format(List<LspDiagnostic>)"}
 {"group":"代码定位","q":"诊断信息里的严重程度标签是怎么映射成显示文本的？","path":"lsp/LspDiagnosticFormatter.java","method":"severityLabel(LspSeverity)"}
+{"group":"混合检索","q":"对 Markdown 和 Java 源码的分块方式在哪一层分流？","path":"rag/CodeChunker.java","method":"chunkFile(Path)"}
+{"group":"混合检索","q":"哪个方法从 Java AST 中提取方法签名和起止行号作为代码块？","path":"rag/CodeChunker.java","method":"chunkJavaFile(Path, String)"}
+{"group":"混合检索","q":"超长的普通文本按行累积到多大才切出下一个块？","path":"rag/CodeChunker.java","method":"chunkLargeText(String, String)"}
