@@ -113,3 +113,6 @@
 {"group":"混合检索","q":"对 Markdown 和 Java 源码的分块方式在哪一层分流？","path":"rag/CodeChunker.java","method":"chunkFile(Path)"}
 {"group":"混合检索","q":"哪个方法从 Java AST 中提取方法签名和起止行号作为代码块？","path":"rag/CodeChunker.java","method":"chunkJavaFile(Path, String)"}
 {"group":"混合检索","q":"超长的普通文本按行累积到多大才切出下一个块？","path":"rag/CodeChunker.java","method":"chunkLargeText(String, String)"}
+{"group":"混合检索","q":"提取跨文件引用时，为什么 java.util 的导入没有记录进关系表？","path":"rag/CodeAnalyzer.java","method":"extractImports(String, CompilationUnit, List<CodeRelation>)"}
+{"group":"混合检索","q":"从 AST 里提取继承、接口实现与方法调用关系的核心代码在哪？","path":"rag/CodeAnalyzer.java","method":"extractClassRelations(String, CompilationUnit, List<CodeRelation>)"}
+{"group":"混合检索","q":"遇到某个方法调用表达式，怎样沿着语法树向上找到调用者？","path":"rag/CodeAnalyzer.java","method":"findParentMethod(Node)"}
