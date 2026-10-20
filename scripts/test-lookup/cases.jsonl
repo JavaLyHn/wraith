@@ -247,3 +247,4 @@
 {"path":"src/test/java/com/lyhn/wraith/render/inline/InlineApprovalPrompterTest.java","test":"sensitiveRequestHasNoApproveAllOption","q":"遇到敏感工具调用时，终端审批菜单会隐藏“全部放行”选项吗？"}
 {"path":"src/test/java/com/lyhn/wraith/render/inline/InlineDiffRendererTest.java","test":"unchangedContentSkipsDiffOutput","q":"保存文件前后内容完全一致，还会在终端打印差异吗？"}
 {"path":"src/test/java/com/lyhn/wraith/render/inline/InlineInputBoxTest.java","test":"wideCharsCountDoubleWidth","q":"命令行输入中文时，估算换行数会把宽字符算作两列吗？"}
+{"path":"src/test/java/com/lyhn/wraith/render/inline/InlineRendererTest.java","test":"streamUsesPrintAboveWhenLineReaderIsReading","q":"用户正在编辑命令时，异步输出能通过 JLine 显示在输入行上方吗？"}
