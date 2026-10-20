@@ -251,3 +251,4 @@
 {"path":"src/test/java/com/lyhn/wraith/render/inline/InteractiveSelectorTest.java","test":"handleKeyDigitOutOfRangeIsNone","q":"交互式选择器收到超出选项范围的数字键，会误选某一项吗？"}
 {"path":"src/test/java/com/lyhn/wraith/render/inline/PinnedBannerTest.java","test":"separatorScalesToColumnWidth","q":"终端窗口宽度改变时，固定横幅下的分隔线会跟着调整吗？"}
 {"path":"src/test/java/com/lyhn/wraith/render/inline/SlashPaletteTest.java","test":"openReturnsCancelledWhenDelegateCancels","q":"没有可读的终端时，打开非空斜杠菜单会按取消处理吗？"}
+{"path":"src/test/java/com/lyhn/wraith/render/inline/TerminalCapabilitiesTest.java","test":"dumbTypeInWindowsTerminalIsAnsiCapable","q":"Windows Terminal 把终端类型报成 dumb 时还支持 ANSI 吗？"}
