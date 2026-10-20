@@ -216,3 +216,4 @@
 {"path":"src/test/java/com/lyhn/wraith/rag/CodeIndexScopeTest.java","test":"relationsNeverReferenceExcludedFiles","q":"缩小代码索引范围后，依赖关系里还会出现已排除的文件吗？"}
 {"path":"src/test/java/com/lyhn/wraith/rag/CodeIndexTest.java","test":"partialEmbedFailure_messageMustContainFailureCount","q":"建立代码索引时只有部分嵌入请求失败，完成提示会列出失败数量吗？"}
 {"path":"src/test/java/com/lyhn/wraith/rag/CodeRetrieverTest.java","test":"hybridSearchBoostsCodeKeywordsFromNaturalLanguageQuery","q":"用自然语言搜索 ReAct 循环时，代码关键词能否提升相关方法的排名？"}
+{"path":"src/test/java/com/lyhn/wraith/rag/EmbeddingClientTest.java","test":"testEmptyInputReturnsEmptyArray","q":"嵌入客户端收到空文本时会返回什么样的向量？"}
