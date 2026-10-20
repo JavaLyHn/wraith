@@ -234,3 +234,4 @@
 {"path":"src/test/java/com/lyhn/wraith/render/PlainRendererPromptChoiceTest.java","test":"promptChoiceReturnsCancelledOnInvalidNumber","q":"纯文本终端的选择菜单收到无效数字时，会按取消处理吗？"}
 {"path":"src/test/java/com/lyhn/wraith/render/PlainRendererTest.java","test":"promptApprovalApproveAllByServerForMcp","q":"在纯文本终端批准 MCP 调用时，能否一次放行同一服务器的工具？"}
 {"path":"src/test/java/com/lyhn/wraith/render/RendererDefaultMethodsTest.java","test":"defaultToolOutputMethodsAreNoOp","q":"终端渲染器未实现工具输出回调时，接收增量日志和执行结果会报错吗？"}
+{"path":"src/test/java/com/lyhn/wraith/render/RendererFactoryTest.java","test":"unknownValueFallsBackToInline","q":"渲染模式配置填了未知值，启动时会回退到内联模式吗？"}
