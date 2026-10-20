@@ -239,3 +239,4 @@
 {"path":"src/test/java/com/lyhn/wraith/render/TerminalBootstrapTest.java","test":"adviceGivesTheNativeAccessFix","q":"Windows 终端因缺少本地访问权限而降级时，会提示补充哪个 JVM 参数？"}
 {"path":"src/test/java/com/lyhn/wraith/render/TerminalDoctorTest.java","test":"reportIsRenderableUnderGbk","q":"终端诊断报告能否在使用 GBK 编码的控制台正常显示？"}
 {"path":"src/test/java/com/lyhn/wraith/render/TurnPreparationNoticeTest.java","test":"lightsUpActivityPanelImmediately","q":"开始新回合时，活动面板会立即提示正在准备工作区快照吗？"}
+{"path":"src/test/java/com/lyhn/wraith/render/inline/AnsiSeqTest.java","test":"moveCursorEmits1BasedRowCol","q":"终端定位光标的 ANSI 序列中，行号和列号是从一开始吗？"}
