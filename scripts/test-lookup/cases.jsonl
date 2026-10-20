@@ -233,3 +233,4 @@
 {"path":"src/test/java/com/lyhn/wraith/render/ChoiceModelsTest.java","test":"choiceResult_factoryCancelled","q":"构造取消选择的交互结果时，返回的选项下标是多少？"}
 {"path":"src/test/java/com/lyhn/wraith/render/PlainRendererPromptChoiceTest.java","test":"promptChoiceReturnsCancelledOnInvalidNumber","q":"纯文本终端的选择菜单收到无效数字时，会按取消处理吗？"}
 {"path":"src/test/java/com/lyhn/wraith/render/PlainRendererTest.java","test":"promptApprovalApproveAllByServerForMcp","q":"在纯文本终端批准 MCP 调用时，能否一次放行同一服务器的工具？"}
+{"path":"src/test/java/com/lyhn/wraith/render/RendererDefaultMethodsTest.java","test":"defaultToolOutputMethodsAreNoOp","q":"终端渲染器未实现工具输出回调时，接收增量日志和执行结果会报错吗？"}
