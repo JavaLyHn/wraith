@@ -212,3 +212,4 @@
 {"path":"src/test/java/com/lyhn/wraith/prompt/RuntimeContextShellTest.java","test":"darwinIsNotWindows","q":"生成终端运行环境提示时，系统名 Darwin 会被误判为 Windows 吗？"}
 {"path":"src/test/java/com/lyhn/wraith/rag/CodeAnalyzerTest.java","test":"testAnalyzeSampleService","q":"分析 Java 服务类时能同时提取父类继承和接口实现关系吗？"}
 {"path":"src/test/java/com/lyhn/wraith/rag/CodeChunkerTest.java","test":"testEmbeddingTextFormat","q":"把类代码块送入向量模型前，输入文本会包含类名和源码吗？"}
+{"path":"src/test/java/com/lyhn/wraith/rag/CodeIndexConcurrencyTest.java","test":"partialFailureReportsChunkAndFileCountsAndFirstReason","q":"并发索引时部分代码块向量化失败，能否看到受影响文件数和首个原因？"}
