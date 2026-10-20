@@ -219,3 +219,4 @@
 {"path":"src/test/java/com/lyhn/wraith/rag/EmbeddingClientTest.java","test":"testEmptyInputReturnsEmptyArray","q":"嵌入客户端收到空文本时会返回什么样的向量？"}
 {"path":"src/test/java/com/lyhn/wraith/rag/EmbeddingConfigWiringTest.java","test":"searchCodeToolUsesConfiguredBackendNotLocalOllama","q":"切换向量后端后，代码搜索工具还会调用本地 Ollama 吗？"}
 {"path":"src/test/java/com/lyhn/wraith/rag/EmbeddingDimensionMismatchTest.java","test":"mismatchThrowsWithBothDimensions","q":"查询向量与索引维度不符时，异常会同时告诉我两边的维数吗？"}
+{"path":"src/test/java/com/lyhn/wraith/rag/EmbeddingErrorHintTest.java","test":"missingModelSaysPullIt","q":"本地嵌入服务提示模型不存在时，错误说明会建议先下载模型吗？"}
