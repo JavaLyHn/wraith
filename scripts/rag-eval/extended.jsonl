@@ -426,3 +426,6 @@
 {"group":"消息网关","q":"微信网关收到一条没有文字但附带图片的消息时，在哪决定返回非文本提示？","path":"gateway/weixin/WeixinInbound.java","method":"classify(WechatMessage, String, boolean, long)"}
 {"group":"消息网关","q":"微信网关在哪里跳过重复消息，并在把普通消息交给对话执行器前开启正在输入提示？","path":"gateway/weixin/WeixinProvider.java","method":"handleInbound(IlinkClient, AtomicReference<WechatAccount>, Dedup, WechatMessage)"}
 {"group":"消息网关","q":"微信正在输入状态发送失败时，哪段代码让这一异常不影响正常聊天？","path":"gateway/weixin/WeixinProvider.java","method":"typing(IlinkClient, WechatAccount, String, String, int)"}
+{"group":"任务调度","q":"每周任务错过了本周执行时间，如何根据上次触发记录和宽限期决定是否顺延一周？","path":"automation/NextRun.java","method":"computeNextRun(Schedule, long, Long, long)"}
+{"group":"任务调度","q":"如何将任务设置里的小时和分钟与本地日期、偏移天数合并成毫秒时间戳？","path":"automation/NextRun.java","method":"atTimeOnDate(long, int, String)"}
+{"group":"任务调度","q":"用户填写了无效的 Cron 表达式，在哪里将解析异常转换为校验失败？","path":"automation/NextRun.java","method":"isValidCron(String)"}
