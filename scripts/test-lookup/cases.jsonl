@@ -240,3 +240,4 @@
 {"path":"src/test/java/com/lyhn/wraith/render/TerminalDoctorTest.java","test":"reportIsRenderableUnderGbk","q":"终端诊断报告能否在使用 GBK 编码的控制台正常显示？"}
 {"path":"src/test/java/com/lyhn/wraith/render/TurnPreparationNoticeTest.java","test":"lightsUpActivityPanelImmediately","q":"开始新回合时，活动面板会立即提示正在准备工作区快照吗？"}
 {"path":"src/test/java/com/lyhn/wraith/render/inline/AnsiSeqTest.java","test":"moveCursorEmits1BasedRowCol","q":"终端定位光标的 ANSI 序列中，行号和列号是从一开始吗？"}
+{"path":"src/test/java/com/lyhn/wraith/render/inline/BlockRegistryTest.java","test":"registerFreezesAllPriorBlocks","q":"注册新的终端折叠块后，先前的输出块会全部冻结吗？"}
