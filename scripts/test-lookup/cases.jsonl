@@ -249,3 +249,4 @@
 {"path":"src/test/java/com/lyhn/wraith/render/inline/InlineInputBoxTest.java","test":"wideCharsCountDoubleWidth","q":"命令行输入中文时，估算换行数会把宽字符算作两列吗？"}
 {"path":"src/test/java/com/lyhn/wraith/render/inline/InlineRendererTest.java","test":"streamUsesPrintAboveWhenLineReaderIsReading","q":"用户正在编辑命令时，异步输出能通过 JLine 显示在输入行上方吗？"}
 {"path":"src/test/java/com/lyhn/wraith/render/inline/InteractiveSelectorTest.java","test":"handleKeyDigitOutOfRangeIsNone","q":"交互式选择器收到超出选项范围的数字键，会误选某一项吗？"}
+{"path":"src/test/java/com/lyhn/wraith/render/inline/PinnedBannerTest.java","test":"separatorScalesToColumnWidth","q":"终端窗口宽度改变时，固定横幅下的分隔线会跟着调整吗？"}
