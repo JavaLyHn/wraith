@@ -229,3 +229,4 @@
 {"path":"src/test/java/com/lyhn/wraith/rag/RagEvalTargetsTest.java","test":"everyQueryNamesOneRealMethodChunk","q":"如何检查检索评测题指定的 Java 方法能唯一对应一个真实代码块？"}
 {"path":"src/test/java/com/lyhn/wraith/rag/RagScopeFilterTest.java","test":"skillMarkdownIsNotDocumentation","q":"过滤文档建立代码索引时，技能目录下的 Markdown 会被排除吗？"}
 {"path":"src/test/java/com/lyhn/wraith/rag/SearchResultFormatterTest.java","test":"cliFormatIncludesReadableSummaryBeforeResults","q":"命令行显示检索结果时，列表前会先给出最相关的代码入口吗？"}
+{"path":"src/test/java/com/lyhn/wraith/rag/VectorStoreTest.java","test":"testRelationStorage","q":"向量库写入两个 Java 类的继承关系后，按子类名能否读回关系类型？"}
