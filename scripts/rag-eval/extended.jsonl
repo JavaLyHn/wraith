@@ -423,3 +423,6 @@
 {"group":"消息网关","q":"企业微信被动回复 Markdown 时，如何把原始请求编号放进响应帧？","path":"gateway/wecom/WecomFrames.java","method":"respondMarkdownFrame(String, String)"}
 {"group":"消息网关","q":"企业微信机器人主动向指定会话推送 Markdown 时，在哪里生成新请求编号并填写会话 ID？","path":"gateway/wecom/WecomFrames.java","method":"sendMarkdownFrame(String, String)"}
 {"group":"消息网关","q":"企业微信连接建立后，在哪里安排每 30 秒发一次心跳并避免重复启动定时器？","path":"gateway/wecom/WecomWsClient.java","method":"startHeartbeat(WebSocket)"}
+{"group":"消息网关","q":"微信网关收到一条没有文字但附带图片的消息时，在哪决定返回非文本提示？","path":"gateway/weixin/WeixinInbound.java","method":"classify(WechatMessage, String, boolean, long)"}
+{"group":"消息网关","q":"微信网关在哪里跳过重复消息，并在把普通消息交给对话执行器前开启正在输入提示？","path":"gateway/weixin/WeixinProvider.java","method":"handleInbound(IlinkClient, AtomicReference<WechatAccount>, Dedup, WechatMessage)"}
+{"group":"消息网关","q":"微信正在输入状态发送失败时，哪段代码让这一异常不影响正常聊天？","path":"gateway/weixin/WeixinProvider.java","method":"typing(IlinkClient, WechatAccount, String, String, int)"}
