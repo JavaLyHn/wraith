@@ -243,3 +243,4 @@
 {"path":"src/test/java/com/lyhn/wraith/render/inline/BlockRegistryTest.java","test":"registerFreezesAllPriorBlocks","q":"注册新的终端折叠块后，先前的输出块会全部冻结吗？"}
 {"path":"src/test/java/com/lyhn/wraith/render/inline/BottomStatusBarTest.java","test":"contextSegmentUsesContextTokensNotUsageTotals","q":"底部状态栏的上下文占用率用的是当前窗口还是累计模型用量？"}
 {"path":"src/test/java/com/lyhn/wraith/render/inline/FoldableBlockTest.java","test":"frozenBlocksRefuseToggle","q":"终端输出块已经冻结后，用户还能切换折叠和展开状态吗？"}
+{"path":"src/test/java/com/lyhn/wraith/render/inline/InlineActivityDisplayTest.java","test":"thinkingPanelKeepsStatusOutOfLiveArea","q":"实时思考面板刷新时，状态信息会混进动态输出区域吗？"}
