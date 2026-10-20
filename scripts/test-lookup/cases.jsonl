@@ -214,3 +214,4 @@
 {"path":"src/test/java/com/lyhn/wraith/rag/CodeChunkerTest.java","test":"testEmbeddingTextFormat","q":"把类代码块送入向量模型前，输入文本会包含类名和源码吗？"}
 {"path":"src/test/java/com/lyhn/wraith/rag/CodeIndexConcurrencyTest.java","test":"partialFailureReportsChunkAndFileCountsAndFirstReason","q":"并发索引时部分代码块向量化失败，能否看到受影响文件数和首个原因？"}
 {"path":"src/test/java/com/lyhn/wraith/rag/CodeIndexScopeTest.java","test":"relationsNeverReferenceExcludedFiles","q":"缩小代码索引范围后，依赖关系里还会出现已排除的文件吗？"}
+{"path":"src/test/java/com/lyhn/wraith/rag/CodeIndexTest.java","test":"partialEmbedFailure_messageMustContainFailureCount","q":"建立代码索引时只有部分嵌入请求失败，完成提示会列出失败数量吗？"}
