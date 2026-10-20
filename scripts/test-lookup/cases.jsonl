@@ -245,3 +245,4 @@
 {"path":"src/test/java/com/lyhn/wraith/render/inline/FoldableBlockTest.java","test":"frozenBlocksRefuseToggle","q":"终端输出块已经冻结后，用户还能切换折叠和展开状态吗？"}
 {"path":"src/test/java/com/lyhn/wraith/render/inline/InlineActivityDisplayTest.java","test":"thinkingPanelKeepsStatusOutOfLiveArea","q":"实时思考面板刷新时，状态信息会混进动态输出区域吗？"}
 {"path":"src/test/java/com/lyhn/wraith/render/inline/InlineApprovalPrompterTest.java","test":"sensitiveRequestHasNoApproveAllOption","q":"遇到敏感工具调用时，终端审批菜单会隐藏“全部放行”选项吗？"}
+{"path":"src/test/java/com/lyhn/wraith/render/inline/InlineDiffRendererTest.java","test":"unchangedContentSkipsDiffOutput","q":"保存文件前后内容完全一致，还会在终端打印差异吗？"}
