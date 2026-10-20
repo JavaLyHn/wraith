@@ -224,3 +224,4 @@
 {"path":"src/test/java/com/lyhn/wraith/rag/EmbeddingRetryTest.java","test":"honorsRetryAfterHeader","q":"向量服务返回限流响应后，重试等待会遵守服务端指定的时间吗？"}
 {"path":"src/test/java/com/lyhn/wraith/rag/IndexFailureHintTest.java","test":"throttlingGetsNoConnectHint","q":"索引过程中触发限流，会被误诊断为无法连接嵌入服务吗？"}
 {"path":"src/test/java/com/lyhn/wraith/rag/IndexMetaTest.java","test":"clearProjectAlsoClearsMeta","q":"清空项目索引时，对应的模型元数据也会被删除吗？"}
+{"path":"src/test/java/com/lyhn/wraith/rag/IndexProgressDetailTest.java","test":"progressUsesFileNameNotFullPath","q":"桌面端索引进度显示的是当前文件名还是完整路径？"}
