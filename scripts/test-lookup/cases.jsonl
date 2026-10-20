@@ -253,3 +253,4 @@
 {"path":"src/test/java/com/lyhn/wraith/render/inline/SlashPaletteTest.java","test":"openReturnsCancelledWhenDelegateCancels","q":"没有可读的终端时，打开非空斜杠菜单会按取消处理吗？"}
 {"path":"src/test/java/com/lyhn/wraith/render/inline/TerminalCapabilitiesTest.java","test":"dumbTypeInWindowsTerminalIsAnsiCapable","q":"Windows Terminal 把终端类型报成 dumb 时还支持 ANSI 吗？"}
 {"path":"src/test/java/com/lyhn/wraith/render/inline/ToolCallRendererTest.java","test":"singleWebSearchCollapsedHeaderShowsQuery","q":"折叠单次网页搜索的工具调用后，标题里还能看到查询词吗？"}
+{"path":"src/test/java/com/lyhn/wraith/render/inline/TopHeaderTest.java","test":"truncatesLine1AndRuleFitsNarrowTerminal","q":"终端过窄时，顶部标题能否截短首行并让分隔线适配列宽？"}
