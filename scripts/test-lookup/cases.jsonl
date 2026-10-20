@@ -236,3 +236,4 @@
 {"path":"src/test/java/com/lyhn/wraith/render/RendererDefaultMethodsTest.java","test":"defaultToolOutputMethodsAreNoOp","q":"终端渲染器未实现工具输出回调时，接收增量日志和执行结果会报错吗？"}
 {"path":"src/test/java/com/lyhn/wraith/render/RendererFactoryTest.java","test":"unknownValueFallsBackToInline","q":"渲染模式配置填了未知值，启动时会回退到内联模式吗？"}
 {"path":"src/test/java/com/lyhn/wraith/render/RendererPromptChoiceTest.java","test":"openPaletteReturnsNegOneWhenCancelled","q":"打开命令面板后取消选择，调用方会收到哪个返回值？"}
+{"path":"src/test/java/com/lyhn/wraith/render/TerminalBootstrapTest.java","test":"adviceGivesTheNativeAccessFix","q":"Windows 终端因缺少本地访问权限而降级时，会提示补充哪个 JVM 参数？"}
