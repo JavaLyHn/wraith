@@ -119,3 +119,5 @@
 {"group":"混合检索","q":"检索层查看某个符号的关系图时，会把名字传到哪个存储方法？","path":"rag/CodeRetriever.java","method":"getRelationGraph(String)"}
 {"group":"混合检索","q":"要同时查看一个名字作为调用方和被调用方的记录，该看哪段 SQL？","path":"rag/VectorStore.java","method":"getRelations(String)"}
 {"group":"混合检索","q":"只查询当前类或方法发出的依赖边，对应哪个数据库查询？","path":"rag/VectorStore.java","method":"getOutgoingRelations(String)"}
+{"group":"混合检索","q":"中文问题里夹了英文方法名，Jieba 分词之外还怎么补全 ASCII 词？","path":"rag/RagQueryTokenizer.java","method":"tokenize(String)"}
+{"group":"混合检索","q":"单个字符、停用词为什么不会用于代码关键词召回？","path":"rag/RagQueryTokenizer.java","method":"isUsefulToken(String)"}
