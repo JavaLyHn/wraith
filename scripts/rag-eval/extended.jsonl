@@ -121,3 +121,6 @@
 {"group":"混合检索","q":"只查询当前类或方法发出的依赖边，对应哪个数据库查询？","path":"rag/VectorStore.java","method":"getOutgoingRelations(String)"}
 {"group":"混合检索","q":"中文问题里夹了英文方法名，Jieba 分词之外还怎么补全 ASCII 词？","path":"rag/RagQueryTokenizer.java","method":"tokenize(String)"}
 {"group":"混合检索","q":"单个字符、停用词为什么不会用于代码关键词召回？","path":"rag/RagQueryTokenizer.java","method":"isUsefulToken(String)"}
+{"group":"混合检索","q":"纯语义查询在哪把用户的自然语言转成向量再去检索？","path":"rag/CodeRetriever.java","method":"semanticSearch(String, int)"}
+{"group":"混合检索","q":"搜索代码块时，关键词在哪条 SQL 里与名称和正文做模糊匹配？","path":"rag/VectorStore.java","method":"searchByKeyword(String)"}
+{"group":"混合检索","q":"计算代码与查询的余弦相似度时，零向量会得到什么值？","path":"rag/VectorStore.java","method":"cosineSimilarity(float[], float[])"}
