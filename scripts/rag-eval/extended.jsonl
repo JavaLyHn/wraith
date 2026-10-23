@@ -432,3 +432,6 @@
 {"group":"任务调度","q":"调度器启动后多久检查一次到期任务，重复启动时会不会创建多个轮询线程？","path":"automation/Scheduler.java","method":"start()"}
 {"group":"任务调度","q":"调度器每次扫描任务时，如何跳过已停用或正在执行的任务并判断剩余任务是否到期？","path":"automation/Scheduler.java","method":"decideTick()"}
 {"group":"任务调度","q":"手动点击立即执行时，哪里按任务编号查找配置并避免推进原来的定时触发时间？","path":"automation/Scheduler.java","method":"requestRunNow(String)"}
+{"group":"任务调度","q":"一次定时执行从运行中变成成功或失败时，哪段逻辑写回结果、尝试投递并释放运行标记？","path":"automation/Scheduler.java","method":"fire(AutomationTask, boolean)"}
+{"group":"任务调度","q":"自动化运行历史中，哪些状态会被筛选为尚未结束的记录？","path":"automation/AutomationStore.java","method":"nonTerminalRuns()"}
+{"group":"任务调度","q":"进程重启后，在哪里把上次遗留的未完成记录标为中断并补上结束时间？","path":"automation/Scheduler.java","method":"sweepInterrupted()"}
