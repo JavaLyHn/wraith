@@ -124,3 +124,7 @@
 {"group":"混合检索","q":"纯语义查询在哪把用户的自然语言转成向量再去检索？","path":"rag/CodeRetriever.java","method":"semanticSearch(String, int)"}
 {"group":"混合检索","q":"搜索代码块时，关键词在哪条 SQL 里与名称和正文做模糊匹配？","path":"rag/VectorStore.java","method":"searchByKeyword(String)"}
 {"group":"混合检索","q":"计算代码与查询的余弦相似度时，零向量会得到什么值？","path":"rag/VectorStore.java","method":"cosineSimilarity(float[], float[])"}
+{"group":"混合检索","q":"语义召回和关键词搜索在哪合流，并对类和方法类型额外加分？","path":"rag/CodeRetriever.java","method":"hybridSearch(String, int)"}
+{"group":"混合检索","q":"同一个方法被多个词重复命中时，怎么保证双重命中奖励只加一次？","path":"rag/CodeRetriever.java","method":"mergeResult(Map<String, VectorStore.SearchResult>, VectorStore.SearchResult, Set<String>)"}
+{"group":"混合检索","q":"关键词出现在方法名、文件路径和正文里分别会加多少分？","path":"rag/CodeRetriever.java","method":"boostKeywordMatch(VectorStore.SearchResult, String)"}
+{"group":"混合检索","q":"如何避免搜索结果的前几名被同一个源文件占满？","path":"rag/CodeRetriever.java","method":"limitPerFile(List<VectorStore.SearchResult>, int, int)"}
