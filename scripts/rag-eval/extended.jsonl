@@ -429,3 +429,6 @@
 {"group":"任务调度","q":"每周任务错过了本周执行时间，如何根据上次触发记录和宽限期决定是否顺延一周？","path":"automation/NextRun.java","method":"computeNextRun(Schedule, long, Long, long)"}
 {"group":"任务调度","q":"如何将任务设置里的小时和分钟与本地日期、偏移天数合并成毫秒时间戳？","path":"automation/NextRun.java","method":"atTimeOnDate(long, int, String)"}
 {"group":"任务调度","q":"用户填写了无效的 Cron 表达式，在哪里将解析异常转换为校验失败？","path":"automation/NextRun.java","method":"isValidCron(String)"}
+{"group":"任务调度","q":"调度器启动后多久检查一次到期任务，重复启动时会不会创建多个轮询线程？","path":"automation/Scheduler.java","method":"start()"}
+{"group":"任务调度","q":"调度器每次扫描任务时，如何跳过已停用或正在执行的任务并判断剩余任务是否到期？","path":"automation/Scheduler.java","method":"decideTick()"}
+{"group":"任务调度","q":"手动点击立即执行时，哪里按任务编号查找配置并避免推进原来的定时触发时间？","path":"automation/Scheduler.java","method":"requestRunNow(String)"}
