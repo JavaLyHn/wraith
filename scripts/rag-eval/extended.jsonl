@@ -128,3 +128,6 @@
 {"group":"混合检索","q":"同一个方法被多个词重复命中时，怎么保证双重命中奖励只加一次？","path":"rag/CodeRetriever.java","method":"mergeResult(Map<String, VectorStore.SearchResult>, VectorStore.SearchResult, Set<String>)"}
 {"group":"混合检索","q":"关键词出现在方法名、文件路径和正文里分别会加多少分？","path":"rag/CodeRetriever.java","method":"boostKeywordMatch(VectorStore.SearchResult, String)"}
 {"group":"混合检索","q":"如何避免搜索结果的前几名被同一个源文件占满？","path":"rag/CodeRetriever.java","method":"limitPerFile(List<VectorStore.SearchResult>, int, int)"}
+{"group":"混合检索","q":"建索引时在哪排除 node_modules 和 target 等构建目录？","path":"rag/CodeIndex.java","method":"collectFiles(Path, List<Path>)"}
+{"group":"混合检索","q":"排除文档时为什么技能目录里的说明文件仍然可以被索引？","path":"rag/RagScopeFilter.java","method":"isDoc(String)"}
+{"group":"混合检索","q":"修改了排除测试文件的选项，怎么判断已有索引的范围和现在不同？","path":"rag/RagScopeFilter.java","method":"scopeMismatchWarning(VectorStore.IndexMeta, boolean, boolean)"}
