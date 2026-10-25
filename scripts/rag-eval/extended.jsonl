@@ -131,3 +131,6 @@
 {"group":"混合检索","q":"建索引时在哪排除 node_modules 和 target 等构建目录？","path":"rag/CodeIndex.java","method":"collectFiles(Path, List<Path>)"}
 {"group":"混合检索","q":"排除文档时为什么技能目录里的说明文件仍然可以被索引？","path":"rag/RagScopeFilter.java","method":"isDoc(String)"}
 {"group":"混合检索","q":"修改了排除测试文件的选项，怎么判断已有索引的范围和现在不同？","path":"rag/RagScopeFilter.java","method":"scopeMismatchWarning(VectorStore.IndexMeta, boolean, boolean)"}
+{"group":"混合检索","q":"设置索引构建并行度后，在哪限制允许使用的最大线程数？","path":"rag/CodeIndex.java","method":"concurrency()"}
+{"group":"混合检索","q":"大量代码块如何交给多个线程执行嵌入计算？","path":"rag/CodeIndex.java","method":"embedAll(List<CodeChunk>)"}
+{"group":"混合检索","q":"刚开始构建索引时嵌入请求一直失败，达到什么条件就会提前退出？","path":"rag/CodeIndex.java","method":"shouldAbort(int, int)"}
