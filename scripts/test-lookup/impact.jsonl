@@ -186,3 +186,4 @@
 {"source":"src/main/java/com/lyhn/wraith/prompt/PromptContext.java","focus":"核对当前模式和配置目录传入提示词后的展示与缺省行为","tests":["src/test/java/com/lyhn/wraith/prompt/PromptAssemblerTest.java","src/test/java/com/lyhn/wraith/prompt/CurrentModeInPromptTest.java","src/test/java/com/lyhn/wraith/prompt/ConfigDirInPromptTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/prompt/PromptMode.java","focus":"区分对话规划与团队模式名称并更新历史模式声明","tests":["src/test/java/com/lyhn/wraith/prompt/CurrentModeInPromptTest.java","src/test/java/com/lyhn/wraith/prompt/PromptAssemblerTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/prompt/PromptRepository.java","focus":"确认项目自定义提示词覆盖内置模式并保留基础语言段落","tests":["src/test/java/com/lyhn/wraith/prompt/PromptAssemblerTest.java"]}
+{"source":"src/main/java/com/lyhn/wraith/rag/CodeAnalyzer.java","focus":"验证从 Java 服务类提取继承实现与方法归属关系","tests":["src/test/java/com/lyhn/wraith/rag/CodeAnalyzerTest.java"]}
