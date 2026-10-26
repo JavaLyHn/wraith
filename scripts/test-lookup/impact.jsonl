@@ -221,3 +221,4 @@
 {"source":"src/main/java/com/lyhn/wraith/render/inline/InteractiveSelector.java","focus":"检查方向键导航和数字直接选择并忽略超范围的序号","tests":["src/test/java/com/lyhn/wraith/render/inline/InteractiveSelectorTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/render/inline/PinnedBanner.java","focus":"确认固定横幅的高度计入分隔线且分隔线适配当前列宽","tests":["src/test/java/com/lyhn/wraith/render/inline/PinnedBannerTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/render/inline/SlashPalette.java","focus":"验证斜杠菜单无可用选项或用户取消时返回未选择标记","tests":["src/test/java/com/lyhn/wraith/render/inline/SlashPaletteTest.java"]}
+{"source":"src/main/java/com/lyhn/wraith/render/inline/TerminalCapabilities.java","focus":"区分现代终端和普通降级终端对 ANSI 显示能力的支持","tests":["src/test/java/com/lyhn/wraith/render/inline/TerminalCapabilitiesTest.java","src/test/java/com/lyhn/wraith/render/inline/InlineRendererTest.java"]}
