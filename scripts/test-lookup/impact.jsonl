@@ -223,3 +223,4 @@
 {"source":"src/main/java/com/lyhn/wraith/render/inline/SlashPalette.java","focus":"验证斜杠菜单无可用选项或用户取消时返回未选择标记","tests":["src/test/java/com/lyhn/wraith/render/inline/SlashPaletteTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/render/inline/TerminalCapabilities.java","focus":"区分现代终端和普通降级终端对 ANSI 显示能力的支持","tests":["src/test/java/com/lyhn/wraith/render/inline/TerminalCapabilitiesTest.java","src/test/java/com/lyhn/wraith/render/inline/InlineRendererTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/render/inline/ToolCallRenderer.java","focus":"核对工具调用折叠标题中的查询词和展开后显示的文件路径","tests":["src/test/java/com/lyhn/wraith/render/inline/ToolCallRendererTest.java"]}
+{"source":"src/main/java/com/lyhn/wraith/render/inline/TopHeader.java","focus":"检查窄终端标题裁剪及缺少模型和版本时的品牌展示","tests":["src/test/java/com/lyhn/wraith/render/inline/TopHeaderTest.java"]}
