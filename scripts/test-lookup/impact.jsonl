@@ -180,3 +180,4 @@
 {"source":"src/main/java/com/lyhn/wraith/policy/sandbox/SandboxDoctor.java","focus":"区分启动器故障与隔离策略真正生效时的诊断结论","tests":["src/test/java/com/lyhn/wraith/policy/sandbox/SandboxProbeVerdictTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/policy/sandbox/SandboxKind.java","focus":"确认初始化结果区分各平台沙箱类型和未启用状态","tests":["src/test/java/com/lyhn/wraith/cli/MainInitializeResultTest.java","src/test/java/com/lyhn/wraith/cli/MainSandboxStateTest.java","src/test/java/com/lyhn/wraith/policy/sandbox/CommandSandboxTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/policy/sandbox/SeatbeltProfile.java","focus":"检查允许联网后仍保留 macOS 工作区写入限制","tests":["src/test/java/com/lyhn/wraith/policy/sandbox/SeatbeltProfileTest.java"]}
+{"source":"src/main/java/com/lyhn/wraith/policy/sandbox/ShellCommand.java","focus":"核对 Windows 命令解释器回退与不同平台终端编码","tests":["src/test/java/com/lyhn/wraith/policy/sandbox/ShellCommandTest.java"]}
