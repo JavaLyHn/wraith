@@ -194,3 +194,4 @@
 {"source":"src/main/java/com/lyhn/wraith/rag/CodeRetriever.java","focus":"确认自然语言查询中的代码关键词能提升相关方法的排名","tests":["src/test/java/com/lyhn/wraith/rag/CodeRetrieverTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/rag/EmbeddingClient.java","focus":"核对向量后端配置来源及限流重试与无效参数快速失败的区别","tests":["src/test/java/com/lyhn/wraith/rag/EmbeddingClientTest.java","src/test/java/com/lyhn/wraith/rag/EmbeddingConfigWiringTest.java","src/test/java/com/lyhn/wraith/rag/EmbeddingRetryTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/rag/EmbeddingErrorHint.java","focus":"区分本地服务未启动与远端连接失败和模型缺失的提示","tests":["src/test/java/com/lyhn/wraith/rag/EmbeddingErrorHintTest.java"]}
+{"source":"src/main/java/com/lyhn/wraith/rag/EmbeddingProbe.java","focus":"验证探测拒绝空向量并在同维度更换模型时提示索引不兼容","tests":["src/test/java/com/lyhn/wraith/rag/EmbeddingProbeTest.java"]}
