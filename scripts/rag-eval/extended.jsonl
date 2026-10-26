@@ -134,3 +134,6 @@
 {"group":"混合检索","q":"设置索引构建并行度后，在哪限制允许使用的最大线程数？","path":"rag/CodeIndex.java","method":"concurrency()"}
 {"group":"混合检索","q":"大量代码块如何交给多个线程执行嵌入计算？","path":"rag/CodeIndex.java","method":"embedAll(List<CodeChunk>)"}
 {"group":"混合检索","q":"刚开始构建索引时嵌入请求一直失败，达到什么条件就会提前退出？","path":"rag/CodeIndex.java","method":"shouldAbort(int, int)"}
+{"group":"混合检索","q":"命中多个代码文件后，搜索摘要如何选出最相关的结果？","path":"rag/SearchResultFormatter.java","method":"buildSummary(String, List<VectorStore.SearchResult>)"}
+{"group":"混合检索","q":"展示检索结果时，长路径从哪里被简化成末尾几个目录和文件名？","path":"rag/SearchResultFormatter.java","method":"shortenPath(String)"}
+{"group":"混合检索","q":"代码片段预览在哪统一不同系统的换行符并按长度截断？","path":"rag/SearchResultFormatter.java","method":"buildSnippet(String, int)"}
