@@ -171,3 +171,4 @@
 {"source":"src/main/java/com/lyhn/wraith/plan/Planner.java","focus":"区分简单目标快速规划与带额外上下文时调用模型的路径","tests":["src/test/java/com/lyhn/wraith/plan/PlannerTest.java","src/test/java/com/lyhn/wraith/plan/PlannerContextInjectionTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/plan/Task.java","focus":"检查添加依赖后的任务状态与步骤完成事件中的结果标记","tests":["src/test/java/com/lyhn/wraith/plan/ExecutionPlanTest.java","src/test/java/com/lyhn/wraith/runtime/appserver/EventStreamPlanListenerTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/policy/AuditLog.java","focus":"核对审计参数脱敏截断和跨天补齐记录后的时间顺序","tests":["src/test/java/com/lyhn/wraith/policy/AuditLogTest.java","src/test/java/com/lyhn/wraith/policy/AuditReadAcrossDaysTest.java"]}
+{"source":"src/main/java/com/lyhn/wraith/policy/CommandGuard.java","focus":"区分普通项目内命令与需要拦截的高风险系统操作","tests":["src/test/java/com/lyhn/wraith/policy/CommandGuardTest.java"]}
