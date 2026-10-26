@@ -212,3 +212,4 @@
 {"source":"src/main/java/com/lyhn/wraith/render/WraithWordmark.java","focus":"确认启动动画最后一帧中的品牌字样按终端宽度居中","tests":["src/test/java/com/lyhn/wraith/render/intro/IntroAnimationFramesTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/render/intro/IntroAnimation.java","focus":"确认动画帧不越过终端宽度且最后一帧居中显示品牌","tests":["src/test/java/com/lyhn/wraith/render/intro/IntroAnimationFramesTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/render/inline/AnsiSeq.java","focus":"检查光标行列编号和滚动区域边界对应的终端控制序列","tests":["src/test/java/com/lyhn/wraith/render/inline/AnsiSeqTest.java"]}
+{"source":"src/main/java/com/lyhn/wraith/render/inline/BlockRegistry.java","focus":"确认新工具输出块注册时冻结旧块且只允许切换末尾块","tests":["src/test/java/com/lyhn/wraith/render/inline/BlockRegistryTest.java","src/test/java/com/lyhn/wraith/render/inline/ToolCallRendererTest.java"]}
