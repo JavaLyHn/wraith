@@ -206,3 +206,4 @@
 {"source":"src/main/java/com/lyhn/wraith/render/RendererFactory.java","focus":"验证终端渲染别名及未配置或未知模式时的内联回退","tests":["src/test/java/com/lyhn/wraith/render/RendererFactoryTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/render/StatusInfo.java","focus":"确保状态栏使用实际上下文占用而非累计令牌量并避免重复展示","tests":["src/test/java/com/lyhn/wraith/render/inline/BottomStatusBarTest.java","src/test/java/com/lyhn/wraith/render/inline/InlineActivityDisplayTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/render/inline/BottomStatusBar.java","focus":"核对底栏窄屏截断和思考面板内不重复显示状态信息","tests":["src/test/java/com/lyhn/wraith/render/inline/BottomStatusBarTest.java","src/test/java/com/lyhn/wraith/render/inline/InlineActivityDisplayTest.java"]}
+{"source":"src/main/java/com/lyhn/wraith/render/TerminalBootstrap.java","focus":"检查终端后端缺失时的候选筛选和本地访问权限诊断","tests":["src/test/java/com/lyhn/wraith/render/TerminalBootstrapTest.java"]}
