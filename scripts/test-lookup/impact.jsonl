@@ -196,3 +196,4 @@
 {"source":"src/main/java/com/lyhn/wraith/rag/EmbeddingErrorHint.java","focus":"区分本地服务未启动与远端连接失败和模型缺失的提示","tests":["src/test/java/com/lyhn/wraith/rag/EmbeddingErrorHintTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/rag/EmbeddingProbe.java","focus":"验证探测拒绝空向量并在同维度更换模型时提示索引不兼容","tests":["src/test/java/com/lyhn/wraith/rag/EmbeddingProbeTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/rag/RagScopeFilter.java","focus":"核对测试和文档过滤开关独立生效且保留技能说明文件","tests":["src/test/java/com/lyhn/wraith/rag/RagScopeFilterTest.java","src/test/java/com/lyhn/wraith/rag/CodeIndexScopeTest.java","src/test/java/com/lyhn/wraith/rag/IndexScopeMetaTest.java"]}
+{"source":"src/main/java/com/lyhn/wraith/rag/SearchResultFormatter.java","focus":"确保命令行检索摘要先指出最相关入口再列出代码结果","tests":["src/test/java/com/lyhn/wraith/rag/SearchResultFormatterTest.java"]}
