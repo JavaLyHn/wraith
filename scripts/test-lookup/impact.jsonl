@@ -211,3 +211,4 @@
 {"source":"src/main/java/com/lyhn/wraith/render/TurnPreparationNotice.java","focus":"检查回合开始即显示快照准备提示且重复结束不会重复关闭","tests":["src/test/java/com/lyhn/wraith/render/TurnPreparationNoticeTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/render/WraithWordmark.java","focus":"确认启动动画最后一帧中的品牌字样按终端宽度居中","tests":["src/test/java/com/lyhn/wraith/render/intro/IntroAnimationFramesTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/render/intro/IntroAnimation.java","focus":"确认动画帧不越过终端宽度且最后一帧居中显示品牌","tests":["src/test/java/com/lyhn/wraith/render/intro/IntroAnimationFramesTest.java"]}
+{"source":"src/main/java/com/lyhn/wraith/render/inline/AnsiSeq.java","focus":"检查光标行列编号和滚动区域边界对应的终端控制序列","tests":["src/test/java/com/lyhn/wraith/render/inline/AnsiSeqTest.java"]}
