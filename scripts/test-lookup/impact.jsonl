@@ -214,3 +214,4 @@
 {"source":"src/main/java/com/lyhn/wraith/render/inline/AnsiSeq.java","focus":"检查光标行列编号和滚动区域边界对应的终端控制序列","tests":["src/test/java/com/lyhn/wraith/render/inline/AnsiSeqTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/render/inline/BlockRegistry.java","focus":"确认新工具输出块注册时冻结旧块且只允许切换末尾块","tests":["src/test/java/com/lyhn/wraith/render/inline/BlockRegistryTest.java","src/test/java/com/lyhn/wraith/render/inline/ToolCallRendererTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/render/inline/FoldableBlock.java","focus":"验证展开和收起后的渲染行数并阻止冻结块再次重绘","tests":["src/test/java/com/lyhn/wraith/render/inline/FoldableBlockTest.java","src/test/java/com/lyhn/wraith/render/inline/BlockRegistryTest.java","src/test/java/com/lyhn/wraith/render/inline/ToolCallRendererTest.java"]}
+{"source":"src/main/java/com/lyhn/wraith/render/inline/InlineActivityDisplay.java","focus":"确认空闲刷新不产生输出且思考预览不混入底部状态","tests":["src/test/java/com/lyhn/wraith/render/inline/InlineActivityDisplayTest.java"]}
