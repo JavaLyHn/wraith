@@ -227,3 +227,4 @@
 {"source":"src/main/java/com/lyhn/wraith/render/intro/IntroGate.java","focus":"核对动画开关和终端能力以及最小列宽临界点的播放条件","tests":["src/test/java/com/lyhn/wraith/render/intro/IntroGateTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/runtime/CancellationContext.java","focus":"确保父线程清除全局上下文后子线程仍保留本轮取消令牌","tests":["src/test/java/com/lyhn/wraith/runtime/CancellationContextTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/runtime/CancellationToken.java","focus":"检查跨线程取消令牌传递和计划取消后结束通知只触发一次","tests":["src/test/java/com/lyhn/wraith/agent/PlanProgressWiringTest.java","src/test/java/com/lyhn/wraith/runtime/CancellationContextTest.java"]}
+{"source":"src/main/java/com/lyhn/wraith/runtime/api/RuntimeApiServer.java","focus":"验证运行时接口的密钥请求头校验和回合事件流订阅","tests":["src/test/java/com/lyhn/wraith/runtime/api/RuntimeApiServerTest.java","src/test/java/com/lyhn/wraith/runtime/api/RuntimeApiServerHeaderTest.java"]}
