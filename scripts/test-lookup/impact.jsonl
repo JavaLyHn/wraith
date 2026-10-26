@@ -224,3 +224,4 @@
 {"source":"src/main/java/com/lyhn/wraith/render/inline/TerminalCapabilities.java","focus":"区分现代终端和普通降级终端对 ANSI 显示能力的支持","tests":["src/test/java/com/lyhn/wraith/render/inline/TerminalCapabilitiesTest.java","src/test/java/com/lyhn/wraith/render/inline/InlineRendererTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/render/inline/ToolCallRenderer.java","focus":"核对工具调用折叠标题中的查询词和展开后显示的文件路径","tests":["src/test/java/com/lyhn/wraith/render/inline/ToolCallRendererTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/render/inline/TopHeader.java","focus":"检查窄终端标题裁剪及缺少模型和版本时的品牌展示","tests":["src/test/java/com/lyhn/wraith/render/inline/TopHeaderTest.java"]}
+{"source":"src/main/java/com/lyhn/wraith/render/intro/IntroGate.java","focus":"核对动画开关和终端能力以及最小列宽临界点的播放条件","tests":["src/test/java/com/lyhn/wraith/render/intro/IntroGateTest.java"]}
