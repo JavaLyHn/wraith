@@ -182,3 +182,4 @@
 {"source":"src/main/java/com/lyhn/wraith/policy/sandbox/SeatbeltProfile.java","focus":"检查允许联网后仍保留 macOS 工作区写入限制","tests":["src/test/java/com/lyhn/wraith/policy/sandbox/SeatbeltProfileTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/policy/sandbox/ShellCommand.java","focus":"核对 Windows 命令解释器回退与不同平台终端编码","tests":["src/test/java/com/lyhn/wraith/policy/sandbox/ShellCommandTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/prompt/ProjectMemoryLoader.java","focus":"验证项目记忆按来源顺序加载并限制相对引用的展开范围","tests":["src/test/java/com/lyhn/wraith/prompt/ProjectMemoryLoaderTest.java"]}
+{"source":"src/main/java/com/lyhn/wraith/prompt/PromptAssembler.java","focus":"检查模式切换和终端环境注入以及禁用工具时的提示词裁剪","tests":["src/test/java/com/lyhn/wraith/prompt/PromptAssemblerTest.java","src/test/java/com/lyhn/wraith/prompt/ConfigDirInPromptTest.java","src/test/java/com/lyhn/wraith/prompt/CurrentModeInPromptTest.java","src/test/java/com/lyhn/wraith/prompt/RuntimeContextShellTest.java"]}
