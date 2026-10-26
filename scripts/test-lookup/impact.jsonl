@@ -218,3 +218,4 @@
 {"source":"src/main/java/com/lyhn/wraith/render/inline/InlineApprovalPrompter.java","focus":"检查取消审批按拒绝处理且敏感操作不提供全部放行","tests":["src/test/java/com/lyhn/wraith/render/inline/InlineApprovalPrompterTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/render/inline/InlineDiffRenderer.java","focus":"区分新增删除和修改行的展示并跳过内容未变的差异","tests":["src/test/java/com/lyhn/wraith/render/inline/InlineDiffRendererTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/render/inline/InlineRenderer.java","focus":"验证编辑输入时异步消息显示在上方且中文宽字符换行正确","tests":["src/test/java/com/lyhn/wraith/render/inline/InlineRendererTest.java","src/test/java/com/lyhn/wraith/render/inline/InlineInputBoxTest.java"]}
+{"source":"src/main/java/com/lyhn/wraith/render/inline/InteractiveSelector.java","focus":"检查方向键导航和数字直接选择并忽略超范围的序号","tests":["src/test/java/com/lyhn/wraith/render/inline/InteractiveSelectorTest.java"]}
