@@ -172,3 +172,5 @@
 {"source":"src/main/java/com/lyhn/wraith/plan/Task.java","focus":"检查添加依赖后的任务状态与步骤完成事件中的结果标记","tests":["src/test/java/com/lyhn/wraith/plan/ExecutionPlanTest.java","src/test/java/com/lyhn/wraith/runtime/appserver/EventStreamPlanListenerTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/policy/AuditLog.java","focus":"核对审计参数脱敏截断和跨天补齐记录后的时间顺序","tests":["src/test/java/com/lyhn/wraith/policy/AuditLogTest.java","src/test/java/com/lyhn/wraith/policy/AuditReadAcrossDaysTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/policy/CommandGuard.java","focus":"区分普通项目内命令与需要拦截的高风险系统操作","tests":["src/test/java/com/lyhn/wraith/policy/CommandGuardTest.java"]}
+{"source":"src/main/java/com/lyhn/wraith/policy/PathGuard.java","focus":"验证工作区内新文件可创建并拒绝越界路径和符号链接","tests":["src/test/java/com/lyhn/wraith/policy/PathGuardTest.java"]}
+{"source":"src/main/java/com/lyhn/wraith/policy/PolicyException.java","focus":"确认目录越界或目标路径为空时抛出明确的策略异常","tests":["src/test/java/com/lyhn/wraith/policy/PathGuardTest.java"]}
