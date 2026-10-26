@@ -217,3 +217,4 @@
 {"source":"src/main/java/com/lyhn/wraith/render/inline/InlineActivityDisplay.java","focus":"确认空闲刷新不产生输出且思考预览不混入底部状态","tests":["src/test/java/com/lyhn/wraith/render/inline/InlineActivityDisplayTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/render/inline/InlineApprovalPrompter.java","focus":"检查取消审批按拒绝处理且敏感操作不提供全部放行","tests":["src/test/java/com/lyhn/wraith/render/inline/InlineApprovalPrompterTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/render/inline/InlineDiffRenderer.java","focus":"区分新增删除和修改行的展示并跳过内容未变的差异","tests":["src/test/java/com/lyhn/wraith/render/inline/InlineDiffRendererTest.java"]}
+{"source":"src/main/java/com/lyhn/wraith/render/inline/InlineRenderer.java","focus":"验证编辑输入时异步消息显示在上方且中文宽字符换行正确","tests":["src/test/java/com/lyhn/wraith/render/inline/InlineRendererTest.java","src/test/java/com/lyhn/wraith/render/inline/InlineInputBoxTest.java"]}
