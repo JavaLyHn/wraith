@@ -174,3 +174,4 @@
 {"source":"src/main/java/com/lyhn/wraith/policy/CommandGuard.java","focus":"区分普通项目内命令与需要拦截的高风险系统操作","tests":["src/test/java/com/lyhn/wraith/policy/CommandGuardTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/policy/PathGuard.java","focus":"验证工作区内新文件可创建并拒绝越界路径和符号链接","tests":["src/test/java/com/lyhn/wraith/policy/PathGuardTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/policy/PolicyException.java","focus":"确认目录越界或目标路径为空时抛出明确的策略异常","tests":["src/test/java/com/lyhn/wraith/policy/PathGuardTest.java"]}
+{"source":"src/main/java/com/lyhn/wraith/policy/sandbox/AppContainerCommand.java","focus":"检查应用容器经 PowerShell 启动并按网络授权选择配置","tests":["src/test/java/com/lyhn/wraith/policy/sandbox/CommandSandboxTest.java"]}
