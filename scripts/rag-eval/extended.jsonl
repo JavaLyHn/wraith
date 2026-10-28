@@ -137,3 +137,6 @@
 {"group":"混合检索","q":"命中多个代码文件后，搜索摘要如何选出最相关的结果？","path":"rag/SearchResultFormatter.java","method":"buildSummary(String, List<VectorStore.SearchResult>)"}
 {"group":"混合检索","q":"展示检索结果时，长路径从哪里被简化成末尾几个目录和文件名？","path":"rag/SearchResultFormatter.java","method":"shortenPath(String)"}
 {"group":"混合检索","q":"代码片段预览在哪统一不同系统的换行符并按长度截断？","path":"rag/SearchResultFormatter.java","method":"buildSnippet(String, int)"}
+{"group":"嵌入模型","q":"超长代码块在送给嵌入模型之前会在哪里被截断？","path":"rag/EmbeddingClient.java","method":"embed(String)"}
+{"group":"嵌入模型","q":"本地 Ollama 的嵌入请求里为什么传的是 prompt 字段？","path":"rag/EmbeddingClient.java","method":"embedOllama(String)"}
+{"group":"嵌入模型","q":"OpenAI 兼容的向量接口如何组装 input 并取出向量数组？","path":"rag/EmbeddingClient.java","method":"embedOpenAICompatible(String)"}
