@@ -140,3 +140,6 @@
 {"group":"嵌入模型","q":"超长代码块在送给嵌入模型之前会在哪里被截断？","path":"rag/EmbeddingClient.java","method":"embed(String)"}
 {"group":"嵌入模型","q":"本地 Ollama 的嵌入请求里为什么传的是 prompt 字段？","path":"rag/EmbeddingClient.java","method":"embedOllama(String)"}
 {"group":"嵌入模型","q":"OpenAI 兼容的向量接口如何组装 input 并取出向量数组？","path":"rag/EmbeddingClient.java","method":"embedOpenAICompatible(String)"}
+{"group":"嵌入模型","q":"调用向量服务被限流后，在哪里决定是否重新发送请求？","path":"rag/EmbeddingClient.java","method":"postJson(String, String, boolean)"}
+{"group":"嵌入模型","q":"对方返回 Retry-After 秒数时，客户端怎样换算成等待毫秒数？","path":"rag/EmbeddingClient.java","method":"retryAfterMillis(Response)"}
+{"group":"嵌入模型","q":"向量接口没有给出等待时长时，如何计算下一次重试的退避时间？","path":"rag/EmbeddingClient.java","method":"backoffMillis(int, long)"}
