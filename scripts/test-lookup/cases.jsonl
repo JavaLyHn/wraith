@@ -271,3 +271,4 @@
 {"path":"src/test/java/com/lyhn/wraith/runtime/appserver/AppServerMcpDispatchTest.java","test":"ioExceptionMapsTo32000WithPrefix","q":"桌面端调用 MCP 操作时遇到读写异常，返回哪个 JSON-RPC 错误码？"}
 {"path":"src/test/java/com/lyhn/wraith/runtime/appserver/AppServerMcpTest.java","test":"sameWorkspaceReusesManagerViaReattach","q":"在同一工作区重建桌面会话时，能否重新挂接已有的 MCP 管理器？"}
 {"path":"src/test/java/com/lyhn/wraith/runtime/appserver/AppServerModelTest.java","test":"sessionResumeFallbackFlagAppearsWhenProviderRestoreFails","q":"恢复历史会话时原模型提供商不可用，响应里如何识别模型回退？"}
+{"path":"src/test/java/com/lyhn/wraith/runtime/appserver/AppServerProviderConfigTest.java","test":"setProviderThenListShowsItWithoutKey","q":"保存模型服务商配置后，桌面端列表会显示新条目并隐藏密钥吗？"}
