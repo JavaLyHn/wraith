@@ -267,3 +267,4 @@
 {"path":"src/test/java/com/lyhn/wraith/runtime/appserver/AppServerDaemonRequestTest.java","test":"runNowReportsGatewayNotRunning","q":"消息网关没启动时，立即执行自动化任务会返回什么提示？"}
 {"path":"src/test/java/com/lyhn/wraith/runtime/appserver/AppServerGatewayConfigTest.java","test":"gatewayConfigGetDefaultsToQqWhenNoPlatform","q":"查询网关配置时不指定平台，会默认加载 QQ 的配置吗？"}
 {"path":"src/test/java/com/lyhn/wraith/runtime/appserver/AppServerGitStatusTest.java","test":"gitStatusPreservesBranchAndChangeCountsFromRunner","q":"桌面端获取 Git 状态时，分支名和各类变更数量能否完整传递？"}
+{"path":"src/test/java/com/lyhn/wraith/runtime/appserver/AppServerInitializeAndGuardTest.java","test":"secondTurnWhileRunningIsRejected","q":"桌面端上一轮还在执行就提交下一轮，后端会拒绝并发请求吗？"}
