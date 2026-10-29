@@ -276,3 +276,4 @@
 {"path":"src/test/java/com/lyhn/wraith/runtime/appserver/AppServerSearchStatusTest.java","test":"notReadyIsAResultNotAnError","q":"桌面端查询联网搜索状态时，服务未就绪会作为正常结果返回吗？"}
 {"path":"src/test/java/com/lyhn/wraith/runtime/appserver/AppServerSessionOpsTest.java","test":"renameThenListShowsName","q":"从桌面端重命名会话后，重新获取会话列表能看到新标题吗？"}
 {"path":"src/test/java/com/lyhn/wraith/runtime/appserver/AppServerSessionTest.java","test":"sessionStartDuringTurnIsRejectedAndOriginalRunnerRemainsActive","q":"桌面回合执行中请求启动新会话被拒后，原来的执行器还能继续工作吗？"}
+{"path":"src/test/java/com/lyhn/wraith/runtime/appserver/AppServerSetApprovalModeTest.java","test":"setApprovalModeWithoutSessionErrors","q":"尚未创建桌面会话就切换审批模式，会收到什么错误？"}
