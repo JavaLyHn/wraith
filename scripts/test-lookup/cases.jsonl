@@ -293,3 +293,4 @@
 {"path":"src/test/java/com/lyhn/wraith/runtime/appserver/EventStreamTeamListenerTest.java","test":"planParsed_nullDependenciesBecomesEmptyList","q":"团队计划里某个步骤的依赖为空值时，事件中会改成空列表吗？"}
 {"path":"src/test/java/com/lyhn/wraith/runtime/appserver/EventStreamTeamReviewOutputTest.java","test":"emitTeamReviewOutput_containsSessionIdAndTurnId","q":"多智能体的审查输出事件能否关联到具体会话和当前回合？"}
 {"path":"src/test/java/com/lyhn/wraith/runtime/appserver/JsonRpcTest.java","test":"malformedLineReturnsNull","q":"桌面进程读到一行损坏的 JSON-RPC 消息时，解析器会返回什么？"}
+{"path":"src/test/java/com/lyhn/wraith/runtime/appserver/ModelCatalogTest.java","test":"providersReportBaseUrlProtocolLabel","q":"模型目录返回服务商列表时，能同时看到基础地址、协议和自定义标签吗？"}
