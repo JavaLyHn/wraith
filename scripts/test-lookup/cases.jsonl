@@ -264,3 +264,4 @@
 {"path":"src/test/java/com/lyhn/wraith/runtime/appserver/AppServerAutomationsControlPlaneTest.java","test":"runNow_writesRunNowRequestFile_drainableByRequestInbox","q":"桌面端点击立即运行后，自动化守护进程能从收件箱读到任务请求吗？"}
 {"path":"src/test/java/com/lyhn/wraith/runtime/appserver/AppServerAutomationsTest.java","test":"upsertPreservesOtherTasks","q":"桌面端更新一条自动化任务后，原有的其他定时任务还在吗？"}
 {"path":"src/test/java/com/lyhn/wraith/runtime/appserver/AppServerChoiceRespondTest.java","test":"choiceRespond_cancelledResultPropagates","q":"用户取消桌面选择弹窗后，等待选择结果的调用方能收到取消状态吗？"}
+{"path":"src/test/java/com/lyhn/wraith/runtime/appserver/AppServerDaemonRequestTest.java","test":"runNowReportsGatewayNotRunning","q":"消息网关没启动时，立即执行自动化任务会返回什么提示？"}
