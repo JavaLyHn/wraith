@@ -291,3 +291,4 @@
 {"path":"src/test/java/com/lyhn/wraith/runtime/appserver/EventStreamRendererChoiceTest.java","test":"resolveChoice_unknownIdIsIgnored","q":"桌面端回复一个已不存在的选择请求编号，会被安全忽略吗？"}
 {"path":"src/test/java/com/lyhn/wraith/runtime/appserver/EventStreamRendererTest.java","test":"thinkingBeginDeferredUntilFirstDelta","q":"没有收到第一段推理内容前，桌面事件流会提前发出思考开始通知吗？"}
 {"path":"src/test/java/com/lyhn/wraith/runtime/appserver/EventStreamTeamListenerTest.java","test":"planParsed_nullDependenciesBecomesEmptyList","q":"团队计划里某个步骤的依赖为空值时，事件中会改成空列表吗？"}
+{"path":"src/test/java/com/lyhn/wraith/runtime/appserver/EventStreamTeamReviewOutputTest.java","test":"emitTeamReviewOutput_containsSessionIdAndTurnId","q":"多智能体的审查输出事件能否关联到具体会话和当前回合？"}
