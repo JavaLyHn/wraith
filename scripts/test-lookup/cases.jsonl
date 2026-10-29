@@ -273,3 +273,4 @@
 {"path":"src/test/java/com/lyhn/wraith/runtime/appserver/AppServerModelTest.java","test":"sessionResumeFallbackFlagAppearsWhenProviderRestoreFails","q":"恢复历史会话时原模型提供商不可用，响应里如何识别模型回退？"}
 {"path":"src/test/java/com/lyhn/wraith/runtime/appserver/AppServerProviderConfigTest.java","test":"setProviderThenListShowsItWithoutKey","q":"保存模型服务商配置后，桌面端列表会显示新条目并隐藏密钥吗？"}
 {"path":"src/test/java/com/lyhn/wraith/runtime/appserver/AppServerQqPendingTest.java","test":"qqPendingClearWritesInboxRequest","q":"桌面端请求清理 QQ 待发结果时，会向守护进程收件箱写入什么？"}
+{"path":"src/test/java/com/lyhn/wraith/runtime/appserver/AppServerSearchStatusTest.java","test":"notReadyIsAResultNotAnError","q":"桌面端查询联网搜索状态时，服务未就绪会作为正常结果返回吗？"}
