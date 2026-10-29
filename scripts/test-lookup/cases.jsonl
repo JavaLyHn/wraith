@@ -284,3 +284,4 @@
 {"path":"src/test/java/com/lyhn/wraith/runtime/appserver/AppServerToolsTest.java","test":"toolsListSerializesBuiltinToolDefinitions","q":"桌面端请求工具列表时，内置工具的定义如何序列化？"}
 {"path":"src/test/java/com/lyhn/wraith/runtime/appserver/AppServerTurnModeTest.java","test":"turnSubmit_planThenNoMode_capturesInOrder","q":"上一轮指定了计划模式，下一轮未传模式时是否恢复默认执行方式？"}
 {"path":"src/test/java/com/lyhn/wraith/runtime/appserver/AppServerWorkspaceDirTest.java","test":"invalidWorkspaceDirRejectedWith32602","q":"启动桌面会话时传入无效工作目录，会返回参数错误码吗？"}
+{"path":"src/test/java/com/lyhn/wraith/runtime/appserver/CardRecordingTest.java","test":"recording_teamStepOutput_textConcatenated","q":"录制团队步骤卡片时，多次输出的文本会按顺序拼接吗？"}
