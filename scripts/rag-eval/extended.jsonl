@@ -435,3 +435,6 @@
 {"group":"任务调度","q":"一次定时执行从运行中变成成功或失败时，哪段逻辑写回结果、尝试投递并释放运行标记？","path":"automation/Scheduler.java","method":"fire(AutomationTask, boolean)"}
 {"group":"任务调度","q":"自动化运行历史中，哪些状态会被筛选为尚未结束的记录？","path":"automation/AutomationStore.java","method":"nonTerminalRuns()"}
 {"group":"任务调度","q":"进程重启后，在哪里把上次遗留的未完成记录标为中断并补上结束时间？","path":"automation/Scheduler.java","method":"sweepInterrupted()"}
+{"group":"任务调度","q":"多个定时任务共用一份状态文件时，如何只更新其中一个任务的触发时间？","path":"automation/AutomationStore.java","method":"setLastFiredAt(String, long)"}
+{"group":"任务调度","q":"自动化面板如何区分任务从未运行过和返回结果里缺少上次执行时间字段？","path":"automation/AutomationStore.java","method":"loadTasksForView()"}
+{"group":"任务调度","q":"同一次执行的状态更新如何替换旧记录，并按任务分别保留最近几次运行历史？","path":"automation/AutomationStore.java","method":"putRun(AutomationRun)"}
