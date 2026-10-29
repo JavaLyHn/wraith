@@ -441,3 +441,5 @@
 {"group":"任务调度","q":"桌面端向网关投递任务请求时，如何为同一类型的多次请求生成不同文件名？","path":"automation/RequestInbox.java","method":"write(Request)"}
 {"group":"任务调度","q":"桌面端如何判断请求已被守护进程取走，等待超时或被中断后怎样处理遗留文件？","path":"automation/DaemonRequest.java","method":"submit(RequestInbox, RequestInbox.Request, int, Waiter)"}
 {"group":"任务调度","q":"网关取到桌面的立即运行或清理 QQ 待发结果请求后，在哪里分派给相应组件？","path":"gateway/GatewayDaemon.java","method":"handleInboxRequest(RequestInbox.Request, Scheduler, Map<String, CompletableFuture<ApprovalResult>>, QqPendingStore)"}
+{"group":"结果投递","q":"定时任务的回答为空、没有投递目标或配置了未知平台时，分别会如何处理？","path":"automation/delivery/Deliverer.java","method":"deliver(AutomationTask, AutomationRunner.RunResult)"}
+{"group":"结果投递","q":"定时执行结果没有会话编号时，桌面通知如何找到对应任务最近的运行记录并打上提醒标记？","path":"automation/delivery/DesktopDeliveryAdapter.java","method":"deliver(DeliveryTarget, AutomationTask, AutomationRunner.RunResult)"}
