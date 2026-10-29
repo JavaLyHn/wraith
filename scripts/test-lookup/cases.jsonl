@@ -260,3 +260,4 @@
 {"path":"src/test/java/com/lyhn/wraith/runtime/api/RuntimeApiServerHeaderTest.java","test":"apiKeyHeaderHasNoSpace","q":"调用 Wraith 运行时接口时，传递密钥的 HTTP 请求头名称是什么？"}
 {"path":"src/test/java/com/lyhn/wraith/runtime/api/RuntimeApiServerTest.java","test":"exposesThreadTurnAndSseEvents","q":"通过运行时接口创建对话并提交回合后，能否用 SSE 订阅事件？"}
 {"path":"src/test/java/com/lyhn/wraith/runtime/appserver/AppServerApprovalRespondTest.java","test":"respondDefaultsAllowNetworkFalse","q":"桌面端回复审批请求时省略网络权限字段，会默认允许联网吗？"}
+{"path":"src/test/java/com/lyhn/wraith/runtime/appserver/AppServerArchiveRpcTest.java","test":"listForProjectDefaultsLimitToFifty","q":"按项目列出会话时未指定条数，默认查询上限是多少？"}
