@@ -297,3 +297,4 @@
 {"path":"src/test/java/com/lyhn/wraith/runtime/appserver/PlanReviewChannelTest.java","test":"requestPlanReview_notificationCarriesPlanIdGoalSteps","q":"桌面端收到计划审阅通知时，能否拿到计划编号、目标和步骤列表？"}
 {"path":"src/test/java/com/lyhn/wraith/runtime/appserver/SessionIdConsistencyTest.java","test":"rendererEventsFollowThePersistedIdAfterFirstTurn","q":"首次对话落盘后，后续渲染事件会换成持久化的会话编号吗？"}
 {"path":"src/test/java/com/lyhn/wraith/runtime/appserver/TurnAttachmentsTest.java","test":"textFileIsInjectedWithFencedBlock","q":"给对话附加文本文件时，正文会用代码围栏包起来吗？"}
+{"path":"src/test/java/com/lyhn/wraith/runtime/appserver/TurnStartedModeEchoTest.java","test":"echoAlwaysMatchesWhatActuallyRan","q":"回合启动事件里的模式和实际执行的模式会不一致吗？"}
