@@ -290,3 +290,4 @@
 {"path":"src/test/java/com/lyhn/wraith/runtime/appserver/EventStreamPlanListenerTest.java","test":"stepCompleted_success_emitsOkTrueAndResult","q":"计划步骤执行成功后，完成事件是否同时携带成功标记和步骤结果？"}
 {"path":"src/test/java/com/lyhn/wraith/runtime/appserver/EventStreamRendererChoiceTest.java","test":"resolveChoice_unknownIdIsIgnored","q":"桌面端回复一个已不存在的选择请求编号，会被安全忽略吗？"}
 {"path":"src/test/java/com/lyhn/wraith/runtime/appserver/EventStreamRendererTest.java","test":"thinkingBeginDeferredUntilFirstDelta","q":"没有收到第一段推理内容前，桌面事件流会提前发出思考开始通知吗？"}
+{"path":"src/test/java/com/lyhn/wraith/runtime/appserver/EventStreamTeamListenerTest.java","test":"planParsed_nullDependenciesBecomesEmptyList","q":"团队计划里某个步骤的依赖为空值时，事件中会改成空列表吗？"}
