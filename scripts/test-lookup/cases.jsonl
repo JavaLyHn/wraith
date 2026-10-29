@@ -288,3 +288,4 @@
 {"path":"src/test/java/com/lyhn/wraith/runtime/appserver/ContextStateAggregatorTest.java","test":"mixedCurrenciesDropCostKey","q":"汇总上下文用量时遇到不同币种，会省略无法直接相加的费用吗？"}
 {"path":"src/test/java/com/lyhn/wraith/runtime/appserver/EventStreamApprovalTest.java","test":"approvalRequestedCarriesBeforeContent","q":"桌面端收到文件编辑审批事件时，能否查看修改前的原文？"}
 {"path":"src/test/java/com/lyhn/wraith/runtime/appserver/EventStreamPlanListenerTest.java","test":"stepCompleted_success_emitsOkTrueAndResult","q":"计划步骤执行成功后，完成事件是否同时携带成功标记和步骤结果？"}
+{"path":"src/test/java/com/lyhn/wraith/runtime/appserver/EventStreamRendererChoiceTest.java","test":"resolveChoice_unknownIdIsIgnored","q":"桌面端回复一个已不存在的选择请求编号，会被安全忽略吗？"}
