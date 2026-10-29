@@ -257,3 +257,4 @@
 {"path":"src/test/java/com/lyhn/wraith/render/intro/IntroAnimationFramesTest.java","test":"hasFullWidthFillFrameFromCenterExpansion","q":"启动动画从中心向上下展开时，是否有满宽横线填满画面的帧？"}
 {"path":"src/test/java/com/lyhn/wraith/render/intro/IntroGateTest.java","test":"tooNarrowSkipsAtMinBoundary","q":"终端宽度恰好达到最低列数时，启动动画会播放还是跳过？"}
 {"path":"src/test/java/com/lyhn/wraith/runtime/CancellationContextTest.java","test":"childThreadKeepsRunTokenAfterParentClearsGlobalContext","q":"父线程清空全局取消上下文后，子线程还能拿到本次运行的取消令牌吗？"}
+{"path":"src/test/java/com/lyhn/wraith/runtime/api/RuntimeApiServerHeaderTest.java","test":"apiKeyHeaderHasNoSpace","q":"调用 Wraith 运行时接口时，传递密钥的 HTTP 请求头名称是什么？"}
