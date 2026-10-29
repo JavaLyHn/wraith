@@ -281,3 +281,4 @@
 {"path":"src/test/java/com/lyhn/wraith/runtime/appserver/AppServerTest.java","test":"streamedTurnDoesNotDuplicateReturnedTextAsFallback","q":"桌面端已收到流式正文后，回合结束时会重复展示完整回复吗？"}
 {"path":"src/test/java/com/lyhn/wraith/runtime/appserver/AppServerTestEmbeddingAsyncTest.java","test":"slowEmbeddingProbeDoesNotBlockLaterRpcs","q":"桌面端测试向量模型连接速度很慢，会阻塞后续 RPC 请求吗？"}
 {"path":"src/test/java/com/lyhn/wraith/runtime/appserver/AppServerTestProviderAsyncTest.java","test":"asyncReplyCarriesItsOwnId","q":"模型服务商的连接探测异步完成后，响应会保留原请求编号吗？"}
+{"path":"src/test/java/com/lyhn/wraith/runtime/appserver/AppServerToolsTest.java","test":"toolsListSerializesBuiltinToolDefinitions","q":"桌面端请求工具列表时，内置工具的定义如何序列化？"}
