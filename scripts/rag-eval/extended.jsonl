@@ -438,3 +438,6 @@
 {"group":"任务调度","q":"多个定时任务共用一份状态文件时，如何只更新其中一个任务的触发时间？","path":"automation/AutomationStore.java","method":"setLastFiredAt(String, long)"}
 {"group":"任务调度","q":"自动化面板如何区分任务从未运行过和返回结果里缺少上次执行时间字段？","path":"automation/AutomationStore.java","method":"loadTasksForView()"}
 {"group":"任务调度","q":"同一次执行的状态更新如何替换旧记录，并按任务分别保留最近几次运行历史？","path":"automation/AutomationStore.java","method":"putRun(AutomationRun)"}
+{"group":"任务调度","q":"桌面端向网关投递任务请求时，如何为同一类型的多次请求生成不同文件名？","path":"automation/RequestInbox.java","method":"write(Request)"}
+{"group":"任务调度","q":"桌面端如何判断请求已被守护进程取走，等待超时或被中断后怎样处理遗留文件？","path":"automation/DaemonRequest.java","method":"submit(RequestInbox, RequestInbox.Request, int, Waiter)"}
+{"group":"任务调度","q":"网关取到桌面的立即运行或清理 QQ 待发结果请求后，在哪里分派给相应组件？","path":"gateway/GatewayDaemon.java","method":"handleInboxRequest(RequestInbox.Request, Scheduler, Map<String, CompletableFuture<ApprovalResult>>, QqPendingStore)"}
