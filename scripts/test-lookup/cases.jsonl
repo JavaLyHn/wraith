@@ -266,3 +266,4 @@
 {"path":"src/test/java/com/lyhn/wraith/runtime/appserver/AppServerChoiceRespondTest.java","test":"choiceRespond_cancelledResultPropagates","q":"用户取消桌面选择弹窗后，等待选择结果的调用方能收到取消状态吗？"}
 {"path":"src/test/java/com/lyhn/wraith/runtime/appserver/AppServerDaemonRequestTest.java","test":"runNowReportsGatewayNotRunning","q":"消息网关没启动时，立即执行自动化任务会返回什么提示？"}
 {"path":"src/test/java/com/lyhn/wraith/runtime/appserver/AppServerGatewayConfigTest.java","test":"gatewayConfigGetDefaultsToQqWhenNoPlatform","q":"查询网关配置时不指定平台，会默认加载 QQ 的配置吗？"}
+{"path":"src/test/java/com/lyhn/wraith/runtime/appserver/AppServerGitStatusTest.java","test":"gitStatusPreservesBranchAndChangeCountsFromRunner","q":"桌面端获取 Git 状态时，分支名和各类变更数量能否完整传递？"}
