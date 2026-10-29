@@ -279,3 +279,4 @@
 {"path":"src/test/java/com/lyhn/wraith/runtime/appserver/AppServerSetApprovalModeTest.java","test":"setApprovalModeWithoutSessionErrors","q":"尚未创建桌面会话就切换审批模式，会收到什么错误？"}
 {"path":"src/test/java/com/lyhn/wraith/runtime/appserver/AppServerSkillsTest.java","test":"forkCreatesUserCopyOverridingProject","q":"把项目技能复制到用户目录后，新副本能否覆盖同名的项目技能？"}
 {"path":"src/test/java/com/lyhn/wraith/runtime/appserver/AppServerTest.java","test":"streamedTurnDoesNotDuplicateReturnedTextAsFallback","q":"桌面端已收到流式正文后，回合结束时会重复展示完整回复吗？"}
+{"path":"src/test/java/com/lyhn/wraith/runtime/appserver/AppServerTestEmbeddingAsyncTest.java","test":"slowEmbeddingProbeDoesNotBlockLaterRpcs","q":"桌面端测试向量模型连接速度很慢，会阻塞后续 RPC 请求吗？"}
