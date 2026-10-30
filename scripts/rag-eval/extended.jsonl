@@ -143,3 +143,6 @@
 {"group":"嵌入模型","q":"调用向量服务被限流后，在哪里决定是否重新发送请求？","path":"rag/EmbeddingClient.java","method":"postJson(String, String, boolean)"}
 {"group":"嵌入模型","q":"对方返回 Retry-After 秒数时，客户端怎样换算成等待毫秒数？","path":"rag/EmbeddingClient.java","method":"retryAfterMillis(Response)"}
 {"group":"嵌入模型","q":"向量接口没有给出等待时长时，如何计算下一次重试的退避时间？","path":"rag/EmbeddingClient.java","method":"backoffMillis(int, long)"}
+{"group":"嵌入模型","q":"桌面端从未保存嵌入模型配置时，在哪里退回读取环境变量？","path":"rag/EmbeddingClient.java","method":"fromConfig(com.lyhn.wraith.config.WraithConfig.EmbeddingConfig)"}
+{"group":"嵌入模型","q":"连接测试表单中凭据留空时如何沿用已保存的配置？","path":"rag/EmbeddingProbe.java","method":"effectiveKey(String, String)"}
+{"group":"嵌入模型","q":"连接测试成功却提示旧索引不兼容，模型名和向量维度在哪里比对？","path":"rag/EmbeddingProbe.java","method":"compatibilityWarning(VectorStore.IndexMeta, String, int)"}
