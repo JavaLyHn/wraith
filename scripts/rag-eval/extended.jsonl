@@ -146,3 +146,6 @@
 {"group":"嵌入模型","q":"桌面端从未保存嵌入模型配置时，在哪里退回读取环境变量？","path":"rag/EmbeddingClient.java","method":"fromConfig(com.lyhn.wraith.config.WraithConfig.EmbeddingConfig)"}
 {"group":"嵌入模型","q":"连接测试表单中凭据留空时如何沿用已保存的配置？","path":"rag/EmbeddingProbe.java","method":"effectiveKey(String, String)"}
 {"group":"嵌入模型","q":"连接测试成功却提示旧索引不兼容，模型名和向量维度在哪里比对？","path":"rag/EmbeddingProbe.java","method":"compatibilityWarning(VectorStore.IndexMeta, String, int)"}
+{"group":"提示词","q":"系统提示中的公共规则、模式模板和项目记忆以什么顺序组装？","path":"prompt/PromptAssembler.java","method":"assemble(PromptMode, PromptContext)"}
+{"group":"提示词","q":"模式模板里的双花括号占位符如何被运行时参数替换？","path":"prompt/PromptAssembler.java","method":"applyVariables(String, PromptContext)"}
+{"group":"提示词","q":"团队的规划者、执行者和评审者分别使用哪一份提示模板？","path":"agent/SubAgent.java","method":"promptMode()"}
