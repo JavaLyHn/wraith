@@ -443,3 +443,6 @@
 {"group":"任务调度","q":"网关取到桌面的立即运行或清理 QQ 待发结果请求后，在哪里分派给相应组件？","path":"gateway/GatewayDaemon.java","method":"handleInboxRequest(RequestInbox.Request, Scheduler, Map<String, CompletableFuture<ApprovalResult>>, QqPendingStore)"}
 {"group":"结果投递","q":"定时任务的回答为空、没有投递目标或配置了未知平台时，分别会如何处理？","path":"automation/delivery/Deliverer.java","method":"deliver(AutomationTask, AutomationRunner.RunResult)"}
 {"group":"结果投递","q":"定时执行结果没有会话编号时，桌面通知如何找到对应任务最近的运行记录并打上提醒标记？","path":"automation/delivery/DesktopDeliveryAdapter.java","method":"deliver(DeliveryTarget, AutomationTask, AutomationRunner.RunResult)"}
+{"group":"结果投递","q":"飞书的定时提醒如何将任务名称、闹钟图标和完整回答组合成一条消息？","path":"automation/delivery/FeishuDeliveryAdapter.java","method":"deliver(DeliveryTarget, AutomationTask, AutomationRunner.RunResult)"}
+{"group":"结果投递","q":"企业微信尚未建立会话时，哪个环节会跳过定时结果推送并记录原因？","path":"automation/delivery/WecomDeliveryAdapter.java","method":"deliver(DeliveryTarget, AutomationTask, AutomationRunner.RunResult)"}
+{"group":"结果投递","q":"个人微信收到定时结果前，在哪里把回答中的 Markdown 转为纯文本？","path":"automation/delivery/WeixinDeliveryAdapter.java","method":"deliver(DeliveryTarget, AutomationTask, AutomationRunner.RunResult)"}
