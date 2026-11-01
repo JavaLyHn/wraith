@@ -149,3 +149,6 @@
 {"group":"提示词","q":"系统提示中的公共规则、模式模板和项目记忆以什么顺序组装？","path":"prompt/PromptAssembler.java","method":"assemble(PromptMode, PromptContext)"}
 {"group":"提示词","q":"模式模板里的双花括号占位符如何被运行时参数替换？","path":"prompt/PromptAssembler.java","method":"applyVariables(String, PromptContext)"}
 {"group":"提示词","q":"团队的规划者、执行者和评审者分别使用哪一份提示模板？","path":"agent/SubAgent.java","method":"promptMode()"}
+{"group":"提示词","q":"同一个提示词在内置资源、个人目录和项目里都有，最终哪个生效？","path":"prompt/PromptRepository.java","method":"loadRequired(String)"}
+{"group":"提示词","q":"项目定制的提示文件不存在时，如何回退到前一层内容？","path":"prompt/PromptRepository.java","method":"overrideIfPresent(Path, String, String)"}
+{"group":"提示词","q":"用户改了基础提示词后缺少 Language 章节，在哪一步报错？","path":"prompt/PromptAssembler.java","method":"validateLanguageSection(String, String)"}
