@@ -446,3 +446,6 @@
 {"group":"结果投递","q":"飞书的定时提醒如何将任务名称、闹钟图标和完整回答组合成一条消息？","path":"automation/delivery/FeishuDeliveryAdapter.java","method":"deliver(DeliveryTarget, AutomationTask, AutomationRunner.RunResult)"}
 {"group":"结果投递","q":"企业微信尚未建立会话时，哪个环节会跳过定时结果推送并记录原因？","path":"automation/delivery/WecomDeliveryAdapter.java","method":"deliver(DeliveryTarget, AutomationTask, AutomationRunner.RunResult)"}
 {"group":"结果投递","q":"个人微信收到定时结果前，在哪里把回答中的 Markdown 转为纯文本？","path":"automation/delivery/WeixinDeliveryAdapter.java","method":"deliver(DeliveryTarget, AutomationTask, AutomationRunner.RunResult)"}
+{"group":"结果投递","q":"QQ 回复窗口已过期或即时发送遇到网络异常时，任务结果如何转入待发队列？","path":"automation/delivery/QqDeliveryAdapter.java","method":"deliver(DeliveryTarget, AutomationTask, AutomationRunner.RunResult)"}
+{"group":"结果投递","q":"QQ 收到新私聊后，积压的结果如何批量补送、统计成功条数并在发送失败时重新入队？","path":"automation/delivery/QqDeliveryAdapter.java","method":"flush(String)"}
+{"group":"结果投递","q":"多条 QQ 定时结果合并为一条摘要时，哪里生成总条数和逐项任务清单？","path":"automation/delivery/QqDeliveryAdapter.java","method":"coalesce(List<QqPendingStore.Pending>)"}
