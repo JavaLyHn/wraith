@@ -301,3 +301,4 @@
 {"source":"src/main/java/com/lyhn/wraith/web/WebFetcher.java","focus":"核对网页抓取使用响应声明的编码并标记超出字节上限的截断","tests":["src/test/java/com/lyhn/wraith/web/WebFetcherTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/web/ZhipuSearchProvider.java","focus":"检查搜索授权失败的错误信息和异常结果字段的容错处理","tests":["src/test/java/com/lyhn/wraith/web/ZhipuSearchProviderTest.java","src/test/java/com/lyhn/wraith/web/SearchKeyFromConfigTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/wechat/TerminalQrRenderer.java","focus":"核对终端二维码的图像尺寸及单行标记能否解码为有效图片","tests":["src/test/java/com/lyhn/wraith/wechat/TerminalQrRendererTest.java","src/test/java/com/lyhn/wraith/gateway/bind/QqConnectQrTest.java"]}
+{"source":"src/main/java/com/lyhn/wraith/wechat/WechatCommandParser.java","focus":"区分微信直达控制命令与需排队的业务命令并识别未知输入","tests":["src/test/java/com/lyhn/wraith/wechat/WechatCommandParserTest.java"]}
