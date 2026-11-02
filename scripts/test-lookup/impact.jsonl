@@ -284,3 +284,4 @@
 {"source":"src/main/java/com/lyhn/wraith/util/ConsoleSafeText.java","focus":"检查旧编码控制台替换无法显示的符号时保留可编码的中文","tests":["src/test/java/com/lyhn/wraith/util/ConsoleSafeTextTest.java","src/test/java/com/lyhn/wraith/render/TerminalDoctorTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/util/SafeConsoleStream.java","focus":"确认文本输出按控制台编码降级且原始字节写入不受影响","tests":["src/test/java/com/lyhn/wraith/util/SafeConsoleStreamTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/util/TerminalMarkdownRenderer.java","focus":"核对嵌套列表缩进与宽表格换行及双列表格降级布局","tests":["src/test/java/com/lyhn/wraith/util/TerminalMarkdownRendererTest.java"]}
+{"source":"src/main/java/com/lyhn/wraith/web/DuckDuckGoSearchProvider.java","focus":"检查网页搜索结果按需求截断且只在显式配置时选择该后端","tests":["src/test/java/com/lyhn/wraith/web/DuckDuckGoProviderTest.java","src/test/java/com/lyhn/wraith/web/SearchProviderAutoSelectionTest.java"]}
