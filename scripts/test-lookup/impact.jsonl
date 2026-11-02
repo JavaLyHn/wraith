@@ -258,3 +258,4 @@
 {"source":"src/main/java/com/lyhn/wraith/skill/SkillIndexFormatter.java","focus":"检查技能索引为用户询问可用技能提供明确的列举指引","tests":["src/test/java/com/lyhn/wraith/skill/SkillIndexFormatterTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/skill/SkillRegistry.java","focus":"验证同名技能覆盖顺序和重新加载后停用项的可见性","tests":["src/test/java/com/lyhn/wraith/skill/SkillRegistryTest.java","src/test/java/com/lyhn/wraith/skill/LoadSkillToolTest.java","src/test/java/com/lyhn/wraith/skill/ListSkillsToolTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/skill/SkillStateStore.java","focus":"核对停用列表保存和重新启用后的移除及状态文件损坏时的回退","tests":["src/test/java/com/lyhn/wraith/skill/SkillStateStoreTest.java","src/test/java/com/lyhn/wraith/skill/SkillRegistryTest.java"]}
+{"source":"src/main/java/com/lyhn/wraith/skill/SkillStore.java","focus":"检查按作用域写入同名技能及重复删除和复制为用户副本","tests":["src/test/java/com/lyhn/wraith/skill/SkillStoreTest.java","src/test/java/com/lyhn/wraith/runtime/appserver/AppServerSkillsTest.java"]}
