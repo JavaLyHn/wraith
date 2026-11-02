@@ -247,3 +247,4 @@
 {"source":"src/main/java/com/lyhn/wraith/runtime/task/DurableTaskManager.java","focus":"核对意外重启时运行任务重新入队和取消后允许删除的行为","tests":["src/test/java/com/lyhn/wraith/runtime/task/DurableTaskManagerTest.java","src/test/java/com/lyhn/wraith/runtime/task/DurableTaskDeleteTest.java","src/test/java/com/lyhn/wraith/tool/TaskToolsTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/session/ProjectSessionReader.java","focus":"检查跨项目读取顺序和项目会话统计排除已归档记录","tests":["src/test/java/com/lyhn/wraith/session/ProjectSessionReaderTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/session/SessionCurationSink.java","focus":"确认整理日志与指标写入会话产物目录且无会话时跳过","tests":["src/test/java/com/lyhn/wraith/session/SessionCurationSinkTest.java"]}
+{"source":"src/main/java/com/lyhn/wraith/session/SessionMessageCodec.java","focus":"核对工具调用参数和结果往返不变并保留图片消息中的文本","tests":["src/test/java/com/lyhn/wraith/session/SessionMessageCodecTest.java"]}
