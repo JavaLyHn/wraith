@@ -274,3 +274,5 @@
 {"source":"src/main/java/com/lyhn/wraith/tool/UiIntentTools.java","focus":"验证工具过滤只保留已注册的界面操作并容忍空定义","tests":["src/test/java/com/lyhn/wraith/tool/UiIntentToolsTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/tool/todo/TodoItem.java","focus":"检查待办列表跳过缺失正文的条目并处理格式错误的输入","tests":["src/test/java/com/lyhn/wraith/tool/todo/TodoItemTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/tool/todo/TodoStatus.java","focus":"确认任务状态兼容已有别名且未知值回退为待处理","tests":["src/test/java/com/lyhn/wraith/tool/todo/TodoItemTest.java"]}
+{"source":"src/main/java/com/lyhn/wraith/tui/LanternaRenderer.java","focus":"确认全屏渲染器实现统一接口并提供接收终端窗口的公开构造器","tests":["src/test/java/com/lyhn/wraith/tui/LanternaRendererTest.java"]}
+{"source":"src/main/java/com/lyhn/wraith/tui/LanternaWindow.java","focus":"核对全屏窗口类型与渲染器公开构造参数的兼容性","tests":["src/test/java/com/lyhn/wraith/tui/LanternaRendererTest.java"]}
