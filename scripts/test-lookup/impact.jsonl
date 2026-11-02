@@ -315,3 +315,4 @@
 {"source":"desktop/src/main/automationSchedule.ts","focus":"每日和每周任务触发后，下次执行时间应推进到下一周期","tests":["desktop/test/automationSchedule.test.ts"]}
 {"source":"desktop/src/main/automationsStore.ts","focus":"运行记录按任务分别保留最近五十条，删除任务只清理对应记录","tests":["desktop/test/automationsStore.test.ts"]}
 {"source":"desktop/src/main/backend.ts","focus":"未设置启动命令时通过默认包启动服务，指定命令时正确拆分参数","tests":["desktop/test/backend.test.ts"]}
+{"source":"desktop/src/main/documents.ts","focus":"文档列表过滤隐藏文件和子目录，按加入时间从新到旧排列","tests":["desktop/test/documents.test.ts"]}
