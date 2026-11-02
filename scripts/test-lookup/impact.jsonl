@@ -318,3 +318,4 @@
 {"source":"desktop/src/main/documents.ts","focus":"文档列表过滤隐藏文件和子目录，按加入时间从新到旧排列","tests":["desktop/test/documents.test.ts"]}
 {"source":"desktop/src/main/fileExplorer.ts","focus":"工作区文件路径规范化后仍须在根目录内，拒绝相对路径","tests":["desktop/test/fileExplorerGuard.test.ts"]}
 {"source":"desktop/src/main/fileOpen.ts","focus":"打开方式只列出已安装的应用，同名多份时取首个匹配项","tests":["desktop/test/fileOpen.test.ts"]}
+{"source":"desktop/src/main/gatewayManager.ts","focus":"打包版网关优先采用指定的启动命令，正确解析 QQ 绑定二维码事件","tests":["desktop/test/gatewayManager.test.ts","desktop/test/qqInlineQr.test.tsx"]}
