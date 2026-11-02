@@ -302,3 +302,6 @@
 {"source":"src/main/java/com/lyhn/wraith/web/ZhipuSearchProvider.java","focus":"检查搜索授权失败的错误信息和异常结果字段的容错处理","tests":["src/test/java/com/lyhn/wraith/web/ZhipuSearchProviderTest.java","src/test/java/com/lyhn/wraith/web/SearchKeyFromConfigTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/wechat/TerminalQrRenderer.java","focus":"核对终端二维码的图像尺寸及单行标记能否解码为有效图片","tests":["src/test/java/com/lyhn/wraith/wechat/TerminalQrRendererTest.java","src/test/java/com/lyhn/wraith/gateway/bind/QqConnectQrTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/wechat/WechatCommandParser.java","focus":"区分微信直达控制命令与需排队的业务命令并识别未知输入","tests":["src/test/java/com/lyhn/wraith/wechat/WechatCommandParserTest.java"]}
+{"source":"src/main/java/com/lyhn/wraith/wechat/WechatPolicyConfig.java","focus":"检查微信命令白名单精确匹配和已配置工具服务器的放行","tests":["src/test/java/com/lyhn/wraith/wechat/WechatPolicyDeciderTest.java"]}
+{"source":"src/main/java/com/lyhn/wraith/wechat/WechatPolicyDecider.java","focus":"验证默认拒绝命令执行和未分类工具且按配置判定远程工具","tests":["src/test/java/com/lyhn/wraith/wechat/WechatPolicyDeciderTest.java"]}
+{"source":"src/main/java/com/lyhn/wraith/wechat/WechatPolicyDecision.java","focus":"核对微信工具策略返回的允许与拒绝标记符合白名单判定","tests":["src/test/java/com/lyhn/wraith/wechat/WechatPolicyDeciderTest.java"]}
