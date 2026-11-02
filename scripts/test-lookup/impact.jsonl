@@ -265,3 +265,4 @@
 {"source":"src/main/java/com/lyhn/wraith/snapshot/SnapshotConfig.java","focus":"检查快照系统属性优先级和配置损坏时使用默认开关","tests":["src/test/java/com/lyhn/wraith/snapshot/SnapshotToggleTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/snapshot/SnapshotFailureReport.java","focus":"诊断快照故障时限制异常链深度并避免提示删除已消失的锁","tests":["src/test/java/com/lyhn/wraith/snapshot/SnapshotFailureReportTest.java","src/test/java/com/lyhn/wraith/snapshot/SnapshotStaleLockTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/snapshot/SnapshotLockRecovery.java","focus":"确认只处理过期的普通锁文件且恢复后快照包含工作区改动","tests":["src/test/java/com/lyhn/wraith/snapshot/SnapshotStaleLockTest.java"]}
+{"source":"src/main/java/com/lyhn/wraith/snapshot/SnapshotPhase.java","focus":"区分回合前可恢复快照与回合结束后异步写入的快照","tests":["src/test/java/com/lyhn/wraith/snapshot/SideGitManagerTest.java","src/test/java/com/lyhn/wraith/snapshot/PreTurnTargetPreviewTest.java"]}
