@@ -277,3 +277,4 @@
 {"source":"src/main/java/com/lyhn/wraith/tui/LanternaRenderer.java","focus":"确认全屏渲染器实现统一接口并提供接收终端窗口的公开构造器","tests":["src/test/java/com/lyhn/wraith/tui/LanternaRendererTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/tui/LanternaWindow.java","focus":"核对全屏窗口类型与渲染器公开构造参数的兼容性","tests":["src/test/java/com/lyhn/wraith/tui/LanternaRendererTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/tui/TuiBootstrap.java","focus":"检查渲染模式优先于旧开关且终端不可用时跳过全屏界面","tests":["src/test/java/com/lyhn/wraith/tui/TuiBootstrapTest.java"]}
+{"source":"src/main/java/com/lyhn/wraith/tui/highlight/CodeHighlighter.java","focus":"验证多语言关键字高亮并保留字符串内容和空输入","tests":["src/test/java/com/lyhn/wraith/tui/highlight/CodeHighlighterTest.java"]}
