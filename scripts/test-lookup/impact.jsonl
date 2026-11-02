@@ -311,3 +311,4 @@
 {"source":"desktop/src/main/activitySourceRefresh.ts","focus":"首次刷新能发现存量任务，单一来源失败时保留其他来源的数据","tests":["desktop/test/activitySourceRefresh.test.ts"]}
 {"source":"desktop/src/main/activityStore.ts","focus":"同一活动多次刷新不重复建行，跨项目的分支信息互不串用","tests":["desktop/test/activityStore.test.ts","desktop/test/activityGitEnrichment.test.ts","desktop/test/activitySourceRefresh.test.ts","desktop/test/activitySubmission.test.ts"]}
 {"source":"desktop/src/main/activitySubmission.ts","focus":"会话结束通知早于提交响应时，活动状态不能退回运行中","tests":["desktop/test/activitySubmission.test.ts"]}
+{"source":"desktop/src/main/automationMigration.ts","focus":"旧自动化任务迁移后保留原计划，默认发往桌面且审批策略为拒绝","tests":["desktop/test/automationMigration.test.ts"]}
