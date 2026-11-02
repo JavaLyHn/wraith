@@ -286,3 +286,4 @@
 {"source":"src/main/java/com/lyhn/wraith/util/TerminalMarkdownRenderer.java","focus":"核对嵌套列表缩进与宽表格换行及双列表格降级布局","tests":["src/test/java/com/lyhn/wraith/util/TerminalMarkdownRendererTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/web/DuckDuckGoSearchProvider.java","focus":"检查网页搜索结果按需求截断且只在显式配置时选择该后端","tests":["src/test/java/com/lyhn/wraith/web/DuckDuckGoProviderTest.java","src/test/java/com/lyhn/wraith/web/SearchProviderAutoSelectionTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/web/FetchDiagnosis.java","focus":"区分抓取成功但正文过少与正常的小页面并校验代码托管页提示","tests":["src/test/java/com/lyhn/wraith/web/FetchDiagnosisTest.java"]}
+{"source":"src/main/java/com/lyhn/wraith/web/FetchResult.java","focus":"验证正文偏少时先显示警告且空页面保留单独的提示","tests":["src/test/java/com/lyhn/wraith/tool/FetchResultFormattingTest.java"]}
