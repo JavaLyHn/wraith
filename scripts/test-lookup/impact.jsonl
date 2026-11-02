@@ -312,3 +312,4 @@
 {"source":"desktop/src/main/activityStore.ts","focus":"同一活动多次刷新不重复建行，跨项目的分支信息互不串用","tests":["desktop/test/activityStore.test.ts","desktop/test/activityGitEnrichment.test.ts","desktop/test/activitySourceRefresh.test.ts","desktop/test/activitySubmission.test.ts"]}
 {"source":"desktop/src/main/activitySubmission.ts","focus":"会话结束通知早于提交响应时，活动状态不能退回运行中","tests":["desktop/test/activitySubmission.test.ts"]}
 {"source":"desktop/src/main/automationMigration.ts","focus":"旧自动化任务迁移后保留原计划，默认发往桌面且审批策略为拒绝","tests":["desktop/test/automationMigration.test.ts"]}
+{"source":"desktop/src/main/automationSchedule.ts","focus":"每日和每周任务触发后，下次执行时间应推进到下一周期","tests":["desktop/test/automationSchedule.test.ts"]}
