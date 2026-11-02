@@ -280,3 +280,4 @@
 {"source":"src/main/java/com/lyhn/wraith/tui/highlight/CodeHighlighter.java","focus":"验证多语言关键字高亮并保留字符串内容和空输入","tests":["src/test/java/com/lyhn/wraith/tui/highlight/CodeHighlighterTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/tui/history/ConversationSnapshot.java","focus":"检查会话标识唯一性和用户及助手消息的追加顺序","tests":["src/test/java/com/lyhn/wraith/tui/history/ConversationSnapshotTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/util/AnsiStyle.java","focus":"确保用户消息恰好占满一行时不强制折行并保留显式换行","tests":["src/test/java/com/lyhn/wraith/util/AnsiStyleTest.java"]}
+{"source":"src/main/java/com/lyhn/wraith/util/AtomicFileMove.java","focus":"验证临时拒绝访问时有限重试且不支持原子移动时正常回退","tests":["src/test/java/com/lyhn/wraith/util/AtomicFileMoveTest.java"]}
