@@ -305,3 +305,4 @@
 {"source":"src/main/java/com/lyhn/wraith/wechat/WechatPolicyConfig.java","focus":"检查微信命令白名单精确匹配和已配置工具服务器的放行","tests":["src/test/java/com/lyhn/wraith/wechat/WechatPolicyDeciderTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/wechat/WechatPolicyDecider.java","focus":"验证默认拒绝命令执行和未分类工具且按配置判定远程工具","tests":["src/test/java/com/lyhn/wraith/wechat/WechatPolicyDeciderTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/wechat/WechatPolicyDecision.java","focus":"核对微信工具策略返回的允许与拒绝标记符合白名单判定","tests":["src/test/java/com/lyhn/wraith/wechat/WechatPolicyDeciderTest.java"]}
+{"source":"src/main/java/com/lyhn/wraith/wechat/WechatRenderer.java","focus":"验证微信表格适配移动端显示并区分正文围栏和真实代码块","tests":["src/test/java/com/lyhn/wraith/wechat/WechatRendererTest.java"]}
