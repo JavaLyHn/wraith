@@ -256,3 +256,4 @@
 {"source":"src/main/java/com/lyhn/wraith/skill/SkillFrontmatterParser.java","focus":"核对技能头部多行说明和数组解析以及缺少结束标记时的警告","tests":["src/test/java/com/lyhn/wraith/skill/SkillFrontmatterParserTest.java","src/test/java/com/lyhn/wraith/skill/SkillFrontmatterWriterTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/skill/SkillFrontmatterWriter.java","focus":"确认含冒号和方括号的字段往返一致且技能正文原样保留","tests":["src/test/java/com/lyhn/wraith/skill/SkillFrontmatterWriterTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/skill/SkillIndexFormatter.java","focus":"检查技能索引为用户询问可用技能提供明确的列举指引","tests":["src/test/java/com/lyhn/wraith/skill/SkillIndexFormatterTest.java"]}
+{"source":"src/main/java/com/lyhn/wraith/skill/SkillRegistry.java","focus":"验证同名技能覆盖顺序和重新加载后停用项的可见性","tests":["src/test/java/com/lyhn/wraith/skill/SkillRegistryTest.java","src/test/java/com/lyhn/wraith/skill/LoadSkillToolTest.java","src/test/java/com/lyhn/wraith/skill/ListSkillsToolTest.java"]}
