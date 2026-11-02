@@ -321,3 +321,4 @@
 {"source":"desktop/src/main/gatewayManager.ts","focus":"打包版网关优先采用指定的启动命令，正确解析 QQ 绑定二维码事件","tests":["desktop/test/gatewayManager.test.ts","desktop/test/qqInlineQr.test.tsx"]}
 {"source":"desktop/src/main/gitStatusBridge.ts","focus":"主进程读取仓库状态时保留空值和错误，远端列表为空不补占位项","tests":["desktop/test/gitStatusMainBridge.test.ts"]}
 {"source":"desktop/src/main/interruptTurnId.ts","focus":"新一轮尚未取得编号时发出中断，不得沿用上一轮编号","tests":["desktop/test/interruptTurnId.test.ts"]}
+{"source":"desktop/src/main/mainWindowChrome.ts","focus":"主窗口在 Windows 上关闭原生边框，其他平台保留各自配置","tests":["desktop/test/mainWindowChrome.test.ts"]}
