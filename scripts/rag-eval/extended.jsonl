@@ -152,3 +152,5 @@
 {"group":"提示词","q":"同一个提示词在内置资源、个人目录和项目里都有，最终哪个生效？","path":"prompt/PromptRepository.java","method":"loadRequired(String)"}
 {"group":"提示词","q":"项目定制的提示文件不存在时，如何回退到前一层内容？","path":"prompt/PromptRepository.java","method":"overrideIfPresent(Path, String, String)"}
 {"group":"提示词","q":"用户改了基础提示词后缺少 Language 章节，在哪一步报错？","path":"prompt/PromptAssembler.java","method":"validateLanguageSection(String, String)"}
+{"group":"提示词","q":"模型不支持原生函数调用时，基础模板里的工具说明如何被移除？","path":"prompt/PromptAssembler.java","method":"stripToolSections(String)"}
+{"group":"提示词","q":"哪段提示要求无工具模型不要声称已经读取本地文件？","path":"prompt/PromptAssembler.java","method":"noToolsSection()"}
