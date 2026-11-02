@@ -292,3 +292,4 @@
 {"source":"src/main/java/com/lyhn/wraith/web/SearchConfigRules.java","focus":"切换搜索后端时不继承旧密钥和地址并校验必需配置","tests":["src/test/java/com/lyhn/wraith/web/SearchConfigRulesTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/web/SearchDetection.java","focus":"核对跨平台容器命令查找和本机搜索端口监听状态检测","tests":["src/test/java/com/lyhn/wraith/web/SearchDetectionTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/web/SearchProbe.java","focus":"保证无效配置提前停止探测并在结果和错误说明中隐藏密钥","tests":["src/test/java/com/lyhn/wraith/web/SearchProbeTest.java"]}
+{"source":"src/main/java/com/lyhn/wraith/web/SearchProvider.java","focus":"核对搜索服务未就绪提示和清空缓存后实时状态的读取","tests":["src/test/java/com/lyhn/wraith/tool/SearchStatusTest.java","src/test/java/com/lyhn/wraith/tool/SearchProviderCacheTest.java","src/test/java/com/lyhn/wraith/web/SearchUnavailableHintTest.java"]}
