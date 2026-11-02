@@ -289,3 +289,4 @@
 {"source":"src/main/java/com/lyhn/wraith/web/FetchResult.java","focus":"验证正文偏少时先显示警告且空页面保留单独的提示","tests":["src/test/java/com/lyhn/wraith/tool/FetchResultFormattingTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/web/HtmlExtractor.java","focus":"确保去噪保留主布局并将正文链接列表和代码块转为标记文本","tests":["src/test/java/com/lyhn/wraith/web/HtmlExtractorTest.java","src/test/java/com/lyhn/wraith/web/HtmlExtractorNoiseGuardTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/web/NetworkPolicy.java","focus":"检查协议和本地地址限制以及窗口内超出请求频率后的拦截","tests":["src/test/java/com/lyhn/wraith/web/NetworkPolicyTest.java"]}
+{"source":"src/main/java/com/lyhn/wraith/web/SearchConfigRules.java","focus":"切换搜索后端时不继承旧密钥和地址并校验必需配置","tests":["src/test/java/com/lyhn/wraith/web/SearchConfigRulesTest.java"]}
