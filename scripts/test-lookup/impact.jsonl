@@ -272,3 +272,5 @@
 {"source":"src/main/java/com/lyhn/wraith/tool/ToolOutput.java","focus":"确保批量调用保留结构化结果且超大图片回退为纯文本","tests":["src/test/java/com/lyhn/wraith/mcp/protocol/McpCallToolResultTest.java","src/test/java/com/lyhn/wraith/mcp/McpToolRegistrationTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/tool/ToolRegistry.java","focus":"核对文件操作边界和命令输出关联及动态工具注册后的调用分发","tests":["src/test/java/com/lyhn/wraith/tool/ToolRegistryTest.java","src/test/java/com/lyhn/wraith/tool/ToolRegistryFileConfinementTest.java","src/test/java/com/lyhn/wraith/tool/ToolRegistryCommandStreamingTest.java","src/test/java/com/lyhn/wraith/mcp/McpToolRegistrationTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/tool/UiIntentTools.java","focus":"验证工具过滤只保留已注册的界面操作并容忍空定义","tests":["src/test/java/com/lyhn/wraith/tool/UiIntentToolsTest.java"]}
+{"source":"src/main/java/com/lyhn/wraith/tool/todo/TodoItem.java","focus":"检查待办列表跳过缺失正文的条目并处理格式错误的输入","tests":["src/test/java/com/lyhn/wraith/tool/todo/TodoItemTest.java"]}
+{"source":"src/main/java/com/lyhn/wraith/tool/todo/TodoStatus.java","focus":"确认任务状态兼容已有别名且未知值回退为待处理","tests":["src/test/java/com/lyhn/wraith/tool/todo/TodoItemTest.java"]}
