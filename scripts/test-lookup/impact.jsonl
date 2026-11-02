@@ -279,3 +279,4 @@
 {"source":"src/main/java/com/lyhn/wraith/tui/TuiBootstrap.java","focus":"检查渲染模式优先于旧开关且终端不可用时跳过全屏界面","tests":["src/test/java/com/lyhn/wraith/tui/TuiBootstrapTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/tui/highlight/CodeHighlighter.java","focus":"验证多语言关键字高亮并保留字符串内容和空输入","tests":["src/test/java/com/lyhn/wraith/tui/highlight/CodeHighlighterTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/tui/history/ConversationSnapshot.java","focus":"检查会话标识唯一性和用户及助手消息的追加顺序","tests":["src/test/java/com/lyhn/wraith/tui/history/ConversationSnapshotTest.java"]}
+{"source":"src/main/java/com/lyhn/wraith/util/AnsiStyle.java","focus":"确保用户消息恰好占满一行时不强制折行并保留显式换行","tests":["src/test/java/com/lyhn/wraith/util/AnsiStyleTest.java"]}
