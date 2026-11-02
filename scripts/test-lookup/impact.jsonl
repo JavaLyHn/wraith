@@ -268,3 +268,4 @@
 {"source":"src/main/java/com/lyhn/wraith/snapshot/SnapshotPhase.java","focus":"区分回合前可恢复快照与回合结束后异步写入的快照","tests":["src/test/java/com/lyhn/wraith/snapshot/SideGitManagerTest.java","src/test/java/com/lyhn/wraith/snapshot/PreTurnTargetPreviewTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/snapshot/SnapshotService.java","focus":"核对快照开关即时生效和重复失败时向同一通知渠道简报","tests":["src/test/java/com/lyhn/wraith/snapshot/SnapshotNoticeRoutingTest.java","src/test/java/com/lyhn/wraith/tool/SnapshotToolsTest.java","src/test/java/com/lyhn/wraith/snapshot/SnapshotToggleTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/stt/SttClient.java","focus":"区分语音识别结果为空和缺少文本字段并处理非法响应","tests":["src/test/java/com/lyhn/wraith/stt/SttClientTest.java"]}
+{"source":"src/main/java/com/lyhn/wraith/tool/PresentOptionsTool.java","focus":"验证工具返回选中标签或取消标记并拒绝过少或重复的选项","tests":["src/test/java/com/lyhn/wraith/tool/PresentOptionsToolTest.java"]}
