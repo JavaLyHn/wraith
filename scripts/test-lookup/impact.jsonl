@@ -297,3 +297,4 @@
 {"source":"src/main/java/com/lyhn/wraith/web/SearchResult.java","focus":"检查标题摘要去除首尾空白和无效网址的来源域名回退","tests":["src/test/java/com/lyhn/wraith/web/SearchResultTest.java","src/test/java/com/lyhn/wraith/web/ZhipuSearchProviderTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/web/SearxngSearchProvider.java","focus":"检查未提供搜索服务地址时仍返回非空的不可用提示","tests":["src/test/java/com/lyhn/wraith/web/SearchUnavailableHintTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/web/SerpApiSearchProvider.java","focus":"确认未配置搜索密钥时该后端提供非空的设置提示","tests":["src/test/java/com/lyhn/wraith/web/SearchUnavailableHintTest.java"]}
+{"source":"src/main/java/com/lyhn/wraith/web/UnconfiguredSearchProvider.java","focus":"根据本地端口和容器环境提示配置路径并报告搜索未就绪","tests":["src/test/java/com/lyhn/wraith/web/UnconfiguredHintTest.java","src/test/java/com/lyhn/wraith/web/SearchUnavailableHintTest.java","src/test/java/com/lyhn/wraith/tool/SearchStatusTest.java"]}
