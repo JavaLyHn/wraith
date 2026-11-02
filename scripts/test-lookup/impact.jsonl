@@ -307,3 +307,4 @@
 {"source":"src/main/java/com/lyhn/wraith/wechat/WechatPolicyDecision.java","focus":"核对微信工具策略返回的允许与拒绝标记符合白名单判定","tests":["src/test/java/com/lyhn/wraith/wechat/WechatPolicyDeciderTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/wechat/WechatRenderer.java","focus":"验证微信表格适配移动端显示并区分正文围栏和真实代码块","tests":["src/test/java/com/lyhn/wraith/wechat/WechatRendererTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/wechat/WechatTerminalRenderer.java","focus":"检查长回复分段发送不截断句子表格和未闭合的代码围栏","tests":["src/test/java/com/lyhn/wraith/wechat/WechatTerminalRendererTest.java"]}
+{"source":"desktop/src/main/activityIpc.ts","focus":"请求中断旧会话时，不应误停当前正在运行的任务","tests":["desktop/test/activityIpc.test.ts"]}
