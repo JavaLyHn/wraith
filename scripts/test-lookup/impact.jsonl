@@ -291,3 +291,4 @@
 {"source":"src/main/java/com/lyhn/wraith/web/NetworkPolicy.java","focus":"检查协议和本地地址限制以及窗口内超出请求频率后的拦截","tests":["src/test/java/com/lyhn/wraith/web/NetworkPolicyTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/web/SearchConfigRules.java","focus":"切换搜索后端时不继承旧密钥和地址并校验必需配置","tests":["src/test/java/com/lyhn/wraith/web/SearchConfigRulesTest.java"]}
 {"source":"src/main/java/com/lyhn/wraith/web/SearchDetection.java","focus":"核对跨平台容器命令查找和本机搜索端口监听状态检测","tests":["src/test/java/com/lyhn/wraith/web/SearchDetectionTest.java"]}
+{"source":"src/main/java/com/lyhn/wraith/web/SearchProbe.java","focus":"保证无效配置提前停止探测并在结果和错误说明中隐藏密钥","tests":["src/test/java/com/lyhn/wraith/web/SearchProbeTest.java"]}
