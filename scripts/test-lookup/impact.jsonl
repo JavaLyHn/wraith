@@ -314,3 +314,4 @@
 {"source":"desktop/src/main/automationMigration.ts","focus":"旧自动化任务迁移后保留原计划，默认发往桌面且审批策略为拒绝","tests":["desktop/test/automationMigration.test.ts"]}
 {"source":"desktop/src/main/automationSchedule.ts","focus":"每日和每周任务触发后，下次执行时间应推进到下一周期","tests":["desktop/test/automationSchedule.test.ts"]}
 {"source":"desktop/src/main/automationsStore.ts","focus":"运行记录按任务分别保留最近五十条，删除任务只清理对应记录","tests":["desktop/test/automationsStore.test.ts"]}
+{"source":"desktop/src/main/backend.ts","focus":"未设置启动命令时通过默认包启动服务，指定命令时正确拆分参数","tests":["desktop/test/backend.test.ts"]}
