@@ -154,3 +154,7 @@
 {"group":"提示词","q":"用户改了基础提示词后缺少 Language 章节，在哪一步报错？","path":"prompt/PromptAssembler.java","method":"validateLanguageSection(String, String)"}
 {"group":"提示词","q":"模型不支持原生函数调用时，基础模板里的工具说明如何被移除？","path":"prompt/PromptAssembler.java","method":"stripToolSections(String)"}
 {"group":"提示词","q":"哪段提示要求无工具模型不要声称已经读取本地文件？","path":"prompt/PromptAssembler.java","method":"noToolsSection()"}
+{"group":"提示词","q":"用户目录、项目根目录和 WRAITH.local.md 的读取顺序在哪定义？","path":"prompt/ProjectMemoryLoader.java","method":"sources()"}
+{"group":"提示词","q":"项目记忆中的哪种单行文本会被认作外部 Markdown 引用？","path":"prompt/ProjectMemoryLoader.java","method":"parseImport(String)"}
+{"group":"提示词","q":"WRAITH.md 互相引用时如何中止递归加载？","path":"prompt/ProjectMemoryLoader.java","method":"readWithImports(Path, Path, Set<Path>, int)"}
+{"group":"提示词","q":"项目记忆超出总字符上限时，哪里截取正文并增加提示？","path":"prompt/ProjectMemoryLoader.java","method":"truncateSection(StringBuilder)"}
