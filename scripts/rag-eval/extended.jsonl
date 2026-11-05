@@ -161,3 +161,6 @@
 {"group":"技能管理","q":"如何把 SKILL.md 开头的元数据和技能正文分离？","path":"skill/SkillFrontmatterParser.java","method":"parse(String)"}
 {"group":"技能管理","q":"技能说明的引号内带有冒号，为什么不会被当作字段分隔符？","path":"skill/SkillFrontmatterParser.java","method":"findKeyColonIndex(String)"}
 {"group":"技能管理","q":"编辑器保存技能时怎样把名称、描述、版本和标签拼成 Markdown？","path":"skill/SkillFrontmatterWriter.java","method":"serialize(String, String, String, String, List<String>, String)"}
+{"group":"技能管理","q":"刷新技能列表时，内置、项目和个人技能按什么顺序加载？","path":"skill/SkillRegistry.java","method":"reload()"}
+{"group":"技能管理","q":"哪个方法从完整技能清单中过滤掉用户停用的项目？","path":"skill/SkillRegistry.java","method":"enabledSkills()"}
+{"group":"技能管理","q":"明明磁盘上存在的技能，按名字加载时为什么可能返回空？","path":"skill/SkillRegistry.java","method":"findSkill(String)"}
