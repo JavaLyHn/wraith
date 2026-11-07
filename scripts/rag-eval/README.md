@@ -104,6 +104,8 @@ WRAITH_EVAL_RAGDIR=/tmp/eval-rag   scripts/rag-eval/run-eval.sh   # 只换索引
 
 ### 按模块评测
 
+在 Bash 中可直接运行 `bash scripts/rag-eval/run-eval.sh --extended --list-groups`，不需要 JAR、索引或 embedding 服务。省略 `--extended` 可查看默认题库的分组。
+
 完整方法题会发起 500 次检索。只改动某一模块时，可先离线查看组名和题数，再单独运行该组，减少向量服务调用。第一条命令可直接执行。第二条需要打包产物、现有索引和可用的嵌入模型。
 
 ```bash

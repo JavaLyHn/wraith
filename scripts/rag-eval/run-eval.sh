@@ -2,6 +2,7 @@
 # 代码检索质量评测:跑一遍冻结查询集,输出 R@k / MRR@10。可与上一次结果对比出「好/差」。
 #
 # 用法:
+#   scripts/rag-eval/run-eval.sh [--extended] --list-groups  # 离线列出组名和题量，无需 JAR
 #   scripts/rag-eval/run-eval.sh                      # 跑一次,存 target/rag-eval/latest.json
 #   scripts/rag-eval/run-eval.sh --save-baseline      # 跑一次并存成基线 target/rag-eval/baseline.json
 #   scripts/rag-eval/run-eval.sh --vs-baseline        # 跑一次并与基线逐条对比
@@ -28,22 +29,28 @@ if [[ "${1:-}" == "--extended" ]]; then
   shift
 fi
 if (( $# > 1 )); then
-  echo "用法: run-eval.sh [--extended] [--save-baseline|--vs-baseline]" >&2
+  echo "用法: run-eval.sh [--extended] [--list-groups|--save-baseline|--vs-baseline]" >&2
   exit 64
 fi
-mkdir -p "$OUTDIR" || exit 1
-
-[ -f "$JAR" ] || { echo "缺 jar: $JAR   先跑 mvn package"; exit 1; }
-[ -f "$QS" ] || { echo "缺查询集: $QS"; exit 1; }
 
 MODE="${1:-}"
+case "$MODE" in
+  --list-groups|--save-baseline|--vs-baseline|"") ;;
+  *) echo "未知参数: $MODE" >&2; exit 64 ;;
+esac
+[ -f "$QS" ] || { echo "缺查询集: $QS" >&2; exit 1; }
+if [[ "$MODE" == "--list-groups" ]]; then
+  exec node "$ROOT/scripts/rag-eval/eval.mjs" - "$QS" --list-groups
+fi
+[ -f "$JAR" ] || { echo "缺 jar: $JAR   先跑 mvn package" >&2; exit 1; }
+mkdir -p "$OUTDIR" || exit 1
+
 case "$MODE" in
   --save-baseline) OUT="$OUTDIR/baseline.json"; EXTRA=() ;;
   --vs-baseline)
      [ -f "$OUTDIR/baseline.json" ] || { echo "找不到 $OUTDIR/baseline.json。请先为当前查询集执行 --save-baseline"; exit 1; }
      OUT="$OUTDIR/latest.json"; EXTRA=(--baseline "$OUTDIR/baseline.json") ;;
   "") OUT="$OUTDIR/latest.json"; EXTRA=() ;;
-  *) echo "未知参数: $MODE"; exit 64 ;;
 esac
 
 node "$ROOT/scripts/rag-eval/eval.mjs" "$JAR" "$QS" --out "$OUT" "${EXTRA[@]+"${EXTRA[@]}"}"
