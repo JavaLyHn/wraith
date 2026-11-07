@@ -299,3 +299,4 @@
 {"path":"src/test/java/com/lyhn/wraith/runtime/appserver/TurnAttachmentsTest.java","test":"textFileIsInjectedWithFencedBlock","q":"给对话附加文本文件时，正文会用代码围栏包起来吗？"}
 {"path":"src/test/java/com/lyhn/wraith/runtime/appserver/TurnStartedModeEchoTest.java","test":"echoAlwaysMatchesWhatActuallyRan","q":"回合启动事件里的模式和实际执行的模式会不一致吗？"}
 {"path":"src/test/java/com/lyhn/wraith/runtime/task/DurableTaskDeleteTest.java","test":"deletesCanceledTask","q":"已经取消的持久化任务还能从任务列表里删除吗？"}
+{"path":"src/test/java/com/lyhn/wraith/runtime/task/DurableTaskManagerTest.java","test":"recoversRunningTasksAsEnqueued","q":"重启后上次仍处于运行中的后台任务会重新入队吗？"}
