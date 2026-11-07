@@ -88,4 +88,16 @@ test('从本地建索引到跨进程评测，区分同名重载并输出分组�
   assert.equal(report.rows[0].method, query.method)
   assert.equal(report.index.chunkCount, 3)
   assert.equal(report.groups[query.group].MRR, 1)
+  // 比较结果也要保存，离线复盘无需重新发起检索。
+  const next = join(root, 'repeat', 'latest.json')
+  await promisify(execFile)(process.execPath, [...args.slice(0, -2), '--baseline', output, '--out', next],
+    { cwd, env, timeout: 20000 })
+  const saved = JSON.parse(readFileSync(next, 'utf8'))
+  assert.equal(saved.comparison.same, 1)
+  assert.equal(saved.comparison.unknown, 0)
+  assert.deepEqual(saved.comparison.deltas, [])
+  assert.equal(saved.comparison.total.before, 1)
+  assert.equal(saved.comparison.total.after, 1)
+  assert.equal(saved.comparison.total.relative, 0)
+  assert.deepEqual(JSON.parse(readFileSync(output, 'utf8')), report)
 })

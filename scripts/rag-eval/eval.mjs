@@ -170,7 +170,8 @@ async function main() {
   }
   const report = { querysetPath: qsPath, querysetMd5: qsMd5, selectedGroup, topK, index, metrics, groups, rows }
   if (prev) {
-    const { better, worse, same, unknown, deltas, total } = compare(prev, report)
+    report.comparison = compare(prev, report)
+    const { better, worse, same, unknown, deltas, total } = report.comparison
     console.log('')
     console.log(`对比基线 ${basePath}:  好 ${better} / 差 ${worse} / 不变 ${same} / 不可比较 ${unknown}`)
     if (total) {
