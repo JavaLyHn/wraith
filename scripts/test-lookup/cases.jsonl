@@ -331,3 +331,4 @@
 {"path":"src/test/java/com/lyhn/wraith/tool/ImStatusToolTest.java","test":"outputContainsDaemonScopeCaveat","q":"消息平台显示已配置时，状态工具会提醒这不代表守护进程正在运行吗？"}
 {"path":"src/test/java/com/lyhn/wraith/tool/MemoryToolsTest.java","test":"listAndSearchAndDeleteRoundTrip","q":"保存的长期记忆可以先搜索定位，再用工具按编号删除吗？"}
 {"path":"src/test/java/com/lyhn/wraith/tool/PresentOptionsToolTest.java","test":"cancelledReturnsCancelledMarker","q":"用户取消选项对话框后，工具会返回什么取消标记？"}
+{"path":"src/test/java/com/lyhn/wraith/tool/SearchProviderCacheTest.java","test":"invalidateClearsTheCachedProvider","q":"重新设置搜索服务后怎样验证旧的服务缓存已经失效？"}
