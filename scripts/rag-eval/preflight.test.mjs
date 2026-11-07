@@ -38,3 +38,13 @@ test('报告路径不得覆盖题库、基线、JAR 或指向同一文件的硬�
     assert.match(result.stderr, /--out/)
   }
 })
+
+test('过小、负数或溢出定时器范围的超时配置必须明确报错', t => {
+  const { run } = setup(t)
+  for (const value of ['-5', '0', '0.0001', 'Infinity', '3s', '2147484']) {
+    const result = run([], { WRAITH_EVAL_TIMEOUT: value })
+    assert.equal(result.status, 64, result.stderr)
+    assert.match(result.stderr, /WRAITH_EVAL_TIMEOUT/)
+  }
+  assert.equal(run(['--list-groups'], { WRAITH_EVAL_TIMEOUT: '3s' }).status, 0)
+})

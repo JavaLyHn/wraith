@@ -46,6 +46,8 @@ node scripts/rag-eval/eval.mjs $jar $questions --baseline "$reports/baseline.jso
 
 ### 隔离（只读，但想完全不碰真实环境时）
 
+`WRAITH_EVAL_TIMEOUT` 控制单次 RPC 的超时秒数，默认 600。可用 0.001 至 2147483.647 之间的值，避免超出 Node.js 定时器的毫秒范围而触发立即超时。离线列出分组无需此配置。
+
 `rag.search` 不写索引也不写 config。要彻底隔离：
 
 ```bash

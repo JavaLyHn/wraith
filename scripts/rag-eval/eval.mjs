@@ -9,7 +9,7 @@
 // 环境:
 //   WRAITH_EVAL_HOME    -> -Duser.home(隔离 ~/.wraith:用另一份 config + 另一份索引库)
 //   WRAITH_EVAL_RAGDIR  -> -Dwraith.rag.dir(只隔离索引库,config 仍用真实的)
-//   WRAITH_EVAL_TIMEOUT -> 秒(默认 600;整套 24 条含 24 次 embedding 往返)
+//   WRAITH_EVAL_TIMEOUT -> 每次 RPC 的超时秒数，默认 600
 //
 // 只读：rag.search 不写索引、不写 config。
 //
@@ -61,7 +61,6 @@ if (!Number.isInteger(topK) || topK < 10 || topK > 2147483647) {
   console.error('--topk 需要至少为 10 的整数，才能计算 R@10 和 MRR@10')
   process.exit(64)
 }
-const timeoutMs = (Number(process.env.WRAITH_EVAL_TIMEOUT) || 600) * 1000
 
 let raw, QS
 try {
@@ -114,6 +113,12 @@ if (outPath !== undefined) {
     console.error(`--out ${outPath} 无效 ${e.message}`)
     process.exit(64)
   }
+}
+
+const timeoutMs = Number(process.env.WRAITH_EVAL_TIMEOUT ?? 600) * 1000
+if (!Number.isFinite(timeoutMs) || timeoutMs < 1 || timeoutMs > 2147483647) {
+  console.error('WRAITH_EVAL_TIMEOUT 需要 0.001 至 2147483.647 之间的秒数')
+  process.exit(64)
 }
 
 const jvmArgs = []
