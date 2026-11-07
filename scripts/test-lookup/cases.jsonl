@@ -324,3 +324,4 @@
 {"path":"src/test/java/com/lyhn/wraith/snapshot/SnapshotNoticeRoutingTest.java","test":"repeatFailureIsCondensedOnTheSameSink","q":"连续两轮快照失败时，同一通知渠道会简写第二次错误吗？"}
 {"path":"src/test/java/com/lyhn/wraith/snapshot/SnapshotStaleLockTest.java","test":"freshLockIsNotStolenFromALiveProcess","q":"快照仓库里的索引锁刚创建，程序会误删它吗？"}
 {"path":"src/test/java/com/lyhn/wraith/snapshot/SnapshotToggleTest.java","test":"propertyWinsOverConfigFile","q":"快照开关的系统属性与配置文件冲突时哪个生效？"}
+{"path":"src/test/java/com/lyhn/wraith/stt/SttClientTest.java","test":"missingTextThrows","q":"语音识别接口没有返回文本字段时会怎么报错？"}
