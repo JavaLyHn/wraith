@@ -345,3 +345,4 @@
 {"path":"src/test/java/com/lyhn/wraith/tool/UiIntentToolsTest.java","test":"filterKeepsOnlyUiIntentTools","q":"只允许界面操作时，工具过滤器会留下哪些工具？"}
 {"path":"src/test/java/com/lyhn/wraith/tool/todo/TodoItemTest.java","test":"unknownStatusBecomesPending","q":"待办列表解析到未知状态时会把任务当成待处理吗？"}
 {"path":"src/test/java/com/lyhn/wraith/tui/LanternaRendererTest.java","test":"hasPublicConstructorAcceptingLanternaWindow","q":"如何验证全屏渲染器可以直接接收 Lanterna 窗口？"}
+{"path":"src/test/java/com/lyhn/wraith/tui/TuiBootstrapTest.java","test":"shouldDegradeWhenTuiRequestedButTerminalUnavailable","q":"请求全屏模式但没有可用终端时，启动器还会启用 TUI 吗？"}
