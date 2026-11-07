@@ -336,3 +336,4 @@
 {"path":"src/test/java/com/lyhn/wraith/tool/SearchStatusTest.java","test":"explicitProviderWithoutKeyIsNotReady","q":"手动指定了搜索服务却没配置密钥，状态能识别为未就绪吗？"}
 {"path":"src/test/java/com/lyhn/wraith/tool/SnapshotToolsTest.java","test":"snapshotListReturnsIdsTimesAndInputs","q":"快照列表里能看到每个回合的时间、编号和原始输入吗？"}
 {"path":"src/test/java/com/lyhn/wraith/tool/TaskToolsTest.java","test":"addRejectsBlankPrompt","q":"创建后台任务时只输入空格会被工具拒绝吗？"}
+{"path":"src/test/java/com/lyhn/wraith/tool/ToolGatingTest.java","test":"highConsequenceWritesRequireApproval","q":"哪些影响较大的写操作在调用工具前需要人工确认？"}
