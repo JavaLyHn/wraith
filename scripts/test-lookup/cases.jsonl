@@ -339,3 +339,4 @@
 {"path":"src/test/java/com/lyhn/wraith/tool/ToolGatingTest.java","test":"highConsequenceWritesRequireApproval","q":"哪些影响较大的写操作在调用工具前需要人工确认？"}
 {"path":"src/test/java/com/lyhn/wraith/tool/ToolRegistryCommandStreamingTest.java","test":"executeCommandStreamsPerLineChunksAndResultTaggedWithCallId","q":"单次命令的逐行输出和执行结果能否关联到同一个工具调用编号？"}
 {"path":"src/test/java/com/lyhn/wraith/tool/ToolRegistryFileConfinementTest.java","test":"readFileRejectsAbsolutePathOutsideWorkspace","q":"读取文件时能否阻止工作区以外的绝对路径？"}
+{"path":"src/test/java/com/lyhn/wraith/tool/ToolRegistryNetworkOnceTest.java","test":"grantIsConsumedOnce","q":"用户本次批准的联网权限在下一条命令里还能用吗？"}
