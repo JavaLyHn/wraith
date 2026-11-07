@@ -306,3 +306,4 @@
 {"path":"src/test/java/com/lyhn/wraith/session/SessionMessageCodecTest.java","test":"roundTripsAssistantWithToolCalls","q":"恢复历史对话后模型回复里的工具调用参数还能读出来吗？"}
 {"path":"src/test/java/com/lyhn/wraith/session/SessionStarNameTest.java","test":"setStarredPersistsAndSurvivesNextPersist","q":"给会话加星标后再次保存对话会丢失星标吗？"}
 {"path":"src/test/java/com/lyhn/wraith/session/SessionStoreBeginTurnTest.java","test":"beginTurnPersistsStubForNewConversationAndListsImmediately","q":"新会话首轮还没回答完，侧栏能立即找到它吗？"}
+{"path":"src/test/java/com/lyhn/wraith/session/SessionStoreCardsTest.java","test":"deleteByIdRemovesCardsFile","q":"按会话编号删除聊天时会一起清理历史卡片吗？"}
