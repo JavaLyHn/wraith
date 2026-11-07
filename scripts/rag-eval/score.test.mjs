@@ -55,3 +55,14 @@ test('Java 方法题严格区分目录、方法大小写、同名重载和非方
   assert.equal(rankOf([{ ...hit, filePath: 'agent/Agent.java' }], target), 1)
   assert.equal(rankOf(nearMisses, target), null)
 })
+
+test('拒绝路径缺失或内容损坏的候选，避免把坏响应算成未命中', () => {
+  const target = { path: 'Plan.java', method: 'run()' }
+  const valid = { filePath: 'Plan.java', chunkType: 'method', name: 'Plan.void run()' }
+  for (const row of [null, {}, { filePath: ' ' }, { ...valid, name: 42 },
+    { ...valid, chunkType: null }, { ...valid, name: null }]) {
+    assert.throws(() => rankOf([valid, row], target), /第 2 条/)
+  }
+  assert.equal(rankOf([{ filePath: 'notes.md', chunkType: 'text', name: null }], target), null)
+  assert.equal(rankOf([valid], target), 1)
+})

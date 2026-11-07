@@ -27,6 +27,14 @@ export function summarizeGroups(rows) {
 
 /** 正确答案在结果列表里的位置(1-based)；不在则 null。 */
 export function rankOf(results, tgt) {
+  for (const [i, hit] of results.entries()) {
+    if (typeof hit?.filePath !== 'string' || !hit.filePath.trim() ||
+        (hit.name != null && typeof hit.name !== 'string') ||
+        (tgt.method && (typeof hit.chunkType !== 'string' || !hit.chunkType.trim())) ||
+        (hit.chunkType === 'method' && !hit.name?.trim())) {
+      throw new Error(`rag.search 第 ${i + 1} 条候选的路径、类型或名称无效（${tgt.q ?? tgt.path}）`)
+    }
+  }
   const path = normalizePath(tgt.path)
   for (let i = 0; i < results.length; i++) {
     const fp = normalizePath(results[i].filePath)
