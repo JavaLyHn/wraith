@@ -347,3 +347,4 @@
 {"path":"src/test/java/com/lyhn/wraith/tui/LanternaRendererTest.java","test":"hasPublicConstructorAcceptingLanternaWindow","q":"如何验证全屏渲染器可以直接接收 Lanterna 窗口？"}
 {"path":"src/test/java/com/lyhn/wraith/tui/TuiBootstrapTest.java","test":"shouldDegradeWhenTuiRequestedButTerminalUnavailable","q":"请求全屏模式但没有可用终端时，启动器还会启用 TUI 吗？"}
 {"path":"src/test/java/com/lyhn/wraith/tui/highlight/CodeHighlighterTest.java","test":"handlesEmptyInputAndPreservesStringContent","q":"对空代码和字符串做语法高亮时原始文本会被改变吗？"}
+{"path":"src/test/java/com/lyhn/wraith/tui/history/ConversationSnapshotTest.java","test":"generatesUniqueSessionIds","q":"新建多份对话快照时各自的会话标识会重复吗？"}
