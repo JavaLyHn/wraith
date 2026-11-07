@@ -1,7 +1,8 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { spawnSync } from 'node:child_process'
-import { cpSync, existsSync, mkdtempSync, readFileSync, rmSync } from 'node:fs'
+import { cpSync, existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
+import { createHash } from 'node:crypto'
 import { tmpdir } from 'node:os'
 import { delimiter, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
@@ -47,4 +48,55 @@ test('检查 JAR 前拒绝未知或冲突的参数，不产生输出目录', { s
     assert.doesNotMatch(result.stderr, /缺 jar/)
   }
   assert.ok(!existsSync(join(root, 'target')))
+})
+
+test('不允许丢失、拼错或重复的组名，也不允许选组时列出全部组', { skip }, t => {
+  const { root, run } = sandbox(t)
+  for (const args of [[], ['  '], ['--save-baseline'], ['不存在的分组'],
+    ['记忆管理', '--list-groups'], ['记忆管理', '--group', '提示词']]) {
+    const result = run('--extended', '--group', ...args)
+    assert.equal(result.status, 64, result.stderr)
+    assert.doesNotMatch(result.stderr, /缺 jar/)
+  }
+  assert.ok(!existsSync(join(root, 'target')))
+})
+
+test('默认和扩展题集按组隔离基线，空格和路径片段不能改变输出目录', { skip }, t => {
+  const { root, run } = sandbox(t)
+  const dir = join(root, 'scripts', 'rag-eval')
+  const target = join(root, 'target')
+  mkdirSync(target)
+  writeFileSync(join(target, 'wraith-1.0-SNAPSHOT.jar'), '')
+  const name = '../会话 模块'
+  const rows = [name, '会话'].map(group => ({ group, q: group, path: 'A.java', method: 'f()' }))
+  writeFileSync(join(dir, 'queryset.json'), JSON.stringify({ queries: rows }))
+  writeFileSync(join(dir, 'extended.jsonl'), rows.map(row => JSON.stringify(row)).join('\n'))
+  // 在评测进程边界记录包装器传入的选项，避免启动 Java 和向量服务。
+  writeFileSync(join(dir, 'eval.mjs'), `
+    import { writeFileSync } from 'node:fs'
+    import { parseArgs } from 'node:util'
+    const options = { group: { type: 'string' }, out: { type: 'string' }, baseline: { type: 'string' } }
+    const { values } = parseArgs({ args: process.argv.slice(4), options })
+    writeFileSync(values.out, JSON.stringify(values))
+  `)
+  const hash = createHash('sha256').update(name).digest('hex')
+  for (const args of [[], ['--extended']]) {
+    const out = join(target, 'rag-eval', args.length ? 'extended' : '')
+    const groupDir = join(out, 'groups', hash)
+    const base = join(groupDir, 'baseline.json')
+    const save = run(...args, '--group', name, '--save-baseline')
+    assert.equal(save.status, 0, save.stderr)
+    assert.equal(JSON.parse(readFileSync(base, 'utf8')).group, name)
+    assert.equal(run(...args, '--group', '会话', '--vs-baseline').status, 1)
+    assert.equal(run(...args, '--group', '  ' + name + '  ', '--vs-baseline').status, 0)
+    const latest = JSON.parse(readFileSync(join(groupDir, 'latest.json'), 'utf8'))
+    assert.equal(join(latest.baseline), base)
+    assert.equal(run(...args, '--group', name).status, 0)
+    const plain = JSON.parse(readFileSync(join(groupDir, 'latest.json'), 'utf8'))
+    assert.equal(plain.group, name)
+    assert.equal(plain.baseline, undefined)
+    assert.ok(!existsSync(join(out, 'baseline.json')))
+    assert.equal(run(...args, '--save-baseline').status, 0)
+    assert.ok(existsSync(join(out, 'baseline.json')))
+  }
 })

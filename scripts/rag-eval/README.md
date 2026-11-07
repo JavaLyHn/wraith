@@ -106,6 +106,13 @@ WRAITH_EVAL_RAGDIR=/tmp/eval-rag   scripts/rag-eval/run-eval.sh   # 只换索引
 
 在 Bash 中可直接运行 `bash scripts/rag-eval/run-eval.sh --extended --list-groups`，不需要 JAR、索引或 embedding 服务。省略 `--extended` 可查看默认题库的分组。
 
+```bash
+bash scripts/rag-eval/run-eval.sh --extended --group "桌面会话" --save-baseline
+bash scripts/rag-eval/run-eval.sh --extended --group "桌面会话" --vs-baseline
+```
+
+分组报告独立保存在对应题库输出目录的 `groups/<组名摘要>/` 下，运行结束时会显示文件路径。目录名使用去掉两端空白后的 UTF-8 组名的 SHA-256，避免路径分隔符干扰目录结构。比较只读取所选分组的基线。
+
 完整方法题会发起 500 次检索。只改动某一模块时，可先离线查看组名和题数，再单独运行该组，减少向量服务调用。第一条命令可直接执行。第二条需要打包产物、现有索引和可用的嵌入模型。
 
 ```bash

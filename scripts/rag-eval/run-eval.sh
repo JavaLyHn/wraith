@@ -3,6 +3,7 @@
 #
 # 用法:
 #   scripts/rag-eval/run-eval.sh [--extended] --list-groups  # 离线列出组名和题量，无需 JAR
+#   scripts/rag-eval/run-eval.sh [--extended] --group "完整组名" [--save-baseline|--vs-baseline]
 #   scripts/rag-eval/run-eval.sh                      # 跑一次,存 target/rag-eval/latest.json
 #   scripts/rag-eval/run-eval.sh --save-baseline      # 跑一次并存成基线 target/rag-eval/baseline.json
 #   scripts/rag-eval/run-eval.sh --vs-baseline        # 跑一次并与基线逐条对比
@@ -28,8 +29,17 @@ if [[ "${1:-}" == "--extended" ]]; then
   OUTDIR="$OUTDIR/extended"
   shift
 fi
-if (( $# > 1 )); then
-  echo "用法: run-eval.sh [--extended] [--list-groups|--save-baseline|--vs-baseline]" >&2
+GROUP=""
+if [[ "${1:-}" == "--group" ]]; then
+  if [[ -z "${2:-}" || "$2" == --* ]]; then
+    echo "--group 需要一个完整组名，请先用 --list-groups 查看" >&2
+    exit 64
+  fi
+  GROUP="$2"
+  shift 2
+fi
+if (( $# > 1 )) || [[ -n "$GROUP" && "${1:-}" == "--list-groups" ]]; then
+  echo "用法: run-eval.sh [--extended] [--list-groups | [--group 组名] [--save-baseline|--vs-baseline]]" >&2
   exit 64
 fi
 
@@ -42,8 +52,24 @@ esac
 if [[ "$MODE" == "--list-groups" ]]; then
   exec node "$ROOT/scripts/rag-eval/eval.mjs" - "$QS" --list-groups
 fi
+if [[ -n "$GROUP" ]]; then
+  # 先核实组名，再用摘要隔离输出路径。空格、斜杠等都只作为组名内容。
+  GROUP_ID=$(node --input-type=module -e '
+    import { createHash } from "node:crypto"
+    import { readFileSync } from "node:fs"
+    import { parseQueries } from "./scripts/rag-eval/queries.mjs"
+    const file = process.argv[1]
+    const group = process.argv[2].trim()
+    const rows = parseQueries(readFileSync(file, "utf8"), file)
+    if (!rows.some(row => (row.group || "未分组") === group)) {
+      console.error("--group 需要一个完整组名，请先用 --list-groups 查看")
+      process.exit(64)
+    }
+    console.log(createHash("sha256").update(group).digest("hex"))
+  ' "$QS" "$GROUP") || exit $?
+  OUTDIR="$OUTDIR/groups/$GROUP_ID"
+fi
 [ -f "$JAR" ] || { echo "缺 jar: $JAR   先跑 mvn package" >&2; exit 1; }
-mkdir -p "$OUTDIR" || exit 1
 
 case "$MODE" in
   --save-baseline) OUT="$OUTDIR/baseline.json"; EXTRA=() ;;
@@ -53,6 +79,8 @@ case "$MODE" in
   "") OUT="$OUTDIR/latest.json"; EXTRA=() ;;
 esac
 
-node "$ROOT/scripts/rag-eval/eval.mjs" "$JAR" "$QS" --out "$OUT" "${EXTRA[@]+"${EXTRA[@]}"}"
-rc=$?
-exit $rc
+if [[ -n "$GROUP" ]]; then
+  EXTRA+=(--group "$GROUP")
+fi
+mkdir -p "$OUTDIR" || exit 1
+exec node "$ROOT/scripts/rag-eval/eval.mjs" "$JAR" "$QS" --out "$OUT" "${EXTRA[@]+"${EXTRA[@]}"}"
