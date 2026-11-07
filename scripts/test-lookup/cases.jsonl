@@ -317,3 +317,4 @@
 {"path":"src/test/java/com/lyhn/wraith/skill/SkillIndexFormatterTest.java","test":"includesUserFacingListingInstruction","q":"生成技能索引时有没有告诉模型该如何向用户列出技能？"}
 {"path":"src/test/java/com/lyhn/wraith/skill/SkillRegistryTest.java","test":"userOverridesProjectOverridesBuiltin","q":"用户、项目和内置目录里有同名技能时哪个优先？"}
 {"path":"src/test/java/com/lyhn/wraith/skill/SkillStateStoreTest.java","test":"enableRemovesFromDisabled","q":"重新启用技能后它还会留在持久化的停用列表里吗？"}
+{"path":"src/test/java/com/lyhn/wraith/skill/SkillStoreTest.java","test":"deleteRemovesSkillDirAndIsIdempotent","q":"重复删除同一个技能目录会不会让第二次操作报错？"}
