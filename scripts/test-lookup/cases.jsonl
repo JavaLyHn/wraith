@@ -342,3 +342,4 @@
 {"path":"src/test/java/com/lyhn/wraith/tool/ToolRegistryNetworkOnceTest.java","test":"grantIsConsumedOnce","q":"用户本次批准的联网权限在下一条命令里还能用吗？"}
 {"path":"src/test/java/com/lyhn/wraith/tool/ToolRegistryTest.java","test":"shouldReadRequestedLineRange","q":"读取文件只指定起止行时能否精确返回这一段？"}
 {"path":"src/test/java/com/lyhn/wraith/tool/ToolRegistryUiIntentTest.java","test":"openPanelNormalizesMcpAlias","q":"让助手打开 MCP 设置面板时能识别面板别名吗？"}
+{"path":"src/test/java/com/lyhn/wraith/tool/UiIntentToolsTest.java","test":"filterKeepsOnlyUiIntentTools","q":"只允许界面操作时，工具过滤器会留下哪些工具？"}
