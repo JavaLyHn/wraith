@@ -304,3 +304,4 @@
 {"path":"src/test/java/com/lyhn/wraith/session/SessionArchiveTest.java","test":"archivedSessionLeavesListAndEntersListArchived","q":"归档会话后它会从普通列表移到归档列表吗？"}
 {"path":"src/test/java/com/lyhn/wraith/session/SessionCurationSinkTest.java","test":"writesLogAndMetricsUnderArtifactDir","q":"会话记忆整理过程的日志和指标文件写到哪里？"}
 {"path":"src/test/java/com/lyhn/wraith/session/SessionMessageCodecTest.java","test":"roundTripsAssistantWithToolCalls","q":"恢复历史对话后模型回复里的工具调用参数还能读出来吗？"}
+{"path":"src/test/java/com/lyhn/wraith/session/SessionStarNameTest.java","test":"setStarredPersistsAndSurvivesNextPersist","q":"给会话加星标后再次保存对话会丢失星标吗？"}
