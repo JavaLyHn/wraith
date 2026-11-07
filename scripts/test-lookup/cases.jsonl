@@ -327,3 +327,4 @@
 {"path":"src/test/java/com/lyhn/wraith/stt/SttClientTest.java","test":"missingTextThrows","q":"语音识别接口没有返回文本字段时会怎么报错？"}
 {"path":"src/test/java/com/lyhn/wraith/tool/AutomationToolsTest.java","test":"upsertRejectsInvalidCron","q":"创建自动化任务时填错 Cron 表达式会立即拒绝吗？"}
 {"path":"src/test/java/com/lyhn/wraith/tool/CodeSearchGoldenSetTest.java","test":"grepThenReadGoldenSetStaysWithinBudgetAndFindsExpectedCode","q":"先搜索再按行读取，能否在输出预算内拿到目标代码？"}
+{"path":"src/test/java/com/lyhn/wraith/tool/FetchResultFormattingTest.java","test":"thinBodyWarningComesBeforeTheContent","q":"网页正文太少时，抓取工具会把警告放在内容前面吗？"}
