@@ -319,3 +319,4 @@
 {"path":"src/test/java/com/lyhn/wraith/skill/SkillStateStoreTest.java","test":"enableRemovesFromDisabled","q":"重新启用技能后它还会留在持久化的停用列表里吗？"}
 {"path":"src/test/java/com/lyhn/wraith/skill/SkillStoreTest.java","test":"deleteRemovesSkillDirAndIsIdempotent","q":"重复删除同一个技能目录会不会让第二次操作报错？"}
 {"path":"src/test/java/com/lyhn/wraith/snapshot/PreTurnTargetPreviewTest.java","test":"previewTargetIsExactlyWhatRestoreUses","q":"预览回滚目标和实际恢复时用的是同一份快照吗？"}
+{"path":"src/test/java/com/lyhn/wraith/snapshot/SideGitManagerTest.java","test":"restoresTrackedFilesToPreTurnSnapshot","q":"回退一轮操作能把已跟踪文件恢复到修改之前吗？"}
