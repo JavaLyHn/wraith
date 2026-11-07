@@ -113,6 +113,14 @@ node scripts/rag-eval/eval.mjs target/wraith-1.0-SNAPSHOT.jar scripts/rag-eval/e
 
 `--list-groups` 单独使用，结果为组名到题数的 JSON 对象。`--group` 只接受一个完整组名，拼写错误时会在启动 Java 前退出。报告的 `selectedGroup` 记录选中的分组，全量运行时为 `null`。单组基线只对这组题目计算摘要，向其他组追加题目不会影响它。请给各组报告使用不同文件名。
 
+### 离线查看未命中题目
+
+```bash
+node scripts/rag-eval/misses.mjs target/rag-eval/extended/latest.json --group "桌面会话"
+```
+
+省略 `--group` 可扫描所有组。文件名用 `-` 时从标准输入读取。输出是按原顺序排列的 JSON 数组，保留未命中或排名在第 10 之后的题目、目标和名次。全部命中时输出 `[]`，分组不存在或名次损坏时返回退出码 64。整个过程不需要 Java、索引或模型。
+
 ### 离线验证
 
 安装 Node.js 18.7+ 和 JDK，先在项目根目录执行 `mvn package`。指定 JAR 后两项集成测试也会运行。下列命令只用本地测试数据。

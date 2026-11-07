@@ -1,7 +1,7 @@
 import { rr10 as rr, summarize } from './score.mjs'
 
 // 未命中必须显式记录为 null。旧报告可能没有 returned，仍可用 topK 校验上界。
-function validRank(row, topK) {
+export function validRank(row, topK) {
   const { rank, returned = topK } = row
   if (!Number.isInteger(returned) || returned < 0 || returned > topK) return false
   return rank === null || (Number.isInteger(rank) && rank >= 1 && rank <= returned)
