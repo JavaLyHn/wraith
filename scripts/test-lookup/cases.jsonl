@@ -333,3 +333,4 @@
 {"path":"src/test/java/com/lyhn/wraith/tool/PresentOptionsToolTest.java","test":"cancelledReturnsCancelledMarker","q":"用户取消选项对话框后，工具会返回什么取消标记？"}
 {"path":"src/test/java/com/lyhn/wraith/tool/SearchProviderCacheTest.java","test":"invalidateClearsTheCachedProvider","q":"重新设置搜索服务后怎样验证旧的服务缓存已经失效？"}
 {"path":"src/test/java/com/lyhn/wraith/tool/SearchReadHandoffTest.java","test":"suggestedReadOpensTheMatchWithoutRebuildingThePath","q":"搜索结果里的建议读取路径能直接用于打开命中行吗？"}
+{"path":"src/test/java/com/lyhn/wraith/tool/SearchStatusTest.java","test":"explicitProviderWithoutKeyIsNotReady","q":"手动指定了搜索服务却没配置密钥，状态能识别为未就绪吗？"}
