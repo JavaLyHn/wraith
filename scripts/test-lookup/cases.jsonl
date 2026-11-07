@@ -329,3 +329,4 @@
 {"path":"src/test/java/com/lyhn/wraith/tool/CodeSearchGoldenSetTest.java","test":"grepThenReadGoldenSetStaysWithinBudgetAndFindsExpectedCode","q":"先搜索再按行读取，能否在输出预算内拿到目标代码？"}
 {"path":"src/test/java/com/lyhn/wraith/tool/FetchResultFormattingTest.java","test":"thinBodyWarningComesBeforeTheContent","q":"网页正文太少时，抓取工具会把警告放在内容前面吗？"}
 {"path":"src/test/java/com/lyhn/wraith/tool/ImStatusToolTest.java","test":"outputContainsDaemonScopeCaveat","q":"消息平台显示已配置时，状态工具会提醒这不代表守护进程正在运行吗？"}
+{"path":"src/test/java/com/lyhn/wraith/tool/MemoryToolsTest.java","test":"listAndSearchAndDeleteRoundTrip","q":"保存的长期记忆可以先搜索定位，再用工具按编号删除吗？"}
