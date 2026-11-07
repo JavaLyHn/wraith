@@ -321,3 +321,4 @@
 {"path":"src/test/java/com/lyhn/wraith/snapshot/PreTurnTargetPreviewTest.java","test":"previewTargetIsExactlyWhatRestoreUses","q":"预览回滚目标和实际恢复时用的是同一份快照吗？"}
 {"path":"src/test/java/com/lyhn/wraith/snapshot/SideGitManagerTest.java","test":"restoresTrackedFilesToPreTurnSnapshot","q":"回退一轮操作能把已跟踪文件恢复到修改之前吗？"}
 {"path":"src/test/java/com/lyhn/wraith/snapshot/SnapshotFailureReportTest.java","test":"cyclicCauseChainIsBounded","q":"快照异常的原因链出现循环时，错误报告会一直递归吗？"}
+{"path":"src/test/java/com/lyhn/wraith/snapshot/SnapshotNoticeRoutingTest.java","test":"repeatFailureIsCondensedOnTheSameSink","q":"连续两轮快照失败时，同一通知渠道会简写第二次错误吗？"}
