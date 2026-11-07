@@ -302,3 +302,4 @@
 {"path":"src/test/java/com/lyhn/wraith/runtime/task/DurableTaskManagerTest.java","test":"recoversRunningTasksAsEnqueued","q":"重启后上次仍处于运行中的后台任务会重新入队吗？"}
 {"path":"src/test/java/com/lyhn/wraith/session/ProjectSessionReaderTest.java","test":"summaryExcludesArchivedFromCountAndTimestamp","q":"项目列表统计会话数量时会排除已归档的对话吗？"}
 {"path":"src/test/java/com/lyhn/wraith/session/SessionArchiveTest.java","test":"archivedSessionLeavesListAndEntersListArchived","q":"归档会话后它会从普通列表移到归档列表吗？"}
+{"path":"src/test/java/com/lyhn/wraith/session/SessionCurationSinkTest.java","test":"writesLogAndMetricsUnderArtifactDir","q":"会话记忆整理过程的日志和指标文件写到哪里？"}
