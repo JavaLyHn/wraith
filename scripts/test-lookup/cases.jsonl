@@ -312,3 +312,4 @@
 {"path":"src/test/java/com/lyhn/wraith/skill/LoadSkillToolTest.java","test":"loadsExistingSkillIntoBuffer","q":"加载已安装的技能后，技能正文放到哪个缓冲区？"}
 {"path":"src/test/java/com/lyhn/wraith/skill/SkillBuiltinExtractorTest.java","test":"rebuildsWhenVersionMismatch","q":"升级后内置技能的版本不匹配会触发重新解包吗？"}
 {"path":"src/test/java/com/lyhn/wraith/skill/SkillContextBufferTest.java","test":"drainIsOneShot","q":"已注入过一次的技能正文会重复带到下一轮吗？"}
+{"path":"src/test/java/com/lyhn/wraith/skill/SkillFrontmatterParserTest.java","test":"parsesMultilineDescription","q":"技能文件开头跨多行的描述能被完整解析吗？"}
