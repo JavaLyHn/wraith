@@ -452,3 +452,6 @@
 {"group":"结果投递","q":"QQ 待发消息首次入队和失败重试时，如何决定生成新编号还是沿用原编号？","path":"automation/delivery/QqPendingStore.java","method":"enqueue(Pending)"}
 {"group":"结果投递","q":"批量发送 QQ 消息前，在哪里取出当前待发队列的副本并清空磁盘记录？","path":"automation/delivery/QqPendingStore.java","method":"drainAll()"}
 {"group":"结果投递","q":"清空 QQ 待发结果时，如何只移除普通消息并返回实际删除条数？","path":"automation/delivery/QqPendingStore.java","method":"clearResults()"}
+{"group":"执行循环","q":"只有文字的请求从哪里写入短期记忆并按当前问题刷新系统提示？","path":"agent/Agent.java","method":"run(String)"}
+{"group":"执行循环","q":"拖入多张图片时，附件名称、图片和用户问题按什么顺序传给模型？","path":"agent/Agent.java","method":"run(String, List<LlmClient.ContentPart>, List<String>)"}
+{"group":"执行循环","q":"进入和退出 ReAct 循环时，如何确保异常退出也能复位回合忙碌标记？","path":"agent/Agent.java","method":"runReActLoop(StringBuilder, StreamRenderer, AgentBudget, long)"}
