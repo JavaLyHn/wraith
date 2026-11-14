@@ -169,3 +169,6 @@
 {"group":"技能管理","q":"技能开关状态保存到文件时使用哪个 JSON 字段？","path":"skill/SkillStateStore.java","method":"write(Set<String>)"}
 {"group":"技能管理","q":"可用技能太多时，按什么顺序筛出进入系统提示的那一部分？","path":"skill/SkillIndexFormatter.java","method":"format(List<Skill>)"}
 {"group":"技能管理","q":"截短技能描述时如何确保不会把一个 emoji 的代理对切开？","path":"skill/SkillIndexFormatter.java","method":"truncateByCodepoint(String, int)"}
+{"group":"技能管理","q":"连续两次加载同一份技能时如何保留最新正文并控制队列长度？","path":"skill/SkillContextBuffer.java","method":"push(String, String)"}
+{"group":"技能管理","q":"哪个操作在取出待注入技能内容的同时清空缓冲区？","path":"skill/SkillContextBuffer.java","method":"drain()"}
+{"group":"技能管理","q":"已加载的技能正文是在哪里加到下一次用户输入前面的？","path":"agent/Agent.java","method":"prependSkillBodies(String)"}
