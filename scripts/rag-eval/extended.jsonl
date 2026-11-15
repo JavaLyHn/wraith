@@ -172,3 +172,6 @@
 {"group":"技能管理","q":"连续两次加载同一份技能时如何保留最新正文并控制队列长度？","path":"skill/SkillContextBuffer.java","method":"push(String, String)"}
 {"group":"技能管理","q":"哪个操作在取出待注入技能内容的同时清空缓冲区？","path":"skill/SkillContextBuffer.java","method":"drain()"}
 {"group":"技能管理","q":"已加载的技能正文是在哪里加到下一次用户输入前面的？","path":"agent/Agent.java","method":"prependSkillBodies(String)"}
+{"group":"图像输入","q":"用户一行输入里包含多个图片引用时如何逐个识别出路径？","path":"image/ImageReferenceParser.java","method":"findRefs(String)"}
+{"group":"图像输入","q":"如何从原文中去掉图片标记并保留用户给出的文字说明？","path":"image/ImageReferenceParser.java","method":"stripRefs(String)"}
+{"group":"图像输入","q":"纯文本消息和图文混合消息在哪个入口分开组装？","path":"image/ImageReferenceParser.java","method":"userMessage(String, Path)"}
