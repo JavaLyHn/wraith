@@ -455,3 +455,6 @@
 {"group":"执行循环","q":"只有文字的请求从哪里写入短期记忆并按当前问题刷新系统提示？","path":"agent/Agent.java","method":"run(String)"}
 {"group":"执行循环","q":"拖入多张图片时，附件名称、图片和用户问题按什么顺序传给模型？","path":"agent/Agent.java","method":"run(String, List<LlmClient.ContentPart>, List<String>)"}
 {"group":"执行循环","q":"进入和退出 ReAct 循环时，如何确保异常退出也能复位回合忙碌标记？","path":"agent/Agent.java","method":"runReActLoop(StringBuilder, StreamRenderer, AgentBudget, long)"}
+{"group":"执行循环","q":"哪段代码把已注册工具的名称、描述和参数转成模型客户端所需的对象列表？","path":"tool/ToolRegistry.java","method":"getToolDefinitions()"}
+{"group":"执行循环","q":"ReAct 如何把模型返回的一组函数调用转换成带原始调用编号的工具请求？","path":"agent/Agent.java","method":"executeToolCalls(List<LlmClient.ToolCall>, int)"}
+{"group":"执行循环","q":"一次调用多个工具时怎样限制并发、处理超时并让结果顺序和输入保持一致？","path":"tool/ToolRegistry.java","method":"executeTools(List<ToolInvocation>)"}
