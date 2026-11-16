@@ -330,3 +330,4 @@
 {"source":"desktop/src/main/ptyHelpers.ts","focus":"终端缺少默认解释器配置时按平台选择可用的启动命令","tests":["desktop/test/ptyHelpers.test.ts"]}
 {"source":"desktop/src/main/settings.ts","focus":"写入工作区时保留其他设置，关闭模式和桌宠配置异常时回退默认值","tests":["desktop/test/settings.test.ts","desktop/test/settingsCloseMode.test.ts","desktop/test/petConfig.test.ts","desktop/test/projectStarred.test.ts"]}
 {"source":"desktop/src/main/splash.ts","focus":"启动页满足最短展示时间后等待就绪，达到超时上限则强制退出","tests":["desktop/test/splash.test.ts"]}
+{"source":"desktop/src/main/tempImage.ts","focus":"临时图片扩展名统一大小写并去除前导点，拒绝非图片类型","tests":["desktop/test/tempImage.test.ts"]}
