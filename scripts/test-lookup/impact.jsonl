@@ -350,3 +350,4 @@
 {"source":"desktop/src/renderer/components/FileArtifactHoverPreview.tsx","focus":"悬停满三百毫秒才打开文件预览，移入预览浮层时保持显示","tests":["desktop/test/fileArtifactHoverPreview.test.tsx"]}
 {"source":"desktop/src/renderer/components/FilePreviewPanel.tsx","focus":"代码预览带行号，二进制文件显示大小且不启用语法高亮","tests":["desktop/test/filePreviewPanel.test.tsx"]}
 {"source":"desktop/src/renderer/components/FileTreePanel.tsx","focus":"展开文件夹时按子目录路径请求内容，再显示加载出的子节点","tests":["desktop/test/fileTreePanel.test.tsx"]}
+{"source":"desktop/src/renderer/components/GitPill.tsx","focus":"非仓库项目隐藏分支入口，展开仓库面板时主动刷新状态","tests":["desktop/test/gitPillComponent.test.tsx"]}
