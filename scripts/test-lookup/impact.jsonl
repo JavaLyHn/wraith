@@ -328,3 +328,4 @@
 {"source":"desktop/src/main/petWindow.ts","focus":"桌宠窗口在开发环境加载调试地址，打包后改用本地页面","tests":["desktop/test/petWindowLifecycle.test.ts"]}
 {"source":"desktop/src/main/petWindowOptions.ts","focus":"只有 macOS 桌宠使用面板窗口，三个平台均允许移动","tests":["desktop/test/petWindowOptions.test.ts"]}
 {"source":"desktop/src/main/ptyHelpers.ts","focus":"终端缺少默认解释器配置时按平台选择可用的启动命令","tests":["desktop/test/ptyHelpers.test.ts"]}
+{"source":"desktop/src/main/settings.ts","focus":"写入工作区时保留其他设置，关闭模式和桌宠配置异常时回退默认值","tests":["desktop/test/settings.test.ts","desktop/test/settingsCloseMode.test.ts","desktop/test/petConfig.test.ts","desktop/test/projectStarred.test.ts"]}
