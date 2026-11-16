@@ -333,3 +333,4 @@
 {"source":"desktop/src/main/tempImage.ts","focus":"临时图片扩展名统一大小写并去除前导点，拒绝非图片类型","tests":["desktop/test/tempImage.test.ts"]}
 {"source":"desktop/src/main/updateCheck.ts","focus":"更新检查始终忽略草稿版本，仅开启测试版选项后才纳入预发布版本","tests":["desktop/test/updateCheck.test.ts"]}
 {"source":"desktop/src/main/winPetStyle.ts","focus":"为桌宠设置不激活窗口的标志时保留现有样式，重复设置结果一致","tests":["desktop/test/winPetStyle.test.ts"]}
+{"source":"desktop/src/preload/index.ts","focus":"活动列表和仓库状态通过专用通道读取，仓库查询出错时保留失败状态","tests":["desktop/test/activityIpc.test.ts","desktop/test/gitStatusBridge.test.ts"]}
