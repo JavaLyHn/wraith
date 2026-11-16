@@ -339,3 +339,4 @@
 {"source":"desktop/src/renderer/components/ActivityPanel.tsx","focus":"活动快照过期时保留卡片并标注状态，首次加载失败时允许重试","tests":["desktop/test/activityPanel.test.tsx"]}
 {"source":"desktop/src/renderer/components/ApprovalModal.tsx","focus":"空参数审批请求隐藏空白输入框，仍可手动补参或直接批准","tests":["desktop/test/approvalEmptyArgs.test.tsx"]}
 {"source":"desktop/src/renderer/components/ArtifactPreview.tsx","focus":"文件预览渲染 Markdown 标题，代码文件则保留原文","tests":["desktop/test/artifactPreview.test.tsx"]}
+{"source":"desktop/src/renderer/components/AutomationRuns.tsx","focus":"自动化审批决定未生效时显示反馈，成功时不弹出提示","tests":["desktop/test/gatewayNotRunningFeedback.test.tsx"]}
