@@ -365,3 +365,4 @@
 {"source":"desktop/src/renderer/components/PluginsPanel.tsx","focus":"插件页排除已安装的推荐服务，并列出网页搜索所需的配置","tests":["desktop/test/recommendedMcpHidesAdded.test.tsx","desktop/test/builtinCapabilityRequires.test.tsx"]}
 {"source":"desktop/src/renderer/components/PolicyPanel.tsx","focus":"策略面板首次加载和切换联网权限时都要向顶栏同步沙箱状态","tests":["desktop/test/sandboxShieldLive.test.tsx"]}
 {"source":"desktop/src/renderer/components/PreviewPane.tsx","focus":"预览区按内容类型分别显示文件正文、差异视图或空白占位","tests":["desktop/test/previewPane.test.tsx"]}
+{"source":"desktop/src/renderer/components/ProjectRow.tsx","focus":"项目概况未返回时隐藏会话数，拖放同组项目时传入目标位置","tests":["desktop/test/projectRow.test.tsx","desktop/test/projectReorderControls.test.tsx"]}
