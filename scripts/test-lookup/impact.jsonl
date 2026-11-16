@@ -323,3 +323,4 @@
 {"source":"desktop/src/main/interruptTurnId.ts","focus":"新一轮尚未取得编号时发出中断，不得沿用上一轮编号","tests":["desktop/test/interruptTurnId.test.ts"]}
 {"source":"desktop/src/main/mainWindowChrome.ts","focus":"主窗口在 Windows 上关闭原生边框，其他平台保留各自配置","tests":["desktop/test/mainWindowChrome.test.ts"]}
 {"source":"desktop/src/main/notificationFilter.ts","focus":"通知过滤关闭时，会话编号不一致也要接收本轮完成事件","tests":["desktop/test/notificationFilter.test.ts"]}
+{"source":"desktop/src/main/petInstall.ts","focus":"粘贴整条桌宠安装命令时提取宠物名，输出日志去除终端颜色码","tests":["desktop/test/petInstall.test.ts"]}
