@@ -353,3 +353,4 @@
 {"source":"desktop/src/renderer/components/GitPill.tsx","focus":"非仓库项目隐藏分支入口，展开仓库面板时主动刷新状态","tests":["desktop/test/gitPillComponent.test.tsx"]}
 {"source":"desktop/src/renderer/components/ImConnectCard.tsx","focus":"微信绑定成功后移除扫码区，QQ 显示二维码后仍保留浏览器入口","tests":["desktop/test/imConnectCard.test.tsx","desktop/test/qqInlineQr.test.tsx","desktop/test/imConsoleLinks.test.tsx"]}
 {"source":"desktop/src/renderer/components/ImGatewayPanel.tsx","focus":"切换当前平台时，其他已配置平台的状态标记仍然可见","tests":["desktop/test/imGatewayPanel.test.tsx"]}
+{"source":"desktop/src/renderer/components/McpServerForm.tsx","focus":"测试 MCP 连接期间禁用按钮，成功或失败后均用结果替换进度提示","tests":["desktop/test/mcpFormTesting.test.tsx"]}
