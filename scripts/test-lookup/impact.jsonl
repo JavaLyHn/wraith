@@ -348,3 +348,4 @@
 {"source":"desktop/src/renderer/components/FileArtifactCard.tsx","focus":"撤销文件修改前必须确认，撤销失败时显示原因并保留原有操作","tests":["desktop/test/fileArtifactCard.test.tsx"]}
 {"source":"desktop/src/renderer/components/OpenWithMenu.tsx","focus":"打开方式菜单使用文件绝对路径，未检测到编辑器时保留固定选项","tests":["desktop/test/fileArtifactCard.test.tsx"]}
 {"source":"desktop/src/renderer/components/FileArtifactHoverPreview.tsx","focus":"悬停满三百毫秒才打开文件预览，移入预览浮层时保持显示","tests":["desktop/test/fileArtifactHoverPreview.test.tsx"]}
+{"source":"desktop/src/renderer/components/FilePreviewPanel.tsx","focus":"代码预览带行号，二进制文件显示大小且不启用语法高亮","tests":["desktop/test/filePreviewPanel.test.tsx"]}
