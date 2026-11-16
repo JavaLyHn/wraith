@@ -363,3 +363,4 @@
 {"source":"desktop/src/renderer/components/PetsSettings.tsx","focus":"桌宠设置加载已有配置，切换宠物或启用缩放时提交对应字段","tests":["desktop/test/petsSettings.test.tsx"]}
 {"source":"desktop/src/renderer/components/PlanCard.tsx","focus":"计划执行中标明当前步骤序号，有失败步骤时不能显示全部完成","tests":["desktop/test/planRunningIndicator.test.tsx"]}
 {"source":"desktop/src/renderer/components/PluginsPanel.tsx","focus":"插件页排除已安装的推荐服务，并列出网页搜索所需的配置","tests":["desktop/test/recommendedMcpHidesAdded.test.tsx","desktop/test/builtinCapabilityRequires.test.tsx"]}
+{"source":"desktop/src/renderer/components/PolicyPanel.tsx","focus":"策略面板首次加载和切换联网权限时都要向顶栏同步沙箱状态","tests":["desktop/test/sandboxShieldLive.test.tsx"]}
