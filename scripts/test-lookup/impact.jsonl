@@ -369,3 +369,4 @@
 {"source":"desktop/src/renderer/components/ProjectRowMenu.tsx","focus":"项目菜单在无会话时禁用归档，同组仅一个项目时禁用上下移动","tests":["desktop/test/projectRowMenu.test.tsx","desktop/test/projectReorderControls.test.tsx"]}
 {"source":"desktop/src/renderer/components/ProjectSwitcher.tsx","focus":"项目切换器优先显示重点项目，未设别名时使用目录名","tests":["desktop/test/projectSwitcher.test.tsx"]}
 {"source":"desktop/src/renderer/components/ProjectsPanel.tsx","focus":"项目页批量拉取概况，加载中不显示零会话，失败仍保留项目列表","tests":["desktop/test/projectsPanel.test.tsx"]}
+{"source":"desktop/src/renderer/components/ProviderIcon.tsx","focus":"模型服务商别名与编程套餐复用原服务商图标","tests":["desktop/test/providerIcon.test.tsx"]}
