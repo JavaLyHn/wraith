@@ -332,3 +332,4 @@
 {"source":"desktop/src/main/splash.ts","focus":"启动页满足最短展示时间后等待就绪，达到超时上限则强制退出","tests":["desktop/test/splash.test.ts"]}
 {"source":"desktop/src/main/tempImage.ts","focus":"临时图片扩展名统一大小写并去除前导点，拒绝非图片类型","tests":["desktop/test/tempImage.test.ts"]}
 {"source":"desktop/src/main/updateCheck.ts","focus":"更新检查始终忽略草稿版本，仅开启测试版选项后才纳入预发布版本","tests":["desktop/test/updateCheck.test.ts"]}
+{"source":"desktop/src/main/winPetStyle.ts","focus":"为桌宠设置不激活窗口的标志时保留现有样式，重复设置结果一致","tests":["desktop/test/winPetStyle.test.ts"]}
