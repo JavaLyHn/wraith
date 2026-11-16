@@ -341,3 +341,4 @@
 {"source":"desktop/src/renderer/components/ArtifactPreview.tsx","focus":"文件预览渲染 Markdown 标题，代码文件则保留原文","tests":["desktop/test/artifactPreview.test.tsx"]}
 {"source":"desktop/src/renderer/components/AutomationRuns.tsx","focus":"自动化审批决定未生效时显示反馈，成功时不弹出提示","tests":["desktop/test/gatewayNotRunningFeedback.test.tsx"]}
 {"source":"desktop/src/renderer/components/AutomationsPanel.tsx","focus":"网关停止时说明无法执行的原因，运行时自动更新下次触发时间","tests":["desktop/test/automationsPanelLiveNext.test.tsx","desktop/test/gatewayNotRunningFeedback.test.tsx"]}
+{"source":"desktop/src/renderer/components/ChoiceModal.tsx","focus":"选择框支持方向键循环移动，按回车提交高亮选项的下标","tests":["desktop/test/ChoiceModal.test.tsx"]}
