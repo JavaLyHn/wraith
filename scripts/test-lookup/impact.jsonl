@@ -336,3 +336,4 @@
 {"source":"desktop/src/preload/index.ts","focus":"活动列表和仓库状态通过专用通道读取，仓库查询出错时保留失败状态","tests":["desktop/test/activityIpc.test.ts","desktop/test/gitStatusBridge.test.ts"]}
 {"source":"desktop/src/renderer/App.tsx","focus":"从活动页打开跨项目会话时切换到目标项目，忽略过时的列表响应","tests":["desktop/test/activityNavigation.test.tsx"]}
 {"source":"desktop/src/renderer/components/ActionCard.tsx","focus":"操作卡将面板别名转换为正式标识，遇到无效面板时隐藏按钮","tests":["desktop/test/actionCard.test.tsx"]}
+{"source":"desktop/src/renderer/components/ActivityPanel.tsx","focus":"活动快照过期时保留卡片并标注状态，首次加载失败时允许重试","tests":["desktop/test/activityPanel.test.tsx"]}
