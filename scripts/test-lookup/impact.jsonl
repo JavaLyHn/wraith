@@ -362,3 +362,4 @@
 {"source":"desktop/src/renderer/components/PetSprite.tsx","focus":"桌宠缩放时同步调整帧尺寸和背景偏移，设置预览仅展示一帧","tests":["desktop/test/petSprite.test.tsx","desktop/test/petsSettingsPreview.test.tsx"]}
 {"source":"desktop/src/renderer/components/PetsSettings.tsx","focus":"桌宠设置加载已有配置，切换宠物或启用缩放时提交对应字段","tests":["desktop/test/petsSettings.test.tsx"]}
 {"source":"desktop/src/renderer/components/PlanCard.tsx","focus":"计划执行中标明当前步骤序号，有失败步骤时不能显示全部完成","tests":["desktop/test/planRunningIndicator.test.tsx"]}
+{"source":"desktop/src/renderer/components/PluginsPanel.tsx","focus":"插件页排除已安装的推荐服务，并列出网页搜索所需的配置","tests":["desktop/test/recommendedMcpHidesAdded.test.tsx","desktop/test/builtinCapabilityRequires.test.tsx"]}
