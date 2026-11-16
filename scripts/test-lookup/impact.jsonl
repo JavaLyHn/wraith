@@ -325,3 +325,4 @@
 {"source":"desktop/src/main/notificationFilter.ts","focus":"通知过滤关闭时，会话编号不一致也要接收本轮完成事件","tests":["desktop/test/notificationFilter.test.ts"]}
 {"source":"desktop/src/main/petInstall.ts","focus":"粘贴整条桌宠安装命令时提取宠物名，输出日志去除终端颜色码","tests":["desktop/test/petInstall.test.ts"]}
 {"source":"desktop/src/main/petStore.ts","focus":"桌宠导入拒绝伪装成图片的文件，读取资源时不跟随包外链接","tests":["desktop/test/petStore.test.ts"]}
+{"source":"desktop/src/main/petWindow.ts","focus":"桌宠窗口在开发环境加载调试地址，打包后改用本地页面","tests":["desktop/test/petWindowLifecycle.test.ts"]}
