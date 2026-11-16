@@ -358,3 +358,4 @@
 {"source":"desktop/src/renderer/components/ModelSwitcher.tsx","focus":"设为默认服务商后更新默认徽章，不切换当前会话的模型","tests":["desktop/test/modelSwitcherDefault.test.tsx"]}
 {"source":"desktop/src/renderer/components/NoModelNotice.tsx","focus":"后端明确未配置模型时才提示，旧版后端缺少相关字段时不误报","tests":["desktop/test/noModelNotice.test.tsx"]}
 {"source":"desktop/src/renderer/lib/modelReady.ts","focus":"模型配置状态缺失时参考服务商信息判断，保存有效服务商后收起提示","tests":["desktop/test/noModelNotice.test.tsx"]}
+{"source":"desktop/src/renderer/components/PanelToggleIcon.tsx","focus":"展开面板时图标填充区与分隔线同步切换，避免边缘出现双线","tests":["desktop/test/panelToggleIcon.test.tsx"]}
