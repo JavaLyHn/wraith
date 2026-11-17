@@ -178,3 +178,6 @@
 {"group":"图像输入","q":"图片引用是相对路径时，如何结合当前工作目录定位文件？","path":"image/ImageReferenceParser.java","method":"resolvePath(String, Path)"}
 {"group":"图像输入","q":"把本地图片的 file URI 转回路径时，在哪里处理 Windows 盘符？","path":"image/ImageReferenceParser.java","method":"fileUriToLocalPath(String)"}
 {"group":"图像输入","q":"图片路径中的中文和空格被百分号编码后，哪个方法负责按 UTF-8 解码？","path":"image/ImageReferenceParser.java","method":"percentDecodeUtf8(String)"}
+{"group":"图像输入","q":"从文件读取图片前如何检查空文件和源图大小上限？","path":"image/ImageProcessor.java","method":"fromPath(Path, String)"}
+{"group":"图像输入","q":"收到内联图片时哪里先检查 Base64 字符串长度再解码？","path":"image/ImageProcessor.java","method":"fromBase64(String, String)"}
+{"group":"图像输入","q":"原始字节送到模型之前，在哪里统一检查格式并处理图片尺寸？","path":"image/ImageProcessor.java","method":"process(byte[], String, Path)"}
