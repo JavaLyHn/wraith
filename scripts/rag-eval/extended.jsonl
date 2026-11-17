@@ -458,3 +458,6 @@
 {"group":"执行循环","q":"哪段代码把已注册工具的名称、描述和参数转成模型客户端所需的对象列表？","path":"tool/ToolRegistry.java","method":"getToolDefinitions()"}
 {"group":"执行循环","q":"ReAct 如何把模型返回的一组函数调用转换成带原始调用编号的工具请求？","path":"agent/Agent.java","method":"executeToolCalls(List<LlmClient.ToolCall>, int)"}
 {"group":"执行循环","q":"一次调用多个工具时怎样限制并发、处理超时并让结果顺序和输入保持一致？","path":"tool/ToolRegistry.java","method":"executeTools(List<ToolInvocation>)"}
+{"group":"执行循环","q":"哪些工具执行完后会在 ReAct 界面上多显示一条简短的结果摘要？","path":"agent/Agent.java","method":"emitToolResultSummary(ToolExecutionResult)"}
+{"group":"执行循环","q":"在终端展示联网搜索摘要时，哪里判断是否添加 StepSearch 标签并统计结果条数？","path":"agent/Agent.java","method":"webSearchSummary(ToolExecutionResult)"}
+{"group":"执行循环","q":"抓取网页后用来生成简短提示的目标 URL 是从哪里取出来的？","path":"agent/Agent.java","method":"webFetchSummary(ToolExecutionResult)"}
