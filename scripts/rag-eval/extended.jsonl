@@ -461,3 +461,6 @@
 {"group":"执行循环","q":"哪些工具执行完后会在 ReAct 界面上多显示一条简短的结果摘要？","path":"agent/Agent.java","method":"emitToolResultSummary(ToolExecutionResult)"}
 {"group":"执行循环","q":"在终端展示联网搜索摘要时，哪里判断是否添加 StepSearch 标签并统计结果条数？","path":"agent/Agent.java","method":"webSearchSummary(ToolExecutionResult)"}
 {"group":"执行循环","q":"抓取网页后用来生成简短提示的目标 URL 是从哪里取出来的？","path":"agent/Agent.java","method":"webFetchSummary(ToolExecutionResult)"}
+{"group":"执行循环","q":"ReAct 已经开始输出正文后才收到的思考片段会暂存在哪里？","path":"agent/Agent.java","method":"onReasoningDelta(String)"}
+{"group":"执行循环","q":"第一段回答正文到达时，哪个方法先结束实时思考预览再开始渲染回复？","path":"agent/Agent.java","method":"onContentDelta(String)"}
+{"group":"执行循环","q":"同一轮 ReAct 在再次调用模型之前如何清理上一次流式渲染的状态？","path":"agent/Agent.java","method":"resetBetweenIterations()"}
