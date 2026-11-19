@@ -181,3 +181,7 @@
 {"group":"图像输入","q":"从文件读取图片前如何检查空文件和源图大小上限？","path":"image/ImageProcessor.java","method":"fromPath(Path, String)"}
 {"group":"图像输入","q":"收到内联图片时哪里先检查 Base64 字符串长度再解码？","path":"image/ImageProcessor.java","method":"fromBase64(String, String)"}
 {"group":"图像输入","q":"原始字节送到模型之前，在哪里统一检查格式并处理图片尺寸？","path":"image/ImageProcessor.java","method":"process(byte[], String, Path)"}
+{"group":"图像输入","q":"原图很小时怎样避免放大，同时让大图等比缩小到宽高限制内？","path":"image/ImageProcessor.java","method":"fitWithin(int, int, int, int)"}
+{"group":"图像输入","q":"将透明图片转成 RGB 图像时，在哪处理原有的透明通道？","path":"image/ImageProcessor.java","method":"flattenAlpha(BufferedImage, int, int)"}
+{"group":"图像输入","q":"图片的源路径与尺寸说明是怎样生成给模型的？","path":"image/ImageProcessor.java","method":"createMetadataText(ProcessedImage)"}
+{"group":"图像输入","q":"已处理的图片如何变成带 MIME 类型和 Base64 内容的消息片段？","path":"image/ImageProcessor.java","method":"toContentPart(ProcessedImage)"}
