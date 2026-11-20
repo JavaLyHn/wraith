@@ -392,3 +392,4 @@
 {"path":"desktop/test/approvalSessionScope.test.ts","test":"自动化 id(带 #)不弹主会话模态,哪怕本地还没开过会话","q":"自动化任务发起的审批会在用户当前聊天窗口里弹出吗？"}
 {"path":"desktop/test/archiveView.test.ts","test":"无别名的项目取目录名","q":"项目没有设置别名时，归档列表显示哪个项目名称？"}
 {"path":"desktop/test/artifactPreview.test.tsx","test":"非 md(.ts)→ 原文进 <pre>,不被 markdown 解释","q":"预览生成的 TypeScript 文件会把源代码误当成 Markdown 渲染吗？"}
+{"path":"desktop/test/artifactSummary.test.ts","test":"files: 按 path 去重,首个 diff 定 kind、content 取最后一次 after","q":"同一路径修改多次后，产物清单如何去重并保留最新内容？"}
