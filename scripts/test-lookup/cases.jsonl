@@ -359,3 +359,4 @@
 {"path":"src/test/java/com/lyhn/wraith/web/HtmlExtractorTest.java","test":"rendersLinksAsMarkdown","q":"从网页提取正文后，超链接会保留成 Markdown 链接吗？"}
 {"path":"src/test/java/com/lyhn/wraith/web/NetworkPolicyTest.java","test":"rejectsFileScheme","q":"网络访问策略是否明确拒绝本地文件协议的地址？"}
 {"path":"src/test/java/com/lyhn/wraith/web/SearchConfigResolutionTest.java","test":"zhipuKeyFromSearchSectionAndLegacyGlmFallbackBothWork","q":"智谱搜索能否同时兼容独立配置的密钥和旧版 GLM 配置？"}
+{"path":"src/test/java/com/lyhn/wraith/web/SearchConfigRulesTest.java","test":"searxngNeedsBaseUrl","q":"选择 SearXNG 但没有填写服务地址能保存配置吗？"}
