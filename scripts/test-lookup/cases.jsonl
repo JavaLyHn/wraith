@@ -376,3 +376,4 @@
 {"path":"src/test/java/com/lyhn/wraith/wechat/WechatPolicyDeciderTest.java","test":"allowsOnlyExactWhitelistedCommand","q":"微信通道只允许与命令白名单完全相同的请求吗？"}
 {"path":"src/test/java/com/lyhn/wraith/wechat/WechatRendererTest.java","test":"formatsMarkdownTableForMobileWechat","q":"模型回复里的 Markdown 表格如何排版才适合手机微信？"}
 {"path":"src/test/java/com/lyhn/wraith/wechat/WechatTerminalRendererTest.java","test":"doesNotFlushLongContentInMiddleOfSentence","q":"微信分段发送较长回答时会在一句话的中间截断吗？"}
+{"path":"desktop/test/ChoiceModal.test.tsx","test":"clicking an option calls onRespond with that index","q":"选择弹窗里点第二个选项时会回传正确的下标吗？"}
