@@ -390,3 +390,4 @@
 {"path":"desktop/test/activityView.test.ts","test":"keeps at most the ten newest non-active results","q":"活动中心最近结束的任务最多保留几条，按什么顺序截取？"}
 {"path":"desktop/test/approvalEmptyArgs.test.tsx","test":"{} → 不再挂那个空框,只有一行「无参数」","q":"工具审批参数是空对象时能否隐藏多余的空白代码框？"}
 {"path":"desktop/test/approvalSessionScope.test.ts","test":"自动化 id(带 #)不弹主会话模态,哪怕本地还没开过会话","q":"自动化任务发起的审批会在用户当前聊天窗口里弹出吗？"}
+{"path":"desktop/test/archiveView.test.ts","test":"无别名的项目取目录名","q":"项目没有设置别名时，归档列表显示哪个项目名称？"}
