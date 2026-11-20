@@ -185,3 +185,6 @@
 {"group":"图像输入","q":"将透明图片转成 RGB 图像时，在哪处理原有的透明通道？","path":"image/ImageProcessor.java","method":"flattenAlpha(BufferedImage, int, int)"}
 {"group":"图像输入","q":"图片的源路径与尺寸说明是怎样生成给模型的？","path":"image/ImageProcessor.java","method":"createMetadataText(ProcessedImage)"}
 {"group":"图像输入","q":"已处理的图片如何变成带 MIME 类型和 Base64 内容的消息片段？","path":"image/ImageProcessor.java","method":"toContentPart(ProcessedImage)"}
+{"group":"文件快照","q":"如果 Agent 本轮执行抛异常，仍然会触发执行后快照吗？","path":"snapshot/SnapshotService.java","method":"runTurn(String, String, ThrowingSupplier<T>)"}
+{"group":"文件快照","q":"在进入本轮工具执行前，哪里同步创建修改前的快照？","path":"snapshot/SnapshotService.java","method":"snapshotBeforeTurn(String, String)"}
+{"group":"文件快照","q":"任务结束保存快照时，哪个方法把工作提交到后台线程？","path":"snapshot/SnapshotService.java","method":"snapshotAfterTurnAsync(String, String)"}
