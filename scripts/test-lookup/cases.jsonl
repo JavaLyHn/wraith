@@ -380,3 +380,4 @@
 {"path":"desktop/test/SidebarFileEntry.test.tsx","test":"点击 workspace 入口调用 onOpenWorkspace","q":"点击侧栏工作区入口会触发打开工作区的回调吗？"}
 {"path":"desktop/test/accountRowAndSandboxChip.test.tsx","test":"avatar 为空时退回昵称首字(复用 userAvatarGlyph 口径)","q":"用户没有设置头像时，账号栏会用昵称首字代替吗？"}
 {"path":"desktop/test/actionCard.test.tsx","test":"别名 mcp 归一到 plugins","q":"操作卡片跳转到 MCP 面板时，会自动定位到插件页吗？"}
+{"path":"desktop/test/activityGitEnrichment.test.ts","test":"canonicalizes equivalent Windows paths before deduplicating a Git batch","q":"Windows 中同一仓库的不同路径写法会让活动列表重复查询 Git 吗？"}
