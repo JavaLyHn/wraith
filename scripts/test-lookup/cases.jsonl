@@ -369,3 +369,4 @@
 {"path":"src/test/java/com/lyhn/wraith/web/SearchRoutingDocTest.java","test":"searchRowHasBrowserFallback","q":"联网搜索不可用时，技能说明有没有列出浏览器备选路径？"}
 {"path":"src/test/java/com/lyhn/wraith/web/SearchUnavailableHintTest.java","test":"descriptionDoesNotLieAboutDefault","q":"未配置联网搜索时，工具描述是否误导模型认为有默认服务？"}
 {"path":"src/test/java/com/lyhn/wraith/web/UnconfiguredHintTest.java","test":"portListeningBranchGivesConfigCommand","q":"本机搜索端口正在监听时，未配置提示会给出哪条设置命令？"}
+{"path":"src/test/java/com/lyhn/wraith/web/WebFetcherTest.java","test":"truncatesBodyOverMaxBytes","q":"网页响应超过允许的字节数后，抓取器怎样截断正文？"}
