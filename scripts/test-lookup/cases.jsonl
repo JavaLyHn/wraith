@@ -372,3 +372,4 @@
 {"path":"src/test/java/com/lyhn/wraith/web/WebFetcherTest.java","test":"truncatesBodyOverMaxBytes","q":"网页响应超过允许的字节数后，抓取器怎样截断正文？"}
 {"path":"src/test/java/com/lyhn/wraith/web/ZhipuSearchProviderTest.java","test":"unauthorizedThrowsClearMessage","q":"智谱搜索接口拒绝授权时会给出明确的错误提示吗？"}
 {"path":"src/test/java/com/lyhn/wraith/wechat/TerminalQrRendererTest.java","test":"rendersInlinePngAtExpectedSize","q":"微信扫码登录在终端内显示的 PNG 二维码尺寸正确吗？"}
+{"path":"src/test/java/com/lyhn/wraith/wechat/WechatCommandParserTest.java","test":"rejectsUnknownSlashCommands","q":"微信收到未识别的斜杠命令，会标记为未知并跳过消息队列吗？"}
