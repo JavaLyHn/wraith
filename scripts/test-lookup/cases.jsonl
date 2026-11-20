@@ -364,3 +364,4 @@
 {"path":"src/test/java/com/lyhn/wraith/web/SearchKeyFromConfigTest.java","test":"envWinsOverConfig","q":"搜索密钥同时在环境变量和配置文件里设置时哪个优先？"}
 {"path":"src/test/java/com/lyhn/wraith/web/SearchProbeTest.java","test":"invalidConfigShortCircuitsBeforeAnyRequest","q":"搜索连接测试遇到无效配置会在发出请求前停止吗？"}
 {"path":"src/test/java/com/lyhn/wraith/web/SearchProviderAutoSelectionTest.java","test":"autoSelectionNeverYieldsDuckDuckGo","q":"自动选择联网搜索后端时会不会选中 DuckDuckGo？"}
+{"path":"src/test/java/com/lyhn/wraith/web/SearchProviderFactoryTest.java","test":"autoSelectsSerpapiWhenOnlySerpKeyPresent","q":"只配置了 SerpAPI 密钥时会自动选择哪种搜索服务？"}
