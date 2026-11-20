@@ -375,3 +375,4 @@
 {"path":"src/test/java/com/lyhn/wraith/wechat/WechatCommandParserTest.java","test":"rejectsUnknownSlashCommands","q":"微信收到未识别的斜杠命令，会标记为未知并跳过消息队列吗？"}
 {"path":"src/test/java/com/lyhn/wraith/wechat/WechatPolicyDeciderTest.java","test":"allowsOnlyExactWhitelistedCommand","q":"微信通道只允许与命令白名单完全相同的请求吗？"}
 {"path":"src/test/java/com/lyhn/wraith/wechat/WechatRendererTest.java","test":"formatsMarkdownTableForMobileWechat","q":"模型回复里的 Markdown 表格如何排版才适合手机微信？"}
+{"path":"src/test/java/com/lyhn/wraith/wechat/WechatTerminalRendererTest.java","test":"doesNotFlushLongContentInMiddleOfSentence","q":"微信分段发送较长回答时会在一句话的中间截断吗？"}
