@@ -395,3 +395,4 @@
 {"path":"desktop/test/artifactSummary.test.ts","test":"files: 按 path 去重,首个 diff 定 kind、content 取最后一次 after","q":"同一路径修改多次后，产物清单如何去重并保留最新内容？"}
 {"path":"desktop/test/attachmentKind.test.ts","test":"图片扩展→image;其余含无扩展→text;大小写不敏感","q":"拖入大写后缀的图片和没有扩展名的附件会被识别成什么类型？"}
 {"path":"desktop/test/automationFormHelpers.test.ts","test":"前后空白不影响结果","q":"自动化表单中 Cron 字符串两端带空格会校验失败吗？"}
+{"path":"desktop/test/automationLabels.test.ts","test":"包含 status=waiting_approval 且有 approvalId 的 run","q":"自动化运行满足哪些条件才会计入等待审批的数量？"}
