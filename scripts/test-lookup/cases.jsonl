@@ -349,3 +349,4 @@
 {"path":"src/test/java/com/lyhn/wraith/tui/highlight/CodeHighlighterTest.java","test":"handlesEmptyInputAndPreservesStringContent","q":"对空代码和字符串做语法高亮时原始文本会被改变吗？"}
 {"path":"src/test/java/com/lyhn/wraith/tui/history/ConversationSnapshotTest.java","test":"generatesUniqueSessionIds","q":"新建多份对话快照时各自的会话标识会重复吗？"}
 {"path":"src/test/java/com/lyhn/wraith/util/AnsiStyleTest.java","test":"userMessageBlockDoesNotForceWrapWhenContentExactlyFits","q":"用户消息刚好占满终端一行时会额外换行吗？"}
+{"path":"src/test/java/com/lyhn/wraith/util/AtomicFileMoveTest.java","test":"retriesTransientAccessDeniedTwiceThenSucceeds","q":"原子移动文件遇到临时访问拒绝后能重试成功吗？"}
