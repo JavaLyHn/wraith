@@ -384,3 +384,4 @@
 {"path":"desktop/test/activityIpc.test.ts","test":"does not interrupt an old active session because the backend interrupt is process-global","q":"从活动中心中断旧会话会误伤当前正在运行的对话吗？"}
 {"path":"desktop/test/activityNavigation.test.tsx","test":"loads the activity view and routes a cross-project session through the existing project/session path","q":"在活动中心点击其他项目的会话会同时切换项目和聊天吗？"}
 {"path":"desktop/test/activityPanel.test.tsx","test":"shows an empty state when the first successful snapshot has no activities","q":"第一次加载活动面板成功但没有任务时，界面显示什么？"}
+{"path":"desktop/test/activitySourceRefresh.test.ts","test":"marks only a failed task source stale while retaining successful automation data","q":"后台任务刷新失败时，活动中心还能显示成功获取的自动化记录吗？"}
