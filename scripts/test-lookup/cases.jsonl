@@ -391,3 +391,4 @@
 {"path":"desktop/test/approvalEmptyArgs.test.tsx","test":"{} → 不再挂那个空框,只有一行「无参数」","q":"工具审批参数是空对象时能否隐藏多余的空白代码框？"}
 {"path":"desktop/test/approvalSessionScope.test.ts","test":"自动化 id(带 #)不弹主会话模态,哪怕本地还没开过会话","q":"自动化任务发起的审批会在用户当前聊天窗口里弹出吗？"}
 {"path":"desktop/test/archiveView.test.ts","test":"无别名的项目取目录名","q":"项目没有设置别名时，归档列表显示哪个项目名称？"}
+{"path":"desktop/test/artifactPreview.test.tsx","test":"非 md(.ts)→ 原文进 <pre>,不被 markdown 解释","q":"预览生成的 TypeScript 文件会把源代码误当成 Markdown 渲染吗？"}
