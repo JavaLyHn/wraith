@@ -362,3 +362,4 @@
 {"path":"src/test/java/com/lyhn/wraith/web/SearchConfigRulesTest.java","test":"searxngNeedsBaseUrl","q":"选择 SearXNG 但没有填写服务地址能保存配置吗？"}
 {"path":"src/test/java/com/lyhn/wraith/web/SearchDetectionTest.java","test":"scansEveryPathSegment","q":"检查 Docker 是否安装时会遍历 PATH 的所有目录吗？"}
 {"path":"src/test/java/com/lyhn/wraith/web/SearchKeyFromConfigTest.java","test":"envWinsOverConfig","q":"搜索密钥同时在环境变量和配置文件里设置时哪个优先？"}
+{"path":"src/test/java/com/lyhn/wraith/web/SearchProbeTest.java","test":"invalidConfigShortCircuitsBeforeAnyRequest","q":"搜索连接测试遇到无效配置会在发出请求前停止吗？"}
