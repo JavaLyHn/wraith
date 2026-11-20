@@ -379,3 +379,4 @@
 {"path":"desktop/test/ChoiceModal.test.tsx","test":"clicking an option calls onRespond with that index","q":"选择弹窗里点第二个选项时会回传正确的下标吗？"}
 {"path":"desktop/test/SidebarFileEntry.test.tsx","test":"点击 workspace 入口调用 onOpenWorkspace","q":"点击侧栏工作区入口会触发打开工作区的回调吗？"}
 {"path":"desktop/test/accountRowAndSandboxChip.test.tsx","test":"avatar 为空时退回昵称首字(复用 userAvatarGlyph 口径)","q":"用户没有设置头像时，账号栏会用昵称首字代替吗？"}
+{"path":"desktop/test/actionCard.test.tsx","test":"别名 mcp 归一到 plugins","q":"操作卡片跳转到 MCP 面板时，会自动定位到插件页吗？"}
