@@ -386,3 +386,4 @@
 {"path":"desktop/test/activityPanel.test.tsx","test":"shows an empty state when the first successful snapshot has no activities","q":"第一次加载活动面板成功但没有任务时，界面显示什么？"}
 {"path":"desktop/test/activitySourceRefresh.test.ts","test":"marks only a failed task source stale while retaining successful automation data","q":"后台任务刷新失败时，活动中心还能显示成功获取的自动化记录吗？"}
 {"path":"desktop/test/activityStore.test.ts","test":"moves a submitted session from running to waiting then completed","q":"会话等待用户反馈后完成，活动记录会按顺序更新状态吗？"}
+{"path":"desktop/test/activitySubmission.test.ts","test":"keeps a terminal session state when the terminal notification arrives before submit resolves","q":"回合完成通知先于提交响应到达时，状态会被改回运行中吗？"}
