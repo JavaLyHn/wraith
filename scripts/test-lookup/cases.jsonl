@@ -351,3 +351,4 @@
 {"path":"src/test/java/com/lyhn/wraith/util/AnsiStyleTest.java","test":"userMessageBlockDoesNotForceWrapWhenContentExactlyFits","q":"用户消息刚好占满终端一行时会额外换行吗？"}
 {"path":"src/test/java/com/lyhn/wraith/util/AtomicFileMoveTest.java","test":"retriesTransientAccessDeniedTwiceThenSucceeds","q":"原子移动文件遇到临时访问拒绝后能重试成功吗？"}
 {"path":"src/test/java/com/lyhn/wraith/util/ConsoleSafeTextTest.java","test":"gbkReplacesEmojiButKeepsChinese","q":"在 GBK 终端替换表情符号时能保留中文原文吗？"}
+{"path":"src/test/java/com/lyhn/wraith/util/SafeConsoleStreamTest.java","test":"printlnDowngradesEmoji","q":"控制台输出流逐行打印表情时如何兼容旧编码？"}
