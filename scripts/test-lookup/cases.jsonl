@@ -354,3 +354,4 @@
 {"path":"src/test/java/com/lyhn/wraith/util/SafeConsoleStreamTest.java","test":"printlnDowngradesEmoji","q":"控制台输出流逐行打印表情时如何兼容旧编码？"}
 {"path":"src/test/java/com/lyhn/wraith/util/TerminalMarkdownRendererTest.java","test":"preservesNestedListIndentation","q":"终端渲染多级 Markdown 列表时子项的缩进会丢吗？"}
 {"path":"src/test/java/com/lyhn/wraith/web/DuckDuckGoProviderTest.java","test":"truncatesToTopK","q":"DuckDuckGo 页面解析出太多结果时会按请求条数截断吗？"}
+{"path":"src/test/java/com/lyhn/wraith/web/FetchDiagnosisTest.java","test":"thinExtractionSaysFetchSucceeded","q":"网页请求成功但只提取到少量正文时，诊断会误报请求失败吗？"}
