@@ -370,3 +370,4 @@
 {"path":"src/test/java/com/lyhn/wraith/web/SearchUnavailableHintTest.java","test":"descriptionDoesNotLieAboutDefault","q":"未配置联网搜索时，工具描述是否误导模型认为有默认服务？"}
 {"path":"src/test/java/com/lyhn/wraith/web/UnconfiguredHintTest.java","test":"portListeningBranchGivesConfigCommand","q":"本机搜索端口正在监听时，未配置提示会给出哪条设置命令？"}
 {"path":"src/test/java/com/lyhn/wraith/web/WebFetcherTest.java","test":"truncatesBodyOverMaxBytes","q":"网页响应超过允许的字节数后，抓取器怎样截断正文？"}
+{"path":"src/test/java/com/lyhn/wraith/web/ZhipuSearchProviderTest.java","test":"unauthorizedThrowsClearMessage","q":"智谱搜索接口拒绝授权时会给出明确的错误提示吗？"}
