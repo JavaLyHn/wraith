@@ -191,3 +191,6 @@
 {"group":"文件快照","q":"撤销最近第二轮时，预览和实际恢复如何确定同一个历史版本？","path":"snapshot/SideGitManager.java","method":"preTurnTarget(int)"}
 {"group":"文件快照","q":"按轮次还原工作区时，怎样在覆盖文件前先保存当前现场？","path":"snapshot/SideGitManager.java","method":"restorePreTurn(int)"}
 {"group":"文件快照","q":"恢复之前的备份在快照元数据里用哪个阶段标识？","path":"snapshot/SideGitManager.java","method":"preRestoreSnapshot(String, String)"}
+{"group":"文件快照","q":"指定某一个历史提交恢复文件时，在哪里查找快照对象并发起还原？","path":"snapshot/SideGitManager.java","method":"restoreToCommit(String)"}
+{"group":"文件快照","q":"工作区里新建的文件在目标快照还不存在，如何筛出需要移除的文件？","path":"snapshot/SideGitManager.java","method":"deleteTrackedFilesMissingFromTarget(Map<String, ObjectId>, Map<String, ObjectId>)"}
+{"group":"文件快照","q":"文件内容怎样从 Side-Git 目标树重新写回项目目录？","path":"snapshot/SideGitManager.java","method":"writeTargetTree(Repository, Map<String, ObjectId>)"}
