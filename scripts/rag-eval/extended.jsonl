@@ -194,3 +194,5 @@
 {"group":"文件快照","q":"指定某一个历史提交恢复文件时，在哪里查找快照对象并发起还原？","path":"snapshot/SideGitManager.java","method":"restoreToCommit(String)"}
 {"group":"文件快照","q":"工作区里新建的文件在目标快照还不存在，如何筛出需要移除的文件？","path":"snapshot/SideGitManager.java","method":"deleteTrackedFilesMissingFromTarget(Map<String, ObjectId>, Map<String, ObjectId>)"}
 {"group":"文件快照","q":"文件内容怎样从 Side-Git 目标树重新写回项目目录？","path":"snapshot/SideGitManager.java","method":"writeTargetTree(Repository, Map<String, ObjectId>)"}
+{"group":"文件快照","q":"项目快照排除项如何写进独立 Git 仓库的 info 目录？","path":"snapshot/SideGitManager.java","method":"writeExcludeFile()"}
+{"group":"文件快照","q":"判断一个相对路径应不应该被快照忽略时，怎样处理不同平台的分隔符？","path":"snapshot/SideGitManager.java","method":"isExcluded(String)"}
