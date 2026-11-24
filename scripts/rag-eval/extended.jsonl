@@ -196,3 +196,6 @@
 {"group":"文件快照","q":"文件内容怎样从 Side-Git 目标树重新写回项目目录？","path":"snapshot/SideGitManager.java","method":"writeTargetTree(Repository, Map<String, ObjectId>)"}
 {"group":"文件快照","q":"项目快照排除项如何写进独立 Git 仓库的 info 目录？","path":"snapshot/SideGitManager.java","method":"writeExcludeFile()"}
 {"group":"文件快照","q":"判断一个相对路径应不应该被快照忽略时，怎样处理不同平台的分隔符？","path":"snapshot/SideGitManager.java","method":"isExcluded(String)"}
+{"group":"文件快照","q":"同一个快照错误连续发生时，在哪里识别重复提示？","path":"snapshot/SnapshotService.java","method":"reportFailure(String, Throwable)"}
+{"group":"文件快照","q":"快照操作抛出多层异常时，如何展开底层原因供用户排查？","path":"snapshot/SnapshotFailureReport.java","method":"chain(Throwable)"}
+{"group":"文件快照","q":"快照失败的底层原因是文件名过长时，哪段代码会建议下一步操作？","path":"snapshot/SnapshotFailureReport.java","method":"actionableHint(Throwable)"}
