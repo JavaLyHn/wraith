@@ -199,3 +199,6 @@
 {"group":"文件快照","q":"同一个快照错误连续发生时，在哪里识别重复提示？","path":"snapshot/SnapshotService.java","method":"reportFailure(String, Throwable)"}
 {"group":"文件快照","q":"快照操作抛出多层异常时，如何展开底层原因供用户排查？","path":"snapshot/SnapshotFailureReport.java","method":"chain(Throwable)"}
 {"group":"文件快照","q":"快照失败的底层原因是文件名过长时，哪段代码会建议下一步操作？","path":"snapshot/SnapshotFailureReport.java","method":"actionableHint(Throwable)"}
+{"group":"模型接入","q":"模型供应商名字带大小写、空格或别名时，统一归一化的入口在哪里？","path":"config/ProviderNames.java","method":"normalize(String)"}
+{"group":"模型接入","q":"哪个方法把环境变量名解析成模型服务商 ID，并处理非标准命名？","path":"config/ProviderResolver.java","method":"providerFromEnvName(String)"}
+{"group":"模型接入","q":"从环境中发现多个模型服务时，怎样避免枚举顺序影响候选顺序？","path":"config/ProviderResolver.java","method":"discoverFromEnv(Set<String>)"}
