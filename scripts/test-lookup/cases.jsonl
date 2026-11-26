@@ -410,3 +410,4 @@
 {"path":"desktop/test/capabilityReadiness.test.ts","test":"搜索后端已就绪 → 绿标,并说出用的是哪个后端","q":"配置好搜索服务后，内置能力列表能显示当前使用的后端吗？"}
 {"path":"desktop/test/chatIdentity.test.ts","test":"有 avatar(emoji)优先取首个 code point","q":"聊天头像设置成表情后会被截成半个 Unicode 字符吗？"}
 {"path":"desktop/test/closeConfirmModal.test.tsx","test":"点击「挂后台」回调 (background, false)","q":"关闭确认框里选择挂到后台会触发哪个窗口动作？"}
+{"path":"desktop/test/commandPalette.test.ts","test":"每个功能面板都能从 ⌘K 到达(含最新加的 documents/projects)","q":"命令面板能直接打开资料库和项目管理等所有功能页吗？"}
