@@ -421,3 +421,4 @@
 {"path":"desktop/test/contextPanelView.test.ts","test":"prefers live status over snapshot","q":"实时上下文状态与历史快照同时存在时面板显示哪一份？"}
 {"path":"desktop/test/contextTier.test.ts","test":"tierOf 边界与后端 tierOf 同口径","q":"上下文占用刚好达到分档阈值时前后端会给出同一等级吗？"}
 {"path":"desktop/test/cronBuilder.test.ts","test":"everyNHours → 0 */N * * *","q":"定时任务表单里每隔几个小时执行一次会生成哪种 Cron 表达式？"}
+{"path":"desktop/test/dictation.test.ts","test":"编码为标准 base64(无 dataURL 前缀)","q":"语音听写录音转成 Base64 时会带上数据地址前缀吗？"}
