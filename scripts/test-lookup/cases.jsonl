@@ -418,3 +418,4 @@
 {"path":"desktop/test/configPathDisplay.test.ts","test":"子路径按平台分隔符拼","q":"桌面设置拼接配置子目录时能使用当前系统的路径分隔符吗？"}
 {"path":"desktop/test/contextObservability.test.ts","test":"watermark event overwrites and is authoritative","q":"后端推送了上下文水位事件后，桌面端的旧估算会被覆盖吗？"}
 {"path":"desktop/test/contextPanel.test.tsx","test":"水位缺席但有 status:回退估算显示 %,不再「暂无数据」(与 chip 一致)","q":"还没有收到水位事件时，上下文面板能根据状态显示占用比例吗？"}
+{"path":"desktop/test/contextPanelView.test.ts","test":"prefers live status over snapshot","q":"实时上下文状态与历史快照同时存在时面板显示哪一份？"}
