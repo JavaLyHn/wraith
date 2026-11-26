@@ -407,3 +407,4 @@
 {"path":"desktop/test/buildApprovalResponse.test.ts","test":"命令被编辑 → MODIFIED,modifiedArgs 里 command 替换、其余字段保留","q":"审批时修改命令文本会保留工具调用里的其他参数吗？"}
 {"path":"desktop/test/builtinCapabilityDetail.test.ts","test":"目录里找不到的工具名 → missing=true,描述空","q":"能力详情里引用的工具在后端目录中不存在时如何标记？"}
 {"path":"desktop/test/builtinCapabilityRequires.test.tsx","test":"网页搜索要点名可用的 key,而不是只说「需要配置」","q":"网页搜索的配置说明会列出可用的密钥和搜索后端吗？"}
+{"path":"desktop/test/capabilityReadiness.test.ts","test":"搜索后端已就绪 → 绿标,并说出用的是哪个后端","q":"配置好搜索服务后，内置能力列表能显示当前使用的后端吗？"}
