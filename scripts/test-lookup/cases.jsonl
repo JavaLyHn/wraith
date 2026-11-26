@@ -426,3 +426,4 @@
 {"path":"desktop/test/documentsPanel.test.tsx","test":"库为空时显示空态,且不显示搜索框","q":"资料库还没导入任何文档时是否应该隐藏搜索框？"}
 {"path":"desktop/test/documentsView.test.ts","test":"只留名字含关键词的","q":"在资料库里输入关键词后会按文档文件名筛选吗？"}
 {"path":"desktop/test/egoGraph.test.ts","test":"带 toFile 的算解析出来了（contains 100% 有）","q":"代码关系图里带有目标文件的依赖边会被统计为已解析吗？"}
+{"path":"desktop/test/embeddingTestView.test.ts","test":"回显实际生效的 provider / model / baseUrl —— 表单留空时后端会填默认,那才是真在跑的","q":"测试向量模型连接时能确认后端实际使用的模型和服务地址吗？"}
