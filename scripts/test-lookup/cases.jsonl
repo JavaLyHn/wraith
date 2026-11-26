@@ -423,3 +423,4 @@
 {"path":"desktop/test/cronBuilder.test.ts","test":"everyNHours → 0 */N * * *","q":"定时任务表单里每隔几个小时执行一次会生成哪种 Cron 表达式？"}
 {"path":"desktop/test/dictation.test.ts","test":"编码为标准 base64(无 dataURL 前缀)","q":"语音听写录音转成 Base64 时会带上数据地址前缀吗？"}
 {"path":"desktop/test/documents.test.ts","test":"目录不存在时创建,已存在时不报错","q":"第一次打开资料库能自动建目录并兼容目录已经存在的情况吗？"}
+{"path":"desktop/test/documentsPanel.test.tsx","test":"库为空时显示空态,且不显示搜索框","q":"资料库还没导入任何文档时是否应该隐藏搜索框？"}
