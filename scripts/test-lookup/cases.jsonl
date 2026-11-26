@@ -436,3 +436,4 @@
 {"path":"desktop/test/filePreviewKind.test.ts","test":"大小写不敏感","q":"文件扩展名大小写不同会影响代码预览类型的判断吗？"}
 {"path":"desktop/test/filePreviewPanel.test.tsx","test":"code path 渲染行号 (1~2)","q":"桌面文件预览打开多行源码时能正确渲染行号吗？"}
 {"path":"desktop/test/fileTreeModel.test.ts","test":"空串/undefined 安全","q":"文件树路径为空或缺失时，规范化函数会抛出异常吗？"}
+{"path":"desktop/test/fileTreePanel.test.tsx","test":"mounts and shows root folder items after load","q":"侧边文件树加载完毕后能否显示根目录下的文件和文件夹？"}
