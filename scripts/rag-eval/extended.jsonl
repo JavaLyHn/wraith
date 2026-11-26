@@ -467,3 +467,6 @@
 {"group":"会话存储","q":"从主对话切到其他模式时，如何按最近轮次和总字符数裁剪历史？","path":"agent/ConversationDigest.java","method":"of(List<LlmClient.Message>, int, int)"}
 {"group":"会话存储","q":"同一轮中的用户、助手和工具调用怎样拼成跨模式传递的短文本？","path":"agent/ConversationDigest.java","method":"renderRound(List<LlmClient.Message>)"}
 {"group":"会话存储","q":"历史摘要刚好截到 emoji 的中间时，哪个逻辑避免留下半个字符？","path":"agent/ConversationDigest.java","method":"truncateCodePointSafe(String, int)"}
+{"group":"代码定位","q":"根据通配符枚举项目文件时，从哪获取搜索目录并限制返回条数？","path":"tool/ToolRegistry.java","method":"globFiles(Map<String, String>)"}
+{"group":"代码定位","q":"输入包含多级目录的文件匹配表达式时，工具注册表如何取出最后的文件名模式？","path":"tool/ToolRegistry.java","method":"normalizeFileNameGlob(String)"}
+{"group":"代码定位","q":"指定 offset 和 limit 之后，哪里控制 read_file 从第几行开始返回内容？","path":"tool/ToolRegistry.java","method":"readFileForTool(Path, Map<String, String>)"}
