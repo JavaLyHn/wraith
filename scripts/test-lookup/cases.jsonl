@@ -412,3 +412,4 @@
 {"path":"desktop/test/closeConfirmModal.test.tsx","test":"点击「挂后台」回调 (background, false)","q":"关闭确认框里选择挂到后台会触发哪个窗口动作？"}
 {"path":"desktop/test/commandPalette.test.ts","test":"每个功能面板都能从 ⌘K 到达(含最新加的 documents/projects)","q":"命令面板能直接打开资料库和项目管理等所有功能页吗？"}
 {"path":"desktop/test/compactView.test.ts","test":"成功显示前后 token","q":"手动压缩上下文成功后如何在通知中对比前后的 Token 数？"}
+{"path":"desktop/test/composerAttachments.test.ts","test":"jpeg → jpg","q":"粘贴 JPEG 图片时输入框会给附件使用什么文件扩展名？"}
