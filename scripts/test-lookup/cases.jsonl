@@ -401,3 +401,4 @@
 {"path":"desktop/test/automationsPanelLiveNext.test.tsx","test":"网关未运行:不显示任何时刻,直说原因","q":"网关没有运行时，自动化面板还会显示预计执行时间吗？"}
 {"path":"desktop/test/automationsPanelRunNow.test.ts","test":"[绿] ok:false → 不调用 setTab(\"runs\"),调用 setRunNowBusy(true)(结算窗 B5 反馈)","q":"自动化立即执行请求被拒后会错误跳到运行记录页吗？"}
 {"path":"desktop/test/automationsStore.test.ts","test":"removeTask 连带删除该任务 runs,他任务不受影响","q":"删除自动化任务会清掉它的执行历史并保留其他任务吗？"}
+{"path":"desktop/test/backend.test.ts","test":"returns java -jar <defaultJar> app-server when env var is absent","q":"桌面端没有配置后端启动命令时，默认用哪些参数启动 Java？"}
