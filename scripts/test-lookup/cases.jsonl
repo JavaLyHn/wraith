@@ -434,3 +434,4 @@
 {"path":"desktop/test/fileExplorerGuard.test.ts","test":"正常工作区内文件放行并 normalize","q":"文件浏览器在打开工作区内的有效路径前会先规范化吗？"}
 {"path":"desktop/test/fileOpen.test.ts","test":"只返回已知已装项,按表序,appPath 正确","q":"选择打开方式时能否只列出系统已经安装的已知编辑器？"}
 {"path":"desktop/test/filePreviewKind.test.ts","test":"大小写不敏感","q":"文件扩展名大小写不同会影响代码预览类型的判断吗？"}
+{"path":"desktop/test/filePreviewPanel.test.tsx","test":"code path 渲染行号 (1~2)","q":"桌面文件预览打开多行源码时能正确渲染行号吗？"}
