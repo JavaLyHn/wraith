@@ -414,3 +414,4 @@
 {"path":"desktop/test/compactView.test.ts","test":"成功显示前后 token","q":"手动压缩上下文成功后如何在通知中对比前后的 Token 数？"}
 {"path":"desktop/test/composerAttachments.test.ts","test":"jpeg → jpg","q":"粘贴 JPEG 图片时输入框会给附件使用什么文件扩展名？"}
 {"path":"desktop/test/composerKeys.test.ts","test":"Shift+Enter → 不发送(换行)","q":"在消息输入框按 Shift 加回车会换行还是直接发送？"}
+{"path":"desktop/test/composerMode.test.ts","test":"提交后保持当前模式(粘性)——选定模式一直生效直到手动切换","q":"发完一条消息后，当前选中的执行模式会自动切回默认值吗？"}
