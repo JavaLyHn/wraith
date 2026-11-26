@@ -464,3 +464,6 @@
 {"group":"执行循环","q":"ReAct 已经开始输出正文后才收到的思考片段会暂存在哪里？","path":"agent/Agent.java","method":"onReasoningDelta(String)"}
 {"group":"执行循环","q":"第一段回答正文到达时，哪个方法先结束实时思考预览再开始渲染回复？","path":"agent/Agent.java","method":"onContentDelta(String)"}
 {"group":"执行循环","q":"同一轮 ReAct 在再次调用模型之前如何清理上一次流式渲染的状态？","path":"agent/Agent.java","method":"resetBetweenIterations()"}
+{"group":"会话存储","q":"从主对话切到其他模式时，如何按最近轮次和总字符数裁剪历史？","path":"agent/ConversationDigest.java","method":"of(List<LlmClient.Message>, int, int)"}
+{"group":"会话存储","q":"同一轮中的用户、助手和工具调用怎样拼成跨模式传递的短文本？","path":"agent/ConversationDigest.java","method":"renderRound(List<LlmClient.Message>)"}
+{"group":"会话存储","q":"历史摘要刚好截到 emoji 的中间时，哪个逻辑避免留下半个字符？","path":"agent/ConversationDigest.java","method":"truncateCodePointSafe(String, int)"}
