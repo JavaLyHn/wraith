@@ -437,3 +437,4 @@
 {"path":"desktop/test/filePreviewPanel.test.tsx","test":"code path 渲染行号 (1~2)","q":"桌面文件预览打开多行源码时能正确渲染行号吗？"}
 {"path":"desktop/test/fileTreeModel.test.ts","test":"空串/undefined 安全","q":"文件树路径为空或缺失时，规范化函数会抛出异常吗？"}
 {"path":"desktop/test/fileTreePanel.test.tsx","test":"mounts and shows root folder items after load","q":"侧边文件树加载完毕后能否显示根目录下的文件和文件夹？"}
+{"path":"desktop/test/filesUnderMessages.test.ts","test":"一回合多文件:全挂同一 message","q":"同一轮中修改了多个文件，是否都显示在对应的聊天消息下方？"}
