@@ -398,3 +398,4 @@
 {"path":"desktop/test/automationLabels.test.ts","test":"包含 status=waiting_approval 且有 approvalId 的 run","q":"自动化运行满足哪些条件才会计入等待审批的数量？"}
 {"path":"desktop/test/automationMigration.test.ts","test":"sets deliverTo = [{ platform: \"desktop\" }]","q":"迁移旧版自动化任务时，缺少的结果投递平台会默认设成桌面吗？"}
 {"path":"desktop/test/automationSchedule.test.ts","test":"interval:锚 = lastFiredAt ?? enabledAt","q":"间隔任务还没执行过时，从哪个时间点开始计算下次触发时间？"}
+{"path":"desktop/test/automationsPanelLiveNext.test.tsx","test":"网关未运行:不显示任何时刻,直说原因","q":"网关没有运行时，自动化面板还会显示预计执行时间吗？"}
