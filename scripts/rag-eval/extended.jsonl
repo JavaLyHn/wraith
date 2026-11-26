@@ -202,3 +202,6 @@
 {"group":"模型接入","q":"模型供应商名字带大小写、空格或别名时，统一归一化的入口在哪里？","path":"config/ProviderNames.java","method":"normalize(String)"}
 {"group":"模型接入","q":"哪个方法把环境变量名解析成模型服务商 ID，并处理非标准命名？","path":"config/ProviderResolver.java","method":"providerFromEnvName(String)"}
 {"group":"模型接入","q":"从环境中发现多个模型服务时，怎样避免枚举顺序影响候选顺序？","path":"config/ProviderResolver.java","method":"discoverFromEnv(Set<String>)"}
+{"group":"模型接入","q":"用户手动指定的默认服务、已经配置的服务和自动发现的服务怎么排序去重？","path":"config/ProviderResolver.java","method":"candidates(WraithConfig, Set<String>, Function<String, String>, Function<String, String>)"}
+{"group":"模型接入","q":"哪段工厂代码决定走内置客户端还是通用协议适配器？","path":"llm/LlmClientFactory.java","method":"create(String, WraithConfig)"}
+{"group":"模型接入","q":"首选模型客户端没有创建成功时，哪里会继续尝试后面的候选服务？","path":"llm/LlmClientFactory.java","method":"createFrom(WraithConfig, java.util.List<String>)"}
