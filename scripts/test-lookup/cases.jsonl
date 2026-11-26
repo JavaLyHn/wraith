@@ -403,3 +403,4 @@
 {"path":"desktop/test/automationsStore.test.ts","test":"removeTask 连带删除该任务 runs,他任务不受影响","q":"删除自动化任务会清掉它的执行历史并保留其他任务吗？"}
 {"path":"desktop/test/backend.test.ts","test":"returns java -jar <defaultJar> app-server when env var is absent","q":"桌面端没有配置后端启动命令时，默认用哪些参数启动 Java？"}
 {"path":"desktop/test/backgroundTaskIndicator.test.tsx","test":"没有任务 → 不显示(0 不该占位)","q":"后台任务数量为零时侧栏还会留下数字角标吗？"}
+{"path":"desktop/test/browserTabs.test.ts","test":"追加并激活新标签","q":"内置浏览器新建标签页后会马上切换过去吗？"}
