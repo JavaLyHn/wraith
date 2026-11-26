@@ -431,3 +431,4 @@
 {"path":"desktop/test/feishuConfigPayload.test.ts","test":"省略空白字段(空 appSecret 不下发,避免覆盖已存密钥)","q":"编辑飞书配置时把密钥框留空会清掉已经保存的值吗？"}
 {"path":"desktop/test/fileArtifactCard.test.tsx","test":"modified → 已编辑 baseName","q":"聊天里已修改文件的产物卡片只显示文件名还是显示完整路径？"}
 {"path":"desktop/test/fileArtifactHoverPreview.test.tsx","test":"300ms 内 mouseleave 不显示","q":"鼠标快速划过文件卡片会意外弹出预览窗口吗？"}
+{"path":"desktop/test/fileExplorerGuard.test.ts","test":"正常工作区内文件放行并 normalize","q":"文件浏览器在打开工作区内的有效路径前会先规范化吗？"}
