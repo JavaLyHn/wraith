@@ -420,3 +420,4 @@
 {"path":"desktop/test/contextPanel.test.tsx","test":"水位缺席但有 status:回退估算显示 %,不再「暂无数据」(与 chip 一致)","q":"还没有收到水位事件时，上下文面板能根据状态显示占用比例吗？"}
 {"path":"desktop/test/contextPanelView.test.ts","test":"prefers live status over snapshot","q":"实时上下文状态与历史快照同时存在时面板显示哪一份？"}
 {"path":"desktop/test/contextTier.test.ts","test":"tierOf 边界与后端 tierOf 同口径","q":"上下文占用刚好达到分档阈值时前后端会给出同一等级吗？"}
+{"path":"desktop/test/cronBuilder.test.ts","test":"everyNHours → 0 */N * * *","q":"定时任务表单里每隔几个小时执行一次会生成哪种 Cron 表达式？"}
