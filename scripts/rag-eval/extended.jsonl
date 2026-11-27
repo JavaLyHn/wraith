@@ -205,3 +205,6 @@
 {"group":"模型接入","q":"用户手动指定的默认服务、已经配置的服务和自动发现的服务怎么排序去重？","path":"config/ProviderResolver.java","method":"candidates(WraithConfig, Set<String>, Function<String, String>, Function<String, String>)"}
 {"group":"模型接入","q":"哪段工厂代码决定走内置客户端还是通用协议适配器？","path":"llm/LlmClientFactory.java","method":"create(String, WraithConfig)"}
 {"group":"模型接入","q":"首选模型客户端没有创建成功时，哪里会继续尝试后面的候选服务？","path":"llm/LlmClientFactory.java","method":"createFrom(WraithConfig, java.util.List<String>)"}
+{"group":"模型接入","q":"同一个模型接口发送纯文字和图文消息时，如何选择字符串或数组格式？","path":"llm/AbstractOpenAiCompatibleClient.java","method":"appendMessageContent(ObjectNode, Message)"}
+{"group":"模型接入","q":"没有提供图片 MIME 时，兼容接口怎样构造带默认类型的 data URL？","path":"llm/AbstractOpenAiCompatibleClient.java","method":"toImageUrl(LlmClient.ContentPart)"}
+{"group":"模型接入","q":"记录模型请求日志时，在哪里截短特别长的 Base64 数据？","path":"llm/LlmTraceLogger.java","method":"truncateBase64InJson(String)"}
