@@ -208,3 +208,6 @@
 {"group":"模型接入","q":"同一个模型接口发送纯文字和图文消息时，如何选择字符串或数组格式？","path":"llm/AbstractOpenAiCompatibleClient.java","method":"appendMessageContent(ObjectNode, Message)"}
 {"group":"模型接入","q":"没有提供图片 MIME 时，兼容接口怎样构造带默认类型的 data URL？","path":"llm/AbstractOpenAiCompatibleClient.java","method":"toImageUrl(LlmClient.ContentPart)"}
 {"group":"模型接入","q":"记录模型请求日志时，在哪里截短特别长的 Base64 数据？","path":"llm/LlmTraceLogger.java","method":"truncateBase64InJson(String)"}
+{"group":"模型接入","q":"不同模型分别返回 reasoning 和 reasoning_details 时，如何统一取出推理增量？","path":"llm/AbstractOpenAiCompatibleClient.java","method":"extractReasoningDelta(JsonNode)"}
+{"group":"模型接入","q":"同一段 SSE 返回多个工具调用时，名字和参数碎片怎么按下标合并？","path":"llm/AbstractOpenAiCompatibleClient.java","method":"mergeToolCallDeltas(List<ToolCallAccumulator>, JsonNode)"}
+{"group":"模型接入","q":"流结束组装最终工具列表时，没有拿到调用 ID 的记录怎么处理？","path":"llm/AbstractOpenAiCompatibleClient.java","method":"buildToolCalls(List<ToolCallAccumulator>)"}
