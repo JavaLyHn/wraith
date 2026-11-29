@@ -211,3 +211,5 @@
 {"group":"模型接入","q":"不同模型分别返回 reasoning 和 reasoning_details 时，如何统一取出推理增量？","path":"llm/AbstractOpenAiCompatibleClient.java","method":"extractReasoningDelta(JsonNode)"}
 {"group":"模型接入","q":"同一段 SSE 返回多个工具调用时，名字和参数碎片怎么按下标合并？","path":"llm/AbstractOpenAiCompatibleClient.java","method":"mergeToolCallDeltas(List<ToolCallAccumulator>, JsonNode)"}
 {"group":"模型接入","q":"流结束组装最终工具列表时，没有拿到调用 ID 的记录怎么处理？","path":"llm/AbstractOpenAiCompatibleClient.java","method":"buildToolCalls(List<ToolCallAccumulator>)"}
+{"group":"模型接入","q":"对接 Anthropic 时，内部的系统消息和函数调用如何改写为 Messages 请求？","path":"llm/AnthropicClient.java","method":"buildRequestBody(ObjectMapper, String, int, List<Message>, List<Tool>)"}
+{"group":"模型接入","q":"Anthropic 一次响应里既有 text 又有 tool_use，如何还原成统一的聊天结果？","path":"llm/AnthropicClient.java","method":"parseResponse(ObjectMapper, JsonNode)"}
