@@ -470,3 +470,5 @@
 {"group":"代码定位","q":"根据通配符枚举项目文件时，从哪获取搜索目录并限制返回条数？","path":"tool/ToolRegistry.java","method":"globFiles(Map<String, String>)"}
 {"group":"代码定位","q":"输入包含多级目录的文件匹配表达式时，工具注册表如何取出最后的文件名模式？","path":"tool/ToolRegistry.java","method":"normalizeFileNameGlob(String)"}
 {"group":"代码定位","q":"指定 offset 和 limit 之后，哪里控制 read_file 从第几行开始返回内容？","path":"tool/ToolRegistry.java","method":"readFileForTool(Path, Map<String, String>)"}
+{"group":"代码定位","q":"命令有大量输出时，怎样一边向界面推送增量一边保留要返回的文本？","path":"tool/ToolRegistry.java","method":"readProcessOutput(Process, String)"}
+{"group":"代码定位","q":"子进程已经结束但输出读取还没完成时，会再等多久才取消读取？","path":"tool/ToolRegistry.java","method":"getCommandOutput(Future<String>)"}
