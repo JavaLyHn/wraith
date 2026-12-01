@@ -372,3 +372,4 @@
 {"source":"desktop/src/renderer/components/ProviderIcon.tsx","focus":"模型服务商别名与编程套餐复用原服务商图标","tests":["desktop/test/providerIcon.test.tsx"]}
 {"source":"desktop/src/renderer/components/ProvidersPanel.tsx","focus":"模型地址路径错误时给出修正建议，密钥错误时不误导用户更改路径","tests":["desktop/test/providersPanelBaseUrlHint.test.tsx","desktop/test/providerAgnosticPanel.test.tsx"]}
 {"source":"desktop/src/renderer/components/RagPanel.tsx","focus":"重建索引时区分历史统计和实时进度，向量化部分失败时明确标出缺块","tests":["desktop/test/ragIndexProgressPanel.test.tsx","desktop/test/ragIndexIncomplete.test.tsx","desktop/test/ragScopePanel.test.tsx","desktop/test/ragTestConnection.test.tsx"]}
+{"source":"desktop/src/renderer/components/RulerTimeline.tsx","focus":"时间轴在对话区正常挂载，仅用户消息带有圆点标记","tests":["desktop/test/rulerTimelineRender.test.tsx"]}
