@@ -437,3 +437,4 @@
 {"source":"desktop/src/renderer/lib/ragView.ts","focus":"索引范围或向量模型发生变化时提醒重建，旧索引缺少字段时不误报","tests":["desktop/test/ragView.test.ts","desktop/test/ragIndexSummary.test.ts","desktop/test/ragScopeView.test.ts","desktop/test/ragStaleIndex.test.ts"]}
 {"source":"desktop/src/renderer/lib/recommendedMcpFilter.ts","focus":"识别已安装服务时跳过命令选项和占位符，移除版本号但保留包作用域","tests":["desktop/test/recommendedMcpFilter.test.ts"]}
 {"source":"desktop/src/renderer/lib/resend.ts","focus":"重发时获取最后一条用户消息的正文与序号，排除助手回复和思考内容","tests":["desktop/test/resend.test.ts"]}
+{"source":"desktop/src/renderer/lib/rightDock.ts","focus":"右侧面板宽度受最小值和窗口比例限制，窄窗口仍保留最小宽度","tests":["desktop/test/rightDock.test.ts"]}
