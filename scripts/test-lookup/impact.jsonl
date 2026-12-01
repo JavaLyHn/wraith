@@ -405,3 +405,4 @@
 {"source":"desktop/src/renderer/lib/dictation.ts","focus":"语音转写插入到光标位置，有选中文本时只替换选区内容","tests":["desktop/test/dictation.test.ts"]}
 {"source":"desktop/src/renderer/lib/documentsView.ts","focus":"文档按文件名筛选，忽略查询首尾空白和英文字母大小写","tests":["desktop/test/documentsView.test.ts"]}
 {"source":"desktop/src/renderer/lib/egoGraph.ts","focus":"代码关系图排除未解析的裸方法名，仍保留继承和实现关系的类型","tests":["desktop/test/egoGraph.test.ts"]}
+{"source":"desktop/src/renderer/lib/embeddingTestView.ts","focus":"向量服务探测展示实际生效的模型、维度与耗时，保留维度冲突警告","tests":["desktop/test/embeddingTestView.test.ts"]}
