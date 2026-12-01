@@ -402,3 +402,4 @@
 {"source":"desktop/src/renderer/lib/configPathDisplay.ts","focus":"配置路径按平台选取用户目录和路径分隔符，未知平台使用通用写法","tests":["desktop/test/configPathDisplay.test.ts"]}
 {"source":"desktop/src/renderer/lib/contextPanelView.ts","focus":"上下文面板优先使用实时状态，缺失时回退到快照，分母为零不显示比例","tests":["desktop/test/contextPanelView.test.ts"]}
 {"source":"desktop/src/renderer/lib/cronBuilder.ts","focus":"定时表达式能准确表达每隔数小时、每月指定日期和工作日触发","tests":["desktop/test/cronBuilder.test.ts"]}
+{"source":"desktop/src/renderer/lib/dictation.ts","focus":"语音转写插入到光标位置，有选中文本时只替换选区内容","tests":["desktop/test/dictation.test.ts"]}
