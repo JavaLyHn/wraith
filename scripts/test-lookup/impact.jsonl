@@ -418,3 +418,4 @@
 {"source":"desktop/src/renderer/lib/imConsoleLinks.ts","focus":"飞书国内版和国际版分别跳转对应控制台，区域缺失时默认国内版","tests":["desktop/test/imConsoleLinks.test.tsx"]}
 {"source":"desktop/src/renderer/lib/imPlatforms.ts","focus":"即时通信平台标识保持唯一，未开放平台使用即将推出的占位状态","tests":["desktop/test/imPlatforms.test.ts"]}
 {"source":"desktop/src/renderer/lib/indexProgressView.ts","focus":"索引准备阶段只显示阶段名，有计数后再显示完成比例和当前文件","tests":["desktop/test/indexProgressView.test.ts"]}
+{"source":"desktop/src/renderer/lib/ipcError.ts","focus":"移除跨进程调用错误的包装前缀，保留主进程返回的原始错误说明","tests":["desktop/test/ipcError.test.ts"]}
