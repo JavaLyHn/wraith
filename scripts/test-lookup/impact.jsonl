@@ -377,3 +377,4 @@
 {"source":"desktop/src/renderer/components/SettingsArchive.tsx","focus":"归档页按全部已知项目路径查询，逐行展示所属项目与相对时间","tests":["desktop/test/settingsArchive.test.tsx"]}
 {"source":"desktop/src/renderer/components/SettingsPricing.tsx","focus":"计价面板禁止修改内置价格，保存时只上传用户配置的条目","tests":["desktop/test/settingsPricing.test.tsx"]}
 {"source":"desktop/src/renderer/components/Sidebar.tsx","focus":"打开工具面板后仍可收起工具组，会话行支持双击改名和单击归档","tests":["desktop/test/sidebarToolGroups.test.tsx","desktop/test/sidebarToolsToggle.test.tsx","desktop/test/sidebarSessionArchive.test.tsx","desktop/test/sidebarSessionRow.test.tsx"]}
+{"source":"desktop/src/renderer/components/SnapshotPanel.tsx","focus":"快照开关发送与当前状态相反的值，保存后给出反馈","tests":["desktop/test/snapshotToggle.test.tsx"]}
