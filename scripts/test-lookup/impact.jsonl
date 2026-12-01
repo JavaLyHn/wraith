@@ -440,3 +440,4 @@
 {"source":"desktop/src/renderer/lib/rightDock.ts","focus":"右侧面板宽度受最小值和窗口比例限制，窄窗口仍保留最小宽度","tests":["desktop/test/rightDock.test.ts"]}
 {"source":"desktop/src/renderer/lib/sandboxPanel.ts","focus":"沙箱不可用时展示后端给出的原因，未返回原因时说明剩余防护措施","tests":["desktop/test/sandboxPanel.test.ts"]}
 {"source":"desktop/src/renderer/lib/sessionView.ts","focus":"会话优先显示自定义名称，名称空白时回退到标题，两者皆空时显示未命名","tests":["desktop/test/sessionView.test.ts"]}
+{"source":"desktop/src/renderer/lib/sidebarDock.ts","focus":"侧栏折叠后不占布局宽度，悬停预览以浮层形式显示","tests":["desktop/test/sidebarDock.test.ts"]}
