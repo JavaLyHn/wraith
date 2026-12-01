@@ -387,3 +387,4 @@
 {"source":"desktop/src/renderer/components/Transcript.tsx","focus":"对话区单独展示系统事件，文件卡片既能悬停预览也能点击打开","tests":["desktop/test/transcript.actionCard.test.tsx","desktop/test/transcriptHoverPreview.test.tsx","desktop/test/backgroundTaskIndicator.test.tsx","desktop/test/rulerTimelineRender.test.tsx"]}
 {"source":"desktop/src/renderer/components/WelcomeEmptyState.tsx","focus":"欢迎页选择分类只展开建议，不发送分类名，空会话也能看到任务通知","tests":["desktop/test/welcomeCategories.test.tsx","desktop/test/noModelNotice.test.tsx","desktop/test/backgroundTaskIndicator.test.tsx"]}
 {"source":"desktop/src/renderer/components/WindowControls.tsx","focus":"仅 Windows 显示三个窗口控制按钮，点击时调用各自的桥接方法","tests":["desktop/test/windowControls.test.tsx"]}
+{"source":"desktop/src/renderer/components/WorkbenchTabBar.tsx","focus":"聊天标签固定在首位且不可关闭，其他标签的选择和关闭分别触发回调","tests":["desktop/test/workbenchTabBar.test.tsx"]}
