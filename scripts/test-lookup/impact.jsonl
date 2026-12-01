@@ -409,3 +409,4 @@
 {"source":"desktop/src/renderer/lib/feishuConfigPayload.ts","focus":"保存飞书配置时省略空白字段，防止用空密钥覆盖已有配置","tests":["desktop/test/feishuConfigPayload.test.ts"]}
 {"source":"desktop/src/renderer/lib/filePreviewKind.ts","focus":"文件扩展名识别忽略大小写，代码与二进制文件选用不同预览方式","tests":["desktop/test/filePreviewKind.test.ts","desktop/test/filePreviewPanel.test.tsx"]}
 {"source":"desktop/src/renderer/lib/fileTreeModel.ts","focus":"多层目录按路径正确归组，按需加载的子节点合并进原有文件索引","tests":["desktop/test/fileTreeModel.test.ts","desktop/test/fileTreePanel.test.tsx"]}
+{"source":"desktop/src/renderer/lib/formStyles.ts","focus":"表单宽度低于阈值时切换单列，尚未测得宽度时保持宽布局","tests":["desktop/test/formStyles.test.ts"]}
