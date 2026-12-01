@@ -382,3 +382,4 @@
 {"source":"desktop/src/renderer/components/SummaryPopover.tsx","focus":"摘要浮层点击文件传入路径和正文，服务或浏览器条目走外部打开","tests":["desktop/test/summaryPopover.test.tsx"]}
 {"source":"desktop/src/renderer/components/TaskDonePill.tsx","focus":"后台任务完成提示可点击进入任务面板，失败任务使用警示色","tests":["desktop/test/backgroundTaskIndicator.test.tsx"]}
 {"source":"desktop/src/renderer/components/TaskPanel.tsx","focus":"所有任务结束后停止轮询，未终止任务不可删除或重试","tests":["desktop/test/taskPanelPoll.test.tsx","desktop/test/taskDelete.test.tsx","desktop/test/taskRetry.test.tsx"]}
+{"source":"desktop/src/renderer/components/TeamCard.tsx","focus":"团队进入审查阶段时即显示审查区，无需等待首段审查文本","tests":["desktop/test/teamCardReviewIndicator.test.tsx"]}
