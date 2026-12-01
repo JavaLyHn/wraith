@@ -414,3 +414,4 @@
 {"source":"desktop/src/renderer/lib/gatewayLabels.ts","focus":"网关标识过长时隐藏中间部分，密钥无效时保留后端给出的原因","tests":["desktop/test/gatewayLabels.test.ts"]}
 {"source":"desktop/src/renderer/lib/gitPill.ts","focus":"工作区干净时只显示分支名，有改动才显示增删行数","tests":["desktop/test/gitPill.test.ts"]}
 {"source":"desktop/src/renderer/lib/groupToolRuns.ts","focus":"连续工具调用合并为同组，遇到用户或助手消息后重新分组并保留顺序","tests":["desktop/test/groupToolRuns.test.ts","desktop/test/rulerTimelineRender.test.tsx"]}
+{"source":"desktop/src/renderer/lib/imBind.ts","focus":"扫码期间后续事件未携带二维码时保留原图，退出扫码阶段后清空","tests":["desktop/test/imBind.test.ts"]}
