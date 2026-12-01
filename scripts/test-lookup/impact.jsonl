@@ -390,3 +390,4 @@
 {"source":"desktop/src/renderer/components/WorkbenchTabBar.tsx","focus":"聊天标签固定在首位且不可关闭，其他标签的选择和关闭分别触发回调","tests":["desktop/test/workbenchTabBar.test.tsx"]}
 {"source":"desktop/src/renderer/components/ui/select.tsx","focus":"下拉框按选中值查找显示名称，选项为空或无匹配时返回空值","tests":["desktop/test/select.test.ts"]}
 {"source":"desktop/src/renderer/lib/activityView.ts","focus":"活动按状态分组并按更新时间倒序排列，最近结束的记录最多保留十条","tests":["desktop/test/activityView.test.ts"]}
+{"source":"desktop/src/renderer/lib/archiveView.ts","focus":"归档记录优先显示项目别名，未知项目也能通过目录名辨认","tests":["desktop/test/archiveView.test.ts"]}
