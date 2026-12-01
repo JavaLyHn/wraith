@@ -435,3 +435,4 @@
 {"source":"desktop/src/renderer/lib/providerHints.ts","focus":"模型地址缺少版本段时给出完整修正地址，已有版本段则不重复建议","tests":["desktop/test/providerHints.test.ts"]}
 {"source":"desktop/src/renderer/lib/qqPendingView.ts","focus":"待处理的 QQ 请求按审批优先、组内时间倒序排列，不修改输入列表","tests":["desktop/test/qqPendingView.test.ts"]}
 {"source":"desktop/src/renderer/lib/ragView.ts","focus":"索引范围或向量模型发生变化时提醒重建，旧索引缺少字段时不误报","tests":["desktop/test/ragView.test.ts","desktop/test/ragIndexSummary.test.ts","desktop/test/ragScopeView.test.ts","desktop/test/ragStaleIndex.test.ts"]}
+{"source":"desktop/src/renderer/lib/recommendedMcpFilter.ts","focus":"识别已安装服务时跳过命令选项和占位符，移除版本号但保留包作用域","tests":["desktop/test/recommendedMcpFilter.test.ts"]}
