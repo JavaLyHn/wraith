@@ -386,3 +386,4 @@
 {"source":"desktop/src/renderer/components/TopBar.tsx","focus":"顶栏离开对话视图后保留侧栏开关，沙箱盾牌区分是否允许联网","tests":["desktop/test/topBarComponent.test.tsx","desktop/test/accountRowAndSandboxChip.test.tsx","desktop/test/sandboxShieldLive.test.tsx"]}
 {"source":"desktop/src/renderer/components/Transcript.tsx","focus":"对话区单独展示系统事件，文件卡片既能悬停预览也能点击打开","tests":["desktop/test/transcript.actionCard.test.tsx","desktop/test/transcriptHoverPreview.test.tsx","desktop/test/backgroundTaskIndicator.test.tsx","desktop/test/rulerTimelineRender.test.tsx"]}
 {"source":"desktop/src/renderer/components/WelcomeEmptyState.tsx","focus":"欢迎页选择分类只展开建议，不发送分类名，空会话也能看到任务通知","tests":["desktop/test/welcomeCategories.test.tsx","desktop/test/noModelNotice.test.tsx","desktop/test/backgroundTaskIndicator.test.tsx"]}
+{"source":"desktop/src/renderer/components/WindowControls.tsx","focus":"仅 Windows 显示三个窗口控制按钮，点击时调用各自的桥接方法","tests":["desktop/test/windowControls.test.tsx"]}
