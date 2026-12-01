@@ -432,3 +432,4 @@
 {"source":"desktop/src/renderer/lib/policyView.ts","focus":"策略审计中的允许、拒绝与错误显示中文标签，未知结果保留原值","tests":["desktop/test/policyView.test.ts"]}
 {"source":"desktop/src/renderer/lib/pricingView.ts","focus":"模型计价按前缀忽略大小写匹配，列出全部命中项且允许无匹配","tests":["desktop/test/pricingView.test.ts"]}
 {"source":"desktop/src/renderer/lib/projectsView.ts","focus":"按路径将会话概况对应到原项目，数据未返回时不把会话数当成零","tests":["desktop/test/projectsView.test.ts"]}
+{"source":"desktop/src/renderer/lib/providerHints.ts","focus":"模型地址缺少版本段时给出完整修正地址，已有版本段则不重复建议","tests":["desktop/test/providerHints.test.ts"]}
