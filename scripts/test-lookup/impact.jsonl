@@ -426,3 +426,4 @@
 {"source":"desktop/src/renderer/lib/orderedAppender.ts","focus":"乱序到达的文本片段按序输出，空片段推进序号且不阻塞后续内容","tests":["desktop/test/orderedAppender.test.ts"]}
 {"source":"desktop/src/renderer/lib/panelActions.ts","focus":"打开面板时识别插件页别名，拒绝无效标识并为有效面板提供中文名","tests":["desktop/test/panelActions.test.ts"]}
 {"source":"desktop/src/renderer/lib/paths.ts","focus":"相对路径按工作区补全，已有绝对路径或缺少工作区时保留原值","tests":["desktop/test/paths.test.ts"]}
+{"source":"desktop/src/renderer/lib/petMotion.ts","focus":"启用减少动态效果或静态风格时关闭动画，工具执行状态使用对应动作","tests":["desktop/test/petMotion.test.ts","desktop/test/petSprite.test.tsx"]}
