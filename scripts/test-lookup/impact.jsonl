@@ -441,3 +441,4 @@
 {"source":"desktop/src/renderer/lib/sandboxPanel.ts","focus":"沙箱不可用时展示后端给出的原因，未返回原因时说明剩余防护措施","tests":["desktop/test/sandboxPanel.test.ts"]}
 {"source":"desktop/src/renderer/lib/sessionView.ts","focus":"会话优先显示自定义名称，名称空白时回退到标题，两者皆空时显示未命名","tests":["desktop/test/sessionView.test.ts"]}
 {"source":"desktop/src/renderer/lib/sidebarDock.ts","focus":"侧栏折叠后不占布局宽度，悬停预览以浮层形式显示","tests":["desktop/test/sidebarDock.test.ts"]}
+{"source":"desktop/src/renderer/lib/sidebarSearch.ts","focus":"侧栏搜索支持会话标题、项目显示名和目录尾段，忽略大小写","tests":["desktop/test/sidebarSearch.test.ts"]}
