@@ -407,3 +407,4 @@
 {"source":"desktop/src/renderer/lib/egoGraph.ts","focus":"代码关系图排除未解析的裸方法名，仍保留继承和实现关系的类型","tests":["desktop/test/egoGraph.test.ts"]}
 {"source":"desktop/src/renderer/lib/embeddingTestView.ts","focus":"向量服务探测展示实际生效的模型、维度与耗时，保留维度冲突警告","tests":["desktop/test/embeddingTestView.test.ts"]}
 {"source":"desktop/src/renderer/lib/feishuConfigPayload.ts","focus":"保存飞书配置时省略空白字段，防止用空密钥覆盖已有配置","tests":["desktop/test/feishuConfigPayload.test.ts"]}
+{"source":"desktop/src/renderer/lib/filePreviewKind.ts","focus":"文件扩展名识别忽略大小写，代码与二进制文件选用不同预览方式","tests":["desktop/test/filePreviewKind.test.ts","desktop/test/filePreviewPanel.test.tsx"]}
