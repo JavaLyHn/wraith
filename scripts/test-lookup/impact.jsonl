@@ -438,3 +438,4 @@
 {"source":"desktop/src/renderer/lib/recommendedMcpFilter.ts","focus":"识别已安装服务时跳过命令选项和占位符，移除版本号但保留包作用域","tests":["desktop/test/recommendedMcpFilter.test.ts"]}
 {"source":"desktop/src/renderer/lib/resend.ts","focus":"重发时获取最后一条用户消息的正文与序号，排除助手回复和思考内容","tests":["desktop/test/resend.test.ts"]}
 {"source":"desktop/src/renderer/lib/rightDock.ts","focus":"右侧面板宽度受最小值和窗口比例限制，窄窗口仍保留最小宽度","tests":["desktop/test/rightDock.test.ts"]}
+{"source":"desktop/src/renderer/lib/sandboxPanel.ts","focus":"沙箱不可用时展示后端给出的原因，未返回原因时说明剩余防护措施","tests":["desktop/test/sandboxPanel.test.ts"]}
