@@ -419,3 +419,4 @@
 {"source":"desktop/src/renderer/lib/imPlatforms.ts","focus":"即时通信平台标识保持唯一，未开放平台使用即将推出的占位状态","tests":["desktop/test/imPlatforms.test.ts"]}
 {"source":"desktop/src/renderer/lib/indexProgressView.ts","focus":"索引准备阶段只显示阶段名，有计数后再显示完成比例和当前文件","tests":["desktop/test/indexProgressView.test.ts"]}
 {"source":"desktop/src/renderer/lib/ipcError.ts","focus":"移除跨进程调用错误的包装前缀，保留主进程返回的原始错误说明","tests":["desktop/test/ipcError.test.ts"]}
+{"source":"desktop/src/renderer/lib/mcpTestResultText.ts","focus":"连接测试成功时列出工具数和耗时，失败且缺少原因时显示未知错误","tests":["desktop/test/mcpTestResultText.test.ts"]}
