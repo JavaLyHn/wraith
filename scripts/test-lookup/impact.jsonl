@@ -397,3 +397,4 @@
 {"source":"desktop/src/renderer/lib/capabilityReadiness.ts","focus":"网页搜索就绪后显示实际使用的后端，移除尚需配置的提示","tests":["desktop/test/capabilityReadiness.test.ts"]}
 {"source":"desktop/src/renderer/lib/chatIdentity.ts","focus":"聊天头像优先显示表情，未设置时依次回退到昵称首字和默认文字","tests":["desktop/test/chatIdentity.test.ts"]}
 {"source":"desktop/src/renderer/lib/commandPalette.ts","focus":"命令面板支持跨会话和命令的忽略大小写搜索，空查询保留分组顺序","tests":["desktop/test/commandPalette.test.ts"]}
+{"source":"desktop/src/renderer/lib/compactView.ts","focus":"压缩成功时展示前后用量，摘要生成失败或未压缩时给出对应说明","tests":["desktop/test/compactView.test.ts"]}
