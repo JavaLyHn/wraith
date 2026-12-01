@@ -392,3 +392,4 @@
 {"source":"desktop/src/renderer/lib/activityView.ts","focus":"活动按状态分组并按更新时间倒序排列，最近结束的记录最多保留十条","tests":["desktop/test/activityView.test.ts"]}
 {"source":"desktop/src/renderer/lib/archiveView.ts","focus":"归档记录优先显示项目别名，未知项目也能通过目录名辨认","tests":["desktop/test/archiveView.test.ts"]}
 {"source":"desktop/src/renderer/lib/automationLabels.ts","focus":"待审批列表只保留带审批编号的请求，投递渠道按原顺序显示","tests":["desktop/test/automationLabels.test.ts","desktop/test/automationFormHelpers.test.ts"]}
+{"source":"desktop/src/renderer/lib/browserTabs.ts","focus":"关闭当前浏览器标签时优先激活左侧标签，没有左邻时改选右侧","tests":["desktop/test/browserTabs.test.ts"]}
