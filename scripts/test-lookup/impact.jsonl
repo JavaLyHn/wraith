@@ -430,3 +430,4 @@
 {"source":"desktop/src/renderer/lib/planStatus.ts","focus":"计划步骤按状态显示不同图标，仅执行中的步骤启用旋转动画","tests":["desktop/test/planStatus.test.ts","desktop/test/planRunningIndicator.test.tsx"]}
 {"source":"desktop/src/renderer/lib/pluginShowcase.ts","focus":"插件目录中的能力关联有效工具名，搜索就绪后移除配置提示","tests":["desktop/test/pluginShowcase.test.ts","desktop/test/builtinCapabilityRequires.test.tsx","desktop/test/capabilityReadiness.test.ts","desktop/test/recommendedMcpHidesAdded.test.tsx"]}
 {"source":"desktop/src/renderer/lib/policyView.ts","focus":"策略审计中的允许、拒绝与错误显示中文标签，未知结果保留原值","tests":["desktop/test/policyView.test.ts"]}
+{"source":"desktop/src/renderer/lib/pricingView.ts","focus":"模型计价按前缀忽略大小写匹配，列出全部命中项且允许无匹配","tests":["desktop/test/pricingView.test.ts"]}
