@@ -423,3 +423,4 @@
 {"source":"desktop/src/renderer/lib/memoryView.ts","focus":"记忆作用域映射为可读标签，遇到未知作用域保留原始名称","tests":["desktop/test/memoryView.test.ts"]}
 {"source":"desktop/src/renderer/lib/modelSwitcher.ts","focus":"切换菜单只列出已配置密钥的服务商，并保留原顺序和用户备注","tests":["desktop/test/modelSwitcher.test.ts"]}
 {"source":"desktop/src/renderer/lib/nextPendingMode.ts","focus":"提交消息后保留当前模式，直到用户主动切换","tests":["desktop/test/composerMode.test.ts"]}
+{"source":"desktop/src/renderer/lib/orderedAppender.ts","focus":"乱序到达的文本片段按序输出，空片段推进序号且不阻塞后续内容","tests":["desktop/test/orderedAppender.test.ts"]}
