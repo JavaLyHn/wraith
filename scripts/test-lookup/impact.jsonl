@@ -375,3 +375,4 @@
 {"source":"desktop/src/renderer/components/RulerTimeline.tsx","focus":"时间轴在对话区正常挂载，仅用户消息带有圆点标记","tests":["desktop/test/rulerTimelineRender.test.tsx"]}
 {"source":"desktop/src/renderer/components/SearchBackendForm.tsx","focus":"切换搜索后端时按需显示地址或密钥输入框，并标明不稳定选项","tests":["desktop/test/searchBackendForm.test.tsx"]}
 {"source":"desktop/src/renderer/components/SettingsArchive.tsx","focus":"归档页按全部已知项目路径查询，逐行展示所属项目与相对时间","tests":["desktop/test/settingsArchive.test.tsx"]}
+{"source":"desktop/src/renderer/components/SettingsPricing.tsx","focus":"计价面板禁止修改内置价格，保存时只上传用户配置的条目","tests":["desktop/test/settingsPricing.test.tsx"]}
