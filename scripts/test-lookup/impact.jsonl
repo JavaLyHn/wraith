@@ -384,3 +384,4 @@
 {"source":"desktop/src/renderer/components/TaskPanel.tsx","focus":"所有任务结束后停止轮询，未终止任务不可删除或重试","tests":["desktop/test/taskPanelPoll.test.tsx","desktop/test/taskDelete.test.tsx","desktop/test/taskRetry.test.tsx"]}
 {"source":"desktop/src/renderer/components/TeamCard.tsx","focus":"团队进入审查阶段时即显示审查区，无需等待首段审查文本","tests":["desktop/test/teamCardReviewIndicator.test.tsx"]}
 {"source":"desktop/src/renderer/components/TopBar.tsx","focus":"顶栏离开对话视图后保留侧栏开关，沙箱盾牌区分是否允许联网","tests":["desktop/test/topBarComponent.test.tsx","desktop/test/accountRowAndSandboxChip.test.tsx","desktop/test/sandboxShieldLive.test.tsx"]}
+{"source":"desktop/src/renderer/components/Transcript.tsx","focus":"对话区单独展示系统事件，文件卡片既能悬停预览也能点击打开","tests":["desktop/test/transcript.actionCard.test.tsx","desktop/test/transcriptHoverPreview.test.tsx","desktop/test/backgroundTaskIndicator.test.tsx","desktop/test/rulerTimelineRender.test.tsx"]}
