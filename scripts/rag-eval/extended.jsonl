@@ -215,3 +215,6 @@
 {"group":"模型接入","q":"Anthropic 一次响应里既有 text 又有 tool_use，如何还原成统一的聊天结果？","path":"llm/AnthropicClient.java","method":"parseResponse(ObjectMapper, JsonNode)"}
 {"group":"模型接入","q":"GLM 视觉模型什么时候切换到多模态接口地址？","path":"llm/GLMClient.java","method":"selectApiUrl(String)"}
 {"group":"模型接入","q":"为什么 GLM-5V 上传图片直接传 Base64 内容而没有 data 前缀？","path":"llm/GLMClient.java","method":"toImageUrl(LlmClient.ContentPart)"}
+{"group":"模型接入","q":"哪个能力声明让讯飞星辰模型默认不接收内置工具定义？","path":"llm/XfyunMaaSClient.java","method":"supportsTools()"}
+{"group":"模型接入","q":"讯飞接口的流式请求里从哪里打开用量统计选项？","path":"llm/XfyunMaaSClient.java","method":"customizeRequestBody(ObjectNode)"}
+{"group":"模型接入","q":"调用微调模型时，资源编号在哪加到 lora_id 请求头？","path":"llm/XfyunMaaSClient.java","method":"customizeRequest(Request.Builder)"}
