@@ -218,3 +218,6 @@
 {"group":"模型接入","q":"哪个能力声明让讯飞星辰模型默认不接收内置工具定义？","path":"llm/XfyunMaaSClient.java","method":"supportsTools()"}
 {"group":"模型接入","q":"讯飞接口的流式请求里从哪里打开用量统计选项？","path":"llm/XfyunMaaSClient.java","method":"customizeRequestBody(ObjectNode)"}
 {"group":"模型接入","q":"调用微调模型时，资源编号在哪加到 lora_id 请求头？","path":"llm/XfyunMaaSClient.java","method":"customizeRequest(Request.Builder)"}
+{"group":"用量与计价","q":"不同接口分别返回 cached_tokens 和 prompt_cache_hit_tokens 时怎样归一化？","path":"llm/AbstractOpenAiCompatibleClient.java","method":"parseCachedInputTokens(JsonNode, int)"}
+{"group":"用量与计价","q":"模型用量观察器抛异常时，为什么主调用仍能拿到响应？","path":"llm/UsageObservingLlmClient.java","method":"observed(ChatResponse)"}
+{"group":"用量与计价","q":"上下文管理模块在哪里累加每一步的输入、输出和缓存命中量？","path":"context/curator/CurationStats.java","method":"recordUsage(long, long, long, WatermarkGauge.Reading, Double, String)"}
