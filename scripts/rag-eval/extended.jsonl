@@ -221,3 +221,6 @@
 {"group":"用量与计价","q":"不同接口分别返回 cached_tokens 和 prompt_cache_hit_tokens 时怎样归一化？","path":"llm/AbstractOpenAiCompatibleClient.java","method":"parseCachedInputTokens(JsonNode, int)"}
 {"group":"用量与计价","q":"模型用量观察器抛异常时，为什么主调用仍能拿到响应？","path":"llm/UsageObservingLlmClient.java","method":"observed(ChatResponse)"}
 {"group":"用量与计价","q":"上下文管理模块在哪里累加每一步的输入、输出和缓存命中量？","path":"context/curator/CurationStats.java","method":"recordUsage(long, long, long, WatermarkGauge.Reading, Double, String)"}
+{"group":"用量与计价","q":"同一个模型名能匹配多个价格前缀时，怎样选中最具体的那条？","path":"context/PricingTable.java","method":"resolve(String)"}
+{"group":"用量与计价","q":"如果服务上报的缓存命中数超过总输入量，计价时怎样校正？","path":"context/PricingTable.java","method":"cost(String, long, long, long)"}
+{"group":"用量与计价","q":"模型费用的显示结果使用美元还是人民币符号，在哪判断？","path":"context/PricingTable.java","method":"formatCost(String, long, long, long)"}
