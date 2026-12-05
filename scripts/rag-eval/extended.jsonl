@@ -224,3 +224,6 @@
 {"group":"用量与计价","q":"同一个模型名能匹配多个价格前缀时，怎样选中最具体的那条？","path":"context/PricingTable.java","method":"resolve(String)"}
 {"group":"用量与计价","q":"如果服务上报的缓存命中数超过总输入量，计价时怎样校正？","path":"context/PricingTable.java","method":"cost(String, long, long, long)"}
 {"group":"用量与计价","q":"模型费用的显示结果使用美元还是人民币符号，在哪判断？","path":"context/PricingTable.java","method":"formatCost(String, long, long, long)"}
+{"group":"用量与计价","q":"运行中修改了模型单价，如何让当前 Agent 立即换用新的价格表？","path":"agent/Agent.java","method":"reloadPricingTable(com.lyhn.wraith.config.WraithConfig)"}
+{"group":"用量与计价","q":"没有找到模型单价时，用量展示层如何处理费用估计？","path":"context/TokenUsageFormatter.java","method":"estimatedCost(LlmClient, PricingTable, int, int, int)"}
+{"group":"用量与计价","q":"哪里负责把模型用量、缓存和耗时拼成一条统计摘要？","path":"context/TokenUsageFormatter.java","method":"format(LlmClient, PricingTable, int, int, int, long)"}
