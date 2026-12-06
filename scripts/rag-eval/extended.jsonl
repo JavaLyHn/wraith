@@ -227,3 +227,6 @@
 {"group":"用量与计价","q":"运行中修改了模型单价，如何让当前 Agent 立即换用新的价格表？","path":"agent/Agent.java","method":"reloadPricingTable(com.lyhn.wraith.config.WraithConfig)"}
 {"group":"用量与计价","q":"没有找到模型单价时，用量展示层如何处理费用估计？","path":"context/TokenUsageFormatter.java","method":"estimatedCost(LlmClient, PricingTable, int, int, int)"}
 {"group":"用量与计价","q":"哪里负责把模型用量、缓存和耗时拼成一条统计摘要？","path":"context/TokenUsageFormatter.java","method":"format(LlmClient, PricingTable, int, int, int, long)"}
+{"group":"后台任务","q":"后台任务数据库默认存到哪里，能否通过环境变量调整目录？","path":"runtime/task/DurableTaskManager.java","method":"defaultDbPath()"}
+{"group":"后台任务","q":"创建 runtime_tasks 表时，任务输入、错误和时间信息用哪些列保存？","path":"runtime/task/DurableTaskManager.java","method":"initTables()"}
+{"group":"后台任务","q":"后台任务提交后，怎样校验空请求并分配唯一标识再落库？","path":"runtime/task/DurableTaskManager.java","method":"enqueue(String)"}
