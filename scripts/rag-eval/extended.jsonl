@@ -472,3 +472,6 @@
 {"group":"代码定位","q":"指定 offset 和 limit 之后，哪里控制 read_file 从第几行开始返回内容？","path":"tool/ToolRegistry.java","method":"readFileForTool(Path, Map<String, String>)"}
 {"group":"代码定位","q":"命令有大量输出时，怎样一边向界面推送增量一边保留要返回的文本？","path":"tool/ToolRegistry.java","method":"readProcessOutput(Process, String)"}
 {"group":"代码定位","q":"子进程已经结束但输出读取还没完成时，会再等多久才取消读取？","path":"tool/ToolRegistry.java","method":"getCommandOutput(Future<String>)"}
+{"group":"记忆管理","q":"用户消息存进短期记忆时，条目编号和来源标签如何设置？","path":"memory/MemoryManager.java","method":"addUserMessage(String)"}
+{"group":"记忆管理","q":"模型回复怎样变成带有 assistant 来源和 Token 估算的对话条目？","path":"memory/MemoryManager.java","method":"addAssistantMessage(String)"}
+{"group":"记忆管理","q":"工具结果写进短期记忆之前，在哪里按长度截断并加上工具名？","path":"memory/MemoryManager.java","method":"addToolResult(String, String)"}
