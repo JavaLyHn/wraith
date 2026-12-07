@@ -230,3 +230,6 @@
 {"group":"后台任务","q":"后台任务数据库默认存到哪里，能否通过环境变量调整目录？","path":"runtime/task/DurableTaskManager.java","method":"defaultDbPath()"}
 {"group":"后台任务","q":"创建 runtime_tasks 表时，任务输入、错误和时间信息用哪些列保存？","path":"runtime/task/DurableTaskManager.java","method":"initTables()"}
 {"group":"后台任务","q":"后台任务提交后，怎样校验空请求并分配唯一标识再落库？","path":"runtime/task/DurableTaskManager.java","method":"enqueue(String)"}
+{"group":"后台任务","q":"后台工作线程数量在系统属性和环境变量之间如何选择？","path":"runtime/task/DurableTaskManager.java","method":"workerCount()"}
+{"group":"后台任务","q":"重复调用启动方法时，怎么防止为同一个队列创建两套线程池？","path":"runtime/task/DurableTaskManager.java","method":"start()"}
+{"group":"后台任务","q":"多个消费者争抢排队中的后台任务时，哪个事务负责选取并标为运行中？","path":"runtime/task/DurableTaskManager.java","method":"claimNext()"}
