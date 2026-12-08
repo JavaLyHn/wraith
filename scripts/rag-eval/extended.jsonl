@@ -233,3 +233,6 @@
 {"group":"后台任务","q":"后台工作线程数量在系统属性和环境变量之间如何选择？","path":"runtime/task/DurableTaskManager.java","method":"workerCount()"}
 {"group":"后台任务","q":"重复调用启动方法时，怎么防止为同一个队列创建两套线程池？","path":"runtime/task/DurableTaskManager.java","method":"start()"}
 {"group":"后台任务","q":"多个消费者争抢排队中的后台任务时，哪个事务负责选取并标为运行中？","path":"runtime/task/DurableTaskManager.java","method":"claimNext()"}
+{"group":"后台任务","q":"程序意外退出后，重启时如何把原本运行中的任务重新放回队列？","path":"runtime/task/DurableTaskManager.java","method":"recoverRunningTasks()"}
+{"group":"后台任务","q":"暂时领不到后台任务的线程会在哪里等待，什么时候继续轮询？","path":"runtime/task/DurableTaskManager.java","method":"workerLoop()"}
+{"group":"后台任务","q":"任务执行结束后，结果、异常和毫秒耗时如何一起写回数据库？","path":"runtime/task/DurableTaskManager.java","method":"markTerminal(String, TaskStatus, String, String, Instant)"}
