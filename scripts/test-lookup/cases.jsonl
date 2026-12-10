@@ -463,3 +463,4 @@
 {"path":"desktop/test/mcpFormValue.test.ts","test":"buildFormValue 组装 payload:空值 env 保留(交给后端语义),空 key 行丢弃","q":"保存 MCP 环境变量时，空值与空键分别如何处理？"}
 {"path":"desktop/test/mcpTestResultText.test.ts","test":"失败但 error 缺省 → 未知错误","q":"MCP 连接测试失败却没返回错误详情时显示什么？"}
 {"path":"desktop/test/memoryPanelPending.test.tsx","test":"nearestExistingId 存在 → 有替换键,调 memoryPendingApproveReplacing(id, oldId)","q":"待确认记忆与旧条目相近时，点击替换会传递哪两个记忆 ID？"}
+{"path":"desktop/test/memoryView.test.ts","test":"未来/同刻 → 刚刚","q":"记忆时间戳略晚于本机时钟时，界面如何展示相对时间？"}
