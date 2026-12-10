@@ -459,3 +459,4 @@
 {"path":"desktop/test/ipcError.test.ts","test":"剥掉 Electron 远程调用前缀,只留主进程那句话","q":"桌面端展示 IPC 异常时如何去掉 Electron 的远程调用前缀？"}
 {"path":"desktop/test/jsonRpcClient.test.ts","test":"two concurrent requests have distinct ids and settle correctly out of order","q":"两条并发 JSON-RPC 请求的响应乱序到达时会不会串结果？"}
 {"path":"desktop/test/mainWindowChrome.test.ts","test":"win32 → frame:false","q":"Windows 主窗口是否关闭了系统自带的边框？"}
+{"path":"desktop/test/mcpFormTesting.test.tsx","test":"测试按钮上也带 spinner，且禁用","q":"测试 MCP 连接期间按钮会显示加载图标并防止重复点击吗？"}
