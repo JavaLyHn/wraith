@@ -475,3 +475,6 @@
 {"group":"记忆管理","q":"用户消息存进短期记忆时，条目编号和来源标签如何设置？","path":"memory/MemoryManager.java","method":"addUserMessage(String)"}
 {"group":"记忆管理","q":"模型回复怎样变成带有 assistant 来源和 Token 估算的对话条目？","path":"memory/MemoryManager.java","method":"addAssistantMessage(String)"}
 {"group":"记忆管理","q":"工具结果写进短期记忆之前，在哪里按长度截断并加上工具名？","path":"memory/MemoryManager.java","method":"addToolResult(String, String)"}
+{"group":"记忆管理","q":"保存记忆时没有传作用域或者拼错了名称，最终按全局还是项目处理？","path":"memory/MemoryManager.java","method":"normalizeScope(String)"}
+{"group":"记忆管理","q":"指向同一项目的不同路径，怎样尽量转换成相同的项目记忆标识？","path":"memory/MemoryManager.java","method":"normalizeProjectKey(String)"}
+{"group":"记忆管理","q":"手工保存事实时，哪段代码决定是否把当前项目路径写进记忆元数据？","path":"memory/MemoryManager.java","method":"storeFact(String, String)"}
