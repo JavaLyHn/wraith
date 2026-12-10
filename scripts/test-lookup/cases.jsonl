@@ -473,3 +473,4 @@
 {"path":"desktop/test/notificationFilter.test.ts","test":"[v1 回归守卫] divergent-id turn.completed(sess_… vs 20260703T…)→ 放行(true)","q":"运行时与持久化会话 ID 不同时，回合完成通知会被丢弃吗？"}
 {"path":"desktop/test/orderedAppender.test.ts","test":"乱序到达:后段先到先缓存,前段补齐后按序一起出","q":"流式文本后半段先到，如何等前半段补齐再按序显示？"}
 {"path":"desktop/test/panelActions.test.ts","test":"mcp 别名归一到 plugins","q":"请求打开 MCP 面板时是否会跳转到插件管理页？"}
+{"path":"desktop/test/panelToggleIcon.test.tsx","test":"open=false → fill/divider 的 data-open=false","q":"侧栏收起后，面板图标的填充区和分隔线是否同步切换？"}
