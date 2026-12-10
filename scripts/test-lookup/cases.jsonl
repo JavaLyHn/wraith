@@ -456,3 +456,4 @@
 {"path":"desktop/test/imPlatforms.test.ts","test":"QQ 可用且带「单聊」备注","q":"IM 渠道列表里能否看出 QQ 目前支持单聊？"}
 {"path":"desktop/test/indexProgressView.test.ts","test":"前置阶段没有 total —— **不许编一个 0/0 出来**,那会让条从满格开始","q":"建立索引的准备阶段尚无文件总数，进度条会错误显示满格吗？"}
 {"path":"desktop/test/interruptTurnId.test.ts","test":"[GREEN] 新逻辑:早窗 currentTurnId 已清零 → interrupt 发 null(不发陈旧 id)","q":"刚发消息就点中断时，会不会误把上一轮的 ID 发给后端？"}
+{"path":"desktop/test/ipcError.test.ts","test":"剥掉 Electron 远程调用前缀,只留主进程那句话","q":"桌面端展示 IPC 异常时如何去掉 Electron 的远程调用前缀？"}
