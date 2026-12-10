@@ -453,3 +453,4 @@
 {"path":"desktop/test/imConnectCard.test.tsx","test":"weixin 绑定成功:扫码区整块撤掉,不再留「请扫码 / 生成中」残影","q":"微信绑定成功后为什么还显示请扫码和生成中？"}
 {"path":"desktop/test/imConsoleLinks.test.tsx","test":"**Lark 国际 → larksuite**,不能把国际号送去国内站(反之亦然)","q":"国际版飞书 Lark 的管理入口是否误跳到了国内站？"}
 {"path":"desktop/test/imGatewayPanel.test.tsx","test":"每个已配置平台各自显示「已配置」,与当前选中项无关","q":"切换 IM 平台时其他已配置平台的标识会消失吗？"}
+{"path":"desktop/test/imPlatforms.test.ts","test":"QQ 可用且带「单聊」备注","q":"IM 渠道列表里能否看出 QQ 目前支持单聊？"}
