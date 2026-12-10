@@ -442,3 +442,4 @@
 {"path":"desktop/test/gatewayGate.test.ts","test":"未启用 → 已暂停(与网关态无关)","q":"关闭自动化任务后，网关仍在运行会影响暂停状态的显示吗？"}
 {"path":"desktop/test/gatewayLabels.test.ts","test":"masks the middle of long ids","q":"网关面板上较长的账号标识会隐藏中间部分吗？"}
 {"path":"desktop/test/gatewayManager.test.ts","test":"honors WRAITH_GATEWAY_CMD override","q":"桌面端支持用环境变量覆盖默认的消息网关启动命令吗？"}
+{"path":"desktop/test/gatewayNotRunningFeedback.test.tsx","test":"明说没执行、且请求已撤回,不让用户空等","q":"网关没启动导致请求撤回时，界面会明确告诉用户任务没有执行吗？"}
