@@ -478,3 +478,4 @@
 {"path":"desktop/test/petConfig.test.ts","test":"缩放开启时:夹到 [0.5,2.0],合法值保留","q":"启用桌宠缩放后，过大或过小的比例会被限制到什么范围？"}
 {"path":"desktop/test/petConfigIpc.test.ts","test":"enabled 且有可用宠物才显示","q":"已开启桌宠但缺少可用资源时，桌宠窗口还会出现吗？"}
 {"path":"desktop/test/petDragGrab.test.ts","test":"复现旧 bug：拿陈旧的窗口顶算偏移 → y 变负 → 被钳在最顶端且拖不下来","q":"桌宠拖到屏幕顶端后为什么再也拉不下来？"}
+{"path":"desktop/test/petInstall.test.ts","test":"剥离颜色 ANSI,保留可读文本","q":"桌宠安装进度中的彩色 ANSI 代码能否去掉而不丢失正文？"}
