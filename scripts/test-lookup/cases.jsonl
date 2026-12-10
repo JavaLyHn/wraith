@@ -443,3 +443,4 @@
 {"path":"desktop/test/gatewayLabels.test.ts","test":"masks the middle of long ids","q":"网关面板上较长的账号标识会隐藏中间部分吗？"}
 {"path":"desktop/test/gatewayManager.test.ts","test":"honors WRAITH_GATEWAY_CMD override","q":"桌面端支持用环境变量覆盖默认的消息网关启动命令吗？"}
 {"path":"desktop/test/gatewayNotRunningFeedback.test.tsx","test":"明说没执行、且请求已撤回,不让用户空等","q":"网关没启动导致请求撤回时，界面会明确告诉用户任务没有执行吗？"}
+{"path":"desktop/test/gitPill.test.ts","test":"status 还没拉回来时不可见 —— 不显示占位,免得顶栏闪一下","q":"Git 状态还没加载时，顶栏会不会短暂闪现仓库标签？"}
