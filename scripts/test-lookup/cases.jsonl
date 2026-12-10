@@ -483,3 +483,4 @@
 {"path":"desktop/test/petMotion.test.ts","test":"在减少动态效果或静态风格时不提供动画","q":"系统启用减少动态效果后，桌宠还会播放动画吗？"}
 {"path":"desktop/test/petSprite.test.tsx","test":"精灵表 + state=tool → backgroundPosition 的行位移用 spriteRowFor(\"tool\", rows)","q":"调用工具时桌宠精灵表应切换到哪一行动画？"}
 {"path":"desktop/test/petState.test.ts","test":"returns to thinking when an approved tool completes after producing output","q":"已批准的工具输出结束后，桌宠是否会恢复思考状态？"}
+{"path":"desktop/test/petStore.test.ts","test":"lists the optional Noir catalog entry as unavailable when Petdex is absent","q":"未安装 Petdex 时，Noir 还会出现在桌宠目录里吗？"}
