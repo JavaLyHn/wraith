@@ -460,3 +460,4 @@
 {"path":"desktop/test/jsonRpcClient.test.ts","test":"two concurrent requests have distinct ids and settle correctly out of order","q":"两条并发 JSON-RPC 请求的响应乱序到达时会不会串结果？"}
 {"path":"desktop/test/mainWindowChrome.test.ts","test":"win32 → frame:false","q":"Windows 主窗口是否关闭了系统自带的边框？"}
 {"path":"desktop/test/mcpFormTesting.test.tsx","test":"测试按钮上也带 spinner，且禁用","q":"测试 MCP 连接期间按钮会显示加载图标并防止重复点击吗？"}
+{"path":"desktop/test/mcpFormValue.test.ts","test":"buildFormValue 组装 payload:空值 env 保留(交给后端语义),空 key 行丢弃","q":"保存 MCP 环境变量时，空值与空键分别如何处理？"}
