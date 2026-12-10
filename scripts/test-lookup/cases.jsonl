@@ -467,3 +467,4 @@
 {"path":"desktop/test/mentionTrigger.test.ts","test":"非空白前缀的 @ 不激活(邮箱等)","q":"在输入框键入邮箱地址时会误弹出资源引用列表吗？"}
 {"path":"desktop/test/messagesToItems.test.ts","test":"assistant toolCalls → tool cards, tool message fills output by callId","q":"恢复历史对话时工具输出如何按调用 ID 回填到对应卡片？"}
 {"path":"desktop/test/modelSwitcher.test.ts","test":"只保留已配置(hasKey)的 provider,滤掉未配置的旧 provider","q":"模型切换列表里为何还会出现没有配置密钥的旧服务商？"}
+{"path":"desktop/test/modelSwitcherDefault.test.tsx","test":"点「设为默认」发 config.setDefaultProvider 且不触发会话切换","q":"将模型服务商设为默认时，会切换当前会话的服务商吗？"}
