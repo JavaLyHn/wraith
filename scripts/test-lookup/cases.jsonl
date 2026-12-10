@@ -481,3 +481,4 @@
 {"path":"desktop/test/petInstall.test.ts","test":"剥离颜色 ANSI,保留可读文本","q":"桌宠安装进度中的彩色 ANSI 代码能否去掉而不丢失正文？"}
 {"path":"desktop/test/petInstallWindows.test.ts","test":"Windows 用 ; 切,且盘符冒号不会把路径切碎","q":"Windows 搜索桌宠安装程序时会把盘符冒号当成路径分隔符吗？"}
 {"path":"desktop/test/petMotion.test.ts","test":"在减少动态效果或静态风格时不提供动画","q":"系统启用减少动态效果后，桌宠还会播放动画吗？"}
+{"path":"desktop/test/petSprite.test.tsx","test":"精灵表 + state=tool → backgroundPosition 的行位移用 spriteRowFor(\"tool\", rows)","q":"调用工具时桌宠精灵表应切换到哪一行动画？"}
