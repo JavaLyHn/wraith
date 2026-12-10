@@ -239,3 +239,6 @@
 {"group":"后台任务","q":"用户取消正在执行的后台任务时，怎样找到对应线程并发出中断？","path":"runtime/task/DurableTaskManager.java","method":"cancel(String)"}
 {"group":"后台任务","q":"为什么不能直接删除仍在执行的后台任务记录？","path":"runtime/task/DurableTaskManager.java","method":"delete(String)"}
 {"group":"后台任务","q":"在终端打开后台任务详情时，哪里把执行状态和结果排成日志文本？","path":"runtime/task/TaskCommandFormatter.java","method":"formatLog(DurableTask)"}
+{"group":"MCP","q":"用户目录和项目目录都有 mcp.json，哪里决定同名服务由谁覆盖？","path":"mcp/config/McpConfigLoader.java","method":"load()"}
+{"group":"MCP","q":"已经手动配置过浏览器服务时，怎么避免再次注册内置浏览器？","path":"mcp/config/McpConfigLoader.java","method":"addBuiltInBrowserIfAbsent(Map<String, McpServerConfig>)"}
+{"group":"MCP","q":"在哪些条件下启动时会自动补上 step_search 服务？","path":"mcp/config/McpConfigLoader.java","method":"addBuiltInStepSearchIfAvailable(Map<String, McpServerConfig>)"}
