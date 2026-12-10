@@ -454,3 +454,4 @@
 {"path":"desktop/test/imConsoleLinks.test.tsx","test":"**Lark 国际 → larksuite**,不能把国际号送去国内站(反之亦然)","q":"国际版飞书 Lark 的管理入口是否误跳到了国内站？"}
 {"path":"desktop/test/imGatewayPanel.test.tsx","test":"每个已配置平台各自显示「已配置」,与当前选中项无关","q":"切换 IM 平台时其他已配置平台的标识会消失吗？"}
 {"path":"desktop/test/imPlatforms.test.ts","test":"QQ 可用且带「单聊」备注","q":"IM 渠道列表里能否看出 QQ 目前支持单聊？"}
+{"path":"desktop/test/indexProgressView.test.ts","test":"前置阶段没有 total —— **不许编一个 0/0 出来**,那会让条从满格开始","q":"建立索引的准备阶段尚无文件总数，进度条会错误显示满格吗？"}
