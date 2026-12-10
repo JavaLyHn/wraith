@@ -470,3 +470,4 @@
 {"path":"desktop/test/modelSwitcherDefault.test.tsx","test":"点「设为默认」发 config.setDefaultProvider 且不触发会话切换","q":"将模型服务商设为默认时，会切换当前会话的服务商吗？"}
 {"path":"desktop/test/modelVision.test.ts","test":"GLM-5V(大小写) → supported","q":"混用大小写的 GLM-5V 模型名能否正确识别图片能力？"}
 {"path":"desktop/test/noModelNotice.test.tsx","test":"拿到非空 provider → 不提示(存完 provider 后的收起判据)","q":"保存模型配置后，未配置模型的提示何时自动收起？"}
+{"path":"desktop/test/notificationFilter.test.ts","test":"[v1 回归守卫] divergent-id turn.completed(sess_… vs 20260703T…)→ 放行(true)","q":"运行时与持久化会话 ID 不同时，回合完成通知会被丢弃吗？"}
