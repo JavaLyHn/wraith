@@ -469,3 +469,4 @@
 {"path":"desktop/test/modelSwitcher.test.ts","test":"只保留已配置(hasKey)的 provider,滤掉未配置的旧 provider","q":"模型切换列表里为何还会出现没有配置密钥的旧服务商？"}
 {"path":"desktop/test/modelSwitcherDefault.test.tsx","test":"点「设为默认」发 config.setDefaultProvider 且不触发会话切换","q":"将模型服务商设为默认时，会切换当前会话的服务商吗？"}
 {"path":"desktop/test/modelVision.test.ts","test":"GLM-5V(大小写) → supported","q":"混用大小写的 GLM-5V 模型名能否正确识别图片能力？"}
+{"path":"desktop/test/noModelNotice.test.tsx","test":"拿到非空 provider → 不提示(存完 provider 后的收起判据)","q":"保存模型配置后，未配置模型的提示何时自动收起？"}
