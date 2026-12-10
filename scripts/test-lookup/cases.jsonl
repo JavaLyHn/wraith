@@ -485,3 +485,4 @@
 {"path":"desktop/test/petState.test.ts","test":"returns to thinking when an approved tool completes after producing output","q":"已批准的工具输出结束后，桌宠是否会恢复思考状态？"}
 {"path":"desktop/test/petStore.test.ts","test":"lists the optional Noir catalog entry as unavailable when Petdex is absent","q":"未安装 Petdex 时，Noir 还会出现在桌宠目录里吗？"}
 {"path":"desktop/test/petWindow.test.ts","test":"deltaY>0 缩小、<0 放大,夹到 [0.5,2.0]","q":"滚轮向下时桌宠应该放大还是缩小，缩放上限是多少？"}
+{"path":"desktop/test/petWindowLifecycle.test.ts","test":"dev 用 ELECTRON_RENDERER_URL/pet.html,prod 用 file","q":"桌宠窗口在开发模式和打包后分别从哪里加载页面？"}
