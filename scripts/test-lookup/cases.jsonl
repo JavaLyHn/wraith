@@ -446,3 +446,4 @@
 {"path":"desktop/test/gitPill.test.ts","test":"status 还没拉回来时不可见 —— 不显示占位,免得顶栏闪一下","q":"Git 状态还没加载时，顶栏会不会短暂闪现仓库标签？"}
 {"path":"desktop/test/gitPillComponent.test.tsx","test":"弹出层默认关着,点 pill 才开","q":"Git 详情浮层在启动时默认隐藏，点击状态按钮才出现吗？"}
 {"path":"desktop/test/gitStatusBridge.test.ts","test":"IPC/RPC 错误保持拒绝，不伪装成干净仓库","q":"Git 状态查询失败会被桌面端误显示为工作区干净吗？"}
+{"path":"desktop/test/gitStatusMainBridge.test.ts","test":"RPC rejection 原样传播给既有 IPC 错误处理","q":"Git 状态查询遭到后端拒绝时，原始错误能传到 IPC 层吗？"}
