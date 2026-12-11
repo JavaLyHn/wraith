@@ -242,3 +242,6 @@
 {"group":"MCP","q":"用户目录和项目目录都有 mcp.json，哪里决定同名服务由谁覆盖？","path":"mcp/config/McpConfigLoader.java","method":"load()"}
 {"group":"MCP","q":"已经手动配置过浏览器服务时，怎么避免再次注册内置浏览器？","path":"mcp/config/McpConfigLoader.java","method":"addBuiltInBrowserIfAbsent(Map<String, McpServerConfig>)"}
 {"group":"MCP","q":"在哪些条件下启动时会自动补上 step_search 服务？","path":"mcp/config/McpConfigLoader.java","method":"addBuiltInStepSearchIfAvailable(Map<String, McpServerConfig>)"}
+{"group":"MCP","q":"某台 MCP 服务启动很慢时，哪里限制首屏要等待的时间？","path":"mcp/McpServerManager.java","method":"startAll(PrintStream, Duration)"}
+{"group":"MCP","q":"MCP 客户端获取服务能力并发送 initialized 通知的代码在哪？","path":"mcp/McpClient.java","method":"initialize()"}
+{"group":"MCP","q":"启动界面上 MCP 已连接和启动中的数量从哪里汇总？","path":"mcp/McpServerManager.java","method":"startupSummary()"}
