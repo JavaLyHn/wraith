@@ -245,3 +245,6 @@
 {"group":"MCP","q":"某台 MCP 服务启动很慢时，哪里限制首屏要等待的时间？","path":"mcp/McpServerManager.java","method":"startAll(PrintStream, Duration)"}
 {"group":"MCP","q":"MCP 客户端获取服务能力并发送 initialized 通知的代码在哪？","path":"mcp/McpClient.java","method":"initialize()"}
 {"group":"MCP","q":"启动界面上 MCP 已连接和启动中的数量从哪里汇总？","path":"mcp/McpServerManager.java","method":"startupSummary()"}
+{"group":"MCP","q":"收到 tools/list 响应后，怎样把远程工具定义转换为本地描述对象？","path":"mcp/McpClient.java","method":"listTools()"}
+{"group":"MCP","q":"哪些服务除了自身的工具还会额外获得读资源的虚拟工具？","path":"mcp/McpServerManager.java","method":"buildToolList(McpServer, McpClient)"}
+{"group":"MCP","q":"注册一个 MCP 服务前，在哪里检查它返回的工具名称是否重复？","path":"mcp/McpServerManager.java","method":"validateNoDuplicateTools(String, List<McpToolDescriptor>)"}
