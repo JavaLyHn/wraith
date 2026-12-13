@@ -248,3 +248,6 @@
 {"group":"MCP","q":"收到 tools/list 响应后，怎样把远程工具定义转换为本地描述对象？","path":"mcp/McpClient.java","method":"listTools()"}
 {"group":"MCP","q":"哪些服务除了自身的工具还会额外获得读资源的虚拟工具？","path":"mcp/McpServerManager.java","method":"buildToolList(McpServer, McpClient)"}
 {"group":"MCP","q":"注册一个 MCP 服务前，在哪里检查它返回的工具名称是否重复？","path":"mcp/McpServerManager.java","method":"validateNoDuplicateTools(String, List<McpToolDescriptor>)"}
+{"group":"MCP","q":"MCP 工具没提供参数 schema 时，默认结构是在哪里生成的？","path":"mcp/protocol/McpSchemaSanitizer.java","method":"sanitize(JsonNode)"}
+{"group":"MCP","q":"发送给模型前，怎样递归移除工具参数中的冗余 schema 字段？","path":"mcp/protocol/McpSchemaSanitizer.java","method":"clean(JsonNode)"}
+{"group":"MCP","q":"MCP 工具说明过长时，哪个方法负责按长度上限截断描述？","path":"mcp/protocol/McpSchemaSanitizer.java","method":"truncateDescription(String)"}
