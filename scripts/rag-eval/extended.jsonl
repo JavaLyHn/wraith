@@ -484,3 +484,6 @@
 {"group":"记忆管理","q":"查看待确认事实时，如何按当前项目筛选并返回候选列表？","path":"memory/PendingMemoryStore.java","method":"list(String)"}
 {"group":"记忆管理","q":"未指定项目时，哪种候选记忆仍可以在确认列表中看到？","path":"memory/PendingMemoryStore.java","method":"isVisible(PendingFact, String)"}
 {"group":"记忆管理","q":"清空当前项目的候选记忆时，如何先收集要删除的编号再更新存储文件？","path":"memory/PendingMemoryStore.java","method":"clear(String)"}
+{"group":"上下文压缩","q":"上下文整理器怎样根据窗口占用决定这轮是否执行压缩？","path":"context/curator/ContextCurator.java","method":"curate(List<Message>)"}
+{"group":"上下文压缩","q":"手动整理历史时，在哪计算压缩前后的 Token 数并返回执行结果？","path":"context/curator/ContextCurator.java","method":"compactNow(List<Message>)"}
+{"group":"上下文压缩","q":"开启新对话时，在哪里清理压缩冷却计数和上下文压力提示标志？","path":"context/curator/ContextCurator.java","method":"resetConversationState()"}
