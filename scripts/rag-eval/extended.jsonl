@@ -254,3 +254,6 @@
 {"group":"MCP","q":"服务发来 tools/list_changed 后，从哪里触发本地工具刷新？","path":"mcp/McpServerManager.java","method":"registerNotificationHandlers(McpServer, McpClient)"}
 {"group":"MCP","q":"收到一份新的 MCP 工具列表后，如何连同对应调用器一起更新？","path":"mcp/McpServerManager.java","method":"replaceTools(McpServer, McpClient, List<McpToolDescriptor>)"}
 {"group":"MCP","q":"替换一个服务提供的工具时，注册表里怎样处理该服务的旧工具？","path":"tool/ToolRegistry.java","method":"replaceMcpToolOutputsForServer(String, List<McpToolDescriptor>, Function<McpToolDescriptor, Function<String, ToolOutput>>)"}
+{"group":"MCP","q":"哪个方法可以只标记某个服务下的单个 URI 过期？","path":"mcp/resources/McpResourceCache.java","method":"invalidateResource(String, String)"}
+{"group":"MCP","q":"重新读取资源后，如何移除它在缓存中的过期标记？","path":"mcp/resources/McpResourceCache.java","method":"markResourceFresh(String, String)"}
+{"group":"MCP","q":"从 MCP 服务重新获取资源列表后，在哪里按 URI 排序并更新缓存？","path":"mcp/McpServerManager.java","method":"refreshResources(McpServer)"}
