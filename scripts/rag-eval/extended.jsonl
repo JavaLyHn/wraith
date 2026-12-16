@@ -487,3 +487,6 @@
 {"group":"上下文压缩","q":"上下文整理器怎样根据窗口占用决定这轮是否执行压缩？","path":"context/curator/ContextCurator.java","method":"curate(List<Message>)"}
 {"group":"上下文压缩","q":"手动整理历史时，在哪计算压缩前后的 Token 数并返回执行结果？","path":"context/curator/ContextCurator.java","method":"compactNow(List<Message>)"}
 {"group":"上下文压缩","q":"开启新对话时，在哪里清理压缩冷却计数和上下文压力提示标志？","path":"context/curator/ContextCurator.java","method":"resetConversationState()"}
+{"group":"上下文压缩","q":"工具返回文本过长时，怎么尝试将完整内容写入日志并在截断文本后附上位置？","path":"context/curator/SpillingTruncator.java","method":"truncateWithSpill(CurationSink, String, String, int)"}
+{"group":"上下文压缩","q":"深度裁剪历史时，普通模式和更强压缩模式对较早消息的处理有什么不同？","path":"context/curator/PrunePass.java","method":"apply(List<Message>, int, ToolTierPolicy, long, Mode)"}
+{"group":"上下文压缩","q":"缩短一段没有句末标点的旧回复时，哪里给出截取字符数的上限？","path":"context/curator/PrunePass.java","method":"firstSentences(String)"}
