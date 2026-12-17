@@ -260,3 +260,6 @@
 {"group":"MCP","q":"用户键入资源引用前缀后，终端如何给出可选的 MCP 资源？","path":"mcp/mention/AtMentionCompleter.java","method":"complete(LineReader, ParsedLine, List<Candidate>)"}
 {"group":"MCP","q":"一条消息里有多个带服务名的资源引用，怎么找出各自的位置？","path":"mcp/mention/AtMentionParser.java","method":"parse(String)"}
 {"group":"MCP","q":"解析到一个服务和 URI 后，如何把实际资源内容插回输入文本？","path":"mcp/mention/AtMentionExpander.java","method":"expandToken(AtMentionParser.MentionToken)"}
+{"group":"MCP","q":"启动外部 MCP 服务时，哪段代码选择标准输入输出或 HTTP 传输？","path":"mcp/McpServerManager.java","method":"createTransport(McpServerConfig)"}
+{"group":"MCP","q":"子进程返回的每行 JSON 从哪条后台线程进入 MCP 客户端？","path":"mcp/transport/StdioTransport.java","method":"startStdoutReader()"}
+{"group":"MCP","q":"HTTP 返回多行 data 事件时怎样重组成完整的 JSON 消息？","path":"mcp/transport/StreamableHttpTransport.java","method":"parseSse(String)"}
