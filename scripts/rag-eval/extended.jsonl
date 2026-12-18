@@ -263,3 +263,6 @@
 {"group":"MCP","q":"启动外部 MCP 服务时，哪段代码选择标准输入输出或 HTTP 传输？","path":"mcp/McpServerManager.java","method":"createTransport(McpServerConfig)"}
 {"group":"MCP","q":"子进程返回的每行 JSON 从哪条后台线程进入 MCP 客户端？","path":"mcp/transport/StdioTransport.java","method":"startStdoutReader()"}
 {"group":"MCP","q":"HTTP 返回多行 data 事件时怎样重组成完整的 JSON 消息？","path":"mcp/transport/StreamableHttpTransport.java","method":"parseSse(String)"}
+{"group":"MCP","q":"发出 JSON-RPC 请求后，如何为该请求编号并设置等待超时？","path":"mcp/jsonrpc/JsonRpcClient.java","method":"request(String, JsonNode, long)"}
+{"group":"MCP","q":"收到没有 id 的 MCP 通知时怎样和普通请求响应分开处理？","path":"mcp/jsonrpc/JsonRpcClient.java","method":"handleMessage(JsonNode)"}
+{"group":"MCP","q":"关闭 MCP 的 RPC 客户端时如何释放计时线程和底层连接？","path":"mcp/jsonrpc/JsonRpcClient.java","method":"close()"}
