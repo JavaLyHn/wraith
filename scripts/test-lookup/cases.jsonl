@@ -514,3 +514,4 @@
 {"path":"desktop/test/qqPendingView.test.ts","test":"审批置顶,组内按 ts 倒序","q":"QQ 待处理列表中审批请求如何置顶，同一类按什么时间排序？"}
 {"path":"desktop/test/ragEgoGraphPanel.test.tsx","test":"**点节点跳到它的邻居** —— 用那个名字重查,并回填输入框","q":"在代码关系图点击邻接节点后，中心符号和搜索框会一起更新吗？"}
 {"path":"desktop/test/ragIndexIncomplete.test.tsx","test":"有块向量化失败 → 明确说「不完整」并给出失败块数/文件数,不能只报成功数","q":"部分代码块向量化失败时，索引界面是否显示受影响的文件数？"}
+{"path":"desktop/test/ragIndexProgressPanel.test.tsx","test":"**重建期间不把上一份索引的统计当成当前进度** —— 要显式标出「上一份」","q":"重建代码索引时如何区分上一份统计与本次实时进度？"}
