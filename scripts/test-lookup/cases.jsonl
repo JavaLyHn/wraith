@@ -519,3 +519,4 @@
 {"path":"desktop/test/ragScopePanel.test.tsx","test":"勾选即写盘,并且**不触发重建索引**","q":"修改索引范围后配置是否立即保存，会不会自动重建索引？"}
 {"path":"desktop/test/ragScopeView.test.ts","test":"**索引没记过范围(老索引)时不比较、不猜** —— 宁可漏报","q":"旧版索引未记录范围时，会误报排除测试文件的设置不一致吗？"}
 {"path":"desktop/test/ragStaleIndex.test.ts","test":"模型变了 → 提示,并把新旧两个模型名都说出来","q":"切换嵌入模型后，重建索引提示会同时列出新旧模型名称吗？"}
+{"path":"desktop/test/ragTestConnection.test.tsx","test":"用表单里的草稿值探测,而不是已保存的配置","q":"修改向量服务地址但尚未保存，测试连接探测的是哪个地址？"}
