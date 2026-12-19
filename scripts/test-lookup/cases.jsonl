@@ -501,3 +501,4 @@
 {"path":"desktop/test/projectRow.test.tsx","test":"概况未回(sessionCount=null)时不显示会话数副标","q":"项目概况还没返回时，项目行会不会误报会话数为零？"}
 {"path":"desktop/test/projectRowMenu.test.tsx","test":"无会话时归档聊天禁用","q":"项目没有任何会话时，菜单中的归档聊天还能点击吗？"}
 {"path":"desktop/test/projectStarred.test.ts","test":"removes starred instead of persisting false","q":"取消重点项目后，配置里还会保留值为假的星标字段吗？"}
+{"path":"desktop/test/projectSwitcher.test.tsx","test":"非重点最多列 5 个,重点不占配额","q":"项目切换器中的重点项目会占用普通项目的五个展示名额吗？"}
