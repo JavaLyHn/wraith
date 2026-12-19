@@ -503,3 +503,4 @@
 {"path":"desktop/test/projectStarred.test.ts","test":"removes starred instead of persisting false","q":"取消重点项目后，配置里还会保留值为假的星标字段吗？"}
 {"path":"desktop/test/projectSwitcher.test.tsx","test":"非重点最多列 5 个,重点不占配额","q":"项目切换器中的重点项目会占用普通项目的五个展示名额吗？"}
 {"path":"desktop/test/projectsPanel.test.tsx","test":"概况失败时仍渲染项目列表,不整页崩","q":"批量查询项目概况失败时，项目列表还能正常显示吗？"}
+{"path":"desktop/test/projectsView.test.ts","test":"按 path 对齐概况,顺序跟随 projects","q":"批量返回的项目概况顺序打乱后，如何按路径对应回原项目？"}
