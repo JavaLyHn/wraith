@@ -533,3 +533,4 @@
 {"path":"desktop/test/sessionPreview.test.ts","test":"running + 点别的会话 → 打开预览","q":"任务执行中点击另一条会话，是打开只读预览还是直接切换？"}
 {"path":"desktop/test/sessionView.test.ts","test":"name 空白回落 title","q":"用户自定义的会话名称只含空格时，列表还能显示原标题吗？"}
 {"path":"desktop/test/settings.test.ts","test":"persistWorkspace preserves other keys","q":"保存当前工作区路径时，会不会覆盖桌面配置里的其他字段？"}
+{"path":"desktop/test/settingsArchive.test.tsx","test":"用全部已知项目路径拉跨项目归档","q":"归档页查询历史会话时，会传入所有已知项目的路径吗？"}
