@@ -495,3 +495,4 @@
 {"path":"desktop/test/policyView.test.ts","test":"write_file:path 全显 + content 折成首行预览 + 行数/字符摘要","q":"审计面板如何展示写文件工具的长内容，又能保留完整路径？"}
 {"path":"desktop/test/prefs.test.ts","test":"部分字段 + 非法枚举 → 逐字段回落默认","q":"偏好设置中一个枚举值损坏，会导致其他有效设置也丢失吗？"}
 {"path":"desktop/test/prepareResourcesTarget.test.ts","test":"非法值抛错,不静默退回宿主","q":"打包资源时指定错误的目标平台，会直接失败还是改用当前系统？"}
+{"path":"desktop/test/previewPane.test.tsx","test":"diff 分支:DiffView 先显示 loading 状态","q":"打开差异预览后，内容还没加载完时会显示什么？"}
