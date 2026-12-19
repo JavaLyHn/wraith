@@ -525,3 +525,4 @@
 {"path":"desktop/test/recommendedMcpHidesAdded.test.tsx","test":"改了名装的也认得出 —— 靠包名,不只靠名字","q":"改名安装过的 MCP 服务为什么仍出现在推荐列表？"}
 {"path":"desktop/test/resend.test.ts","test":"夹杂 agent/thinking 项不误算 user 序号","q":"重新发送消息时，助手回复和思考记录会不会影响用户消息序号？"}
 {"path":"desktop/test/rightDock.test.ts","test":"高于 max(0.7*winW)夹到 max","q":"拖动右侧停靠栏时最大宽度是否受窗口宽度的七成限制？"}
+{"path":"desktop/test/rulerTimelineRender.test.tsx","test":"T5.2: user → message → toolGroup(write_file) → 只有 user 消息有 dot 标记，其余 null","q":"聊天时间轴上，助手回复和写文件工具也会被标成用户消息圆点吗？"}
