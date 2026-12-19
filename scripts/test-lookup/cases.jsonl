@@ -522,3 +522,4 @@
 {"path":"desktop/test/ragTestConnection.test.tsx","test":"用表单里的草稿值探测,而不是已保存的配置","q":"修改向量服务地址但尚未保存，测试连接探测的是哪个地址？"}
 {"path":"desktop/test/ragView.test.ts","test":"ollama → nomic-embed-text + 本地 11434","q":"代码检索选择 Ollama 时默认使用什么模型和端口？"}
 {"path":"desktop/test/recommendedMcpFilter.test.ts","test":"**scoped 包只切第二个 @** —— 切第一个会把整个包名切光","q":"MCP 推荐去重时如何从带作用域的 npm 包名中剥离版本号？"}
+{"path":"desktop/test/recommendedMcpHidesAdded.test.tsx","test":"改了名装的也认得出 —— 靠包名,不只靠名字","q":"改名安装过的 MCP 服务为什么仍出现在推荐列表？"}
