@@ -504,3 +504,4 @@
 {"path":"desktop/test/projectSwitcher.test.tsx","test":"非重点最多列 5 个,重点不占配额","q":"项目切换器中的重点项目会占用普通项目的五个展示名额吗？"}
 {"path":"desktop/test/projectsPanel.test.tsx","test":"概况失败时仍渲染项目列表,不整页崩","q":"批量查询项目概况失败时，项目列表还能正常显示吗？"}
 {"path":"desktop/test/projectsView.test.ts","test":"按 path 对齐概况,顺序跟随 projects","q":"批量返回的项目概况顺序打乱后，如何按路径对应回原项目？"}
+{"path":"desktop/test/providerAgnosticPanel.test.tsx","test":"default 指向 providers 里不存在的 id 时不崩(stale \"glm\" 的过渡期)","q":"默认模型服务商已被删除，配置面板还能正常打开吗？"}
