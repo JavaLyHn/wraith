@@ -510,3 +510,4 @@
 {"path":"desktop/test/providerIcon.test.tsx","test":"alias 命中 → 用 canonical 的 lobeIcon","q":"使用模型服务商别名时能否显示对应品牌的图标？"}
 {"path":"desktop/test/providersPanelBaseUrlHint.test.tsx","test":"401 密钥错 → 不出提示(乱猜 /v1 会把人带偏)","q":"测试模型服务返回 401 时，会不会错误提示修改 Base URL？"}
 {"path":"desktop/test/ptyHelpers.test.ts","test":"win32 → COMSPEC 或 powershell(忽略 $SHELL)","q":"Windows 集成终端会优先使用哪个环境变量指定的命令解释器？"}
+{"path":"desktop/test/qqInlineQr.test.tsx","test":"**浏览器那条路必须还在** —— 扫不通时它是唯一出路","q":"QQ 绑定二维码无法识别时，还能从桌面端跳转到浏览器吗？"}
