@@ -490,3 +490,4 @@
 {"path":"desktop/test/petsSettings.test.tsx","test":"点某宠物卡片调用 petSetConfig({ selectedId })","q":"点击设置页中的桌宠卡片会把选中项写入配置吗？"}
 {"path":"desktop/test/petsSettingsPreview.test.tsx","test":"容器盒子只有一帧大，不是整张图","q":"桌宠设置里的预览为何会露出整张精灵表而非单帧？"}
 {"path":"desktop/test/planRunningIndicator.test.tsx","test":"全做完了报「完成」而不是继续显示执行中","q":"计划全部完成后，进度提示为什么仍显示执行中？"}
+{"path":"desktop/test/planStatus.test.ts","test":"映射四态","q":"计划步骤等待、执行、成功和失败各用什么图标表示？"}
