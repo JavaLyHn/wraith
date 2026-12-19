@@ -488,3 +488,4 @@
 {"path":"desktop/test/petWindowLifecycle.test.ts","test":"dev 用 ELECTRON_RENDERER_URL/pet.html,prod 用 file","q":"桌宠窗口在开发模式和打包后分别从哪里加载页面？"}
 {"path":"desktop/test/petWindowOptions.test.ts","test":"darwin 含 type:panel","q":"macOS 上创建桌宠窗口时，窗口类型是否为 panel？"}
 {"path":"desktop/test/petsSettings.test.tsx","test":"点某宠物卡片调用 petSetConfig({ selectedId })","q":"点击设置页中的桌宠卡片会把选中项写入配置吗？"}
+{"path":"desktop/test/petsSettingsPreview.test.tsx","test":"容器盒子只有一帧大，不是整张图","q":"桌宠设置里的预览为何会露出整张精灵表而非单帧？"}
