@@ -512,3 +512,4 @@
 {"path":"desktop/test/ptyHelpers.test.ts","test":"win32 → COMSPEC 或 powershell(忽略 $SHELL)","q":"Windows 集成终端会优先使用哪个环境变量指定的命令解释器？"}
 {"path":"desktop/test/qqInlineQr.test.tsx","test":"**浏览器那条路必须还在** —— 扫不通时它是唯一出路","q":"QQ 绑定二维码无法识别时，还能从桌面端跳转到浏览器吗？"}
 {"path":"desktop/test/qqPendingView.test.ts","test":"审批置顶,组内按 ts 倒序","q":"QQ 待处理列表中审批请求如何置顶，同一类按什么时间排序？"}
+{"path":"desktop/test/ragEgoGraphPanel.test.tsx","test":"**点节点跳到它的邻居** —— 用那个名字重查,并回填输入框","q":"在代码关系图点击邻接节点后，中心符号和搜索框会一起更新吗？"}
