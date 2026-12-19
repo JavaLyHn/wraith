@@ -266,3 +266,6 @@
 {"group":"MCP","q":"发出 JSON-RPC 请求后，如何为该请求编号并设置等待超时？","path":"mcp/jsonrpc/JsonRpcClient.java","method":"request(String, JsonNode, long)"}
 {"group":"MCP","q":"收到没有 id 的 MCP 通知时怎样和普通请求响应分开处理？","path":"mcp/jsonrpc/JsonRpcClient.java","method":"handleMessage(JsonNode)"}
 {"group":"MCP","q":"关闭 MCP 的 RPC 客户端时如何释放计时线程和底层连接？","path":"mcp/jsonrpc/JsonRpcClient.java","method":"close()"}
+{"group":"终端交互","q":"输入斜杠之后，各类命令候选项是从哪里统一分发的？","path":"cli/WraithCompleter.java","method":"completeSlashCommand(ParsedLine, List<Candidate>)"}
+{"group":"终端交互","q":"在命令行输入 /model 后，哪个方法负责生成可选服务商？","path":"cli/WraithCompleter.java","method":"completeModel(String, List<Candidate>)"}
+{"group":"终端交互","q":"输入 /mcp 子命令时，服务名的候选补全在哪里处理？","path":"cli/WraithCompleter.java","method":"completeMcp(String, List<Candidate>)"}
