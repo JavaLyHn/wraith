@@ -516,3 +516,4 @@
 {"path":"desktop/test/ragIndexIncomplete.test.tsx","test":"有块向量化失败 → 明确说「不完整」并给出失败块数/文件数,不能只报成功数","q":"部分代码块向量化失败时，索引界面是否显示受影响的文件数？"}
 {"path":"desktop/test/ragIndexProgressPanel.test.tsx","test":"**重建期间不把上一份索引的统计当成当前进度** —— 要显式标出「上一份」","q":"重建代码索引时如何区分上一份统计与本次实时进度？"}
 {"path":"desktop/test/ragIndexSummary.test.ts","test":"缺字段时那一行整条不出现 —— 不显示「文件 undefined 个」","q":"索引摘要缺少文件数等字段时，会显示未定义值还是隐藏该行？"}
+{"path":"desktop/test/ragScopePanel.test.tsx","test":"勾选即写盘,并且**不触发重建索引**","q":"修改索引范围后配置是否立即保存，会不会自动重建索引？"}
