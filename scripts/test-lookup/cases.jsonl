@@ -528,3 +528,4 @@
 {"path":"desktop/test/rulerTimelineRender.test.tsx","test":"T5.2: user → message → toolGroup(write_file) → 只有 user 消息有 dot 标记，其余 null","q":"聊天时间轴上，助手回复和写文件工具也会被标成用户消息圆点吗？"}
 {"path":"desktop/test/sandboxPanel.test.ts","test":"无沙箱时把后端给的降级原因显示出来 —— 此前它只进 log.warn,桌面完全看不到","q":"命令沙箱启用失败时，桌面面板能否显示后端返回的降级原因？"}
 {"path":"desktop/test/sandboxShieldLive.test.tsx","test":"放行网络仍然是有沙箱 —— 文案不能出现「未启用」","q":"放行沙箱网络后，顶栏盾牌会错误提示沙箱未启用吗？"}
+{"path":"desktop/test/searchBackendForm.test.tsx","test":"选 SearXNG 出地址框、不出 key 框；选 SerpAPI 反过来","q":"联网搜索从 SearXNG 切到 SerpAPI 后应显示地址框还是密钥框？"}
