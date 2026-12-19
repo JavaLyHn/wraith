@@ -492,3 +492,4 @@
 {"path":"desktop/test/planRunningIndicator.test.tsx","test":"全做完了报「完成」而不是继续显示执行中","q":"计划全部完成后，进度提示为什么仍显示执行中？"}
 {"path":"desktop/test/planStatus.test.ts","test":"映射四态","q":"计划步骤等待、执行、成功和失败各用什么图标表示？"}
 {"path":"desktop/test/pluginShowcase.test.ts","test":"引用的是真实内置工具名(execute_command / grep_code / web_search 等)","q":"插件展示页列出的工具名和内置工具是否一致？"}
+{"path":"desktop/test/policyView.test.ts","test":"write_file:path 全显 + content 折成首行预览 + 行数/字符摘要","q":"审计面板如何展示写文件工具的长内容，又能保留完整路径？"}
