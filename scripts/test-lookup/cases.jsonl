@@ -507,3 +507,4 @@
 {"path":"desktop/test/providerAgnosticPanel.test.tsx","test":"default 指向 providers 里不存在的 id 时不崩(stale \"glm\" 的过渡期)","q":"默认模型服务商已被删除，配置面板还能正常打开吗？"}
 {"path":"desktop/test/providerCatalog.test.ts","test":"别名不与任何 id 冲突,且可反查","q":"模型服务商别名能否反查唯一条目，并避免与正式标识撞名？"}
 {"path":"desktop/test/providerHints.test.ts","test":"已经带 /v1 → 不再瞎建议(那就不是这个毛病了)","q":"服务商地址已经带有 /v1 时，路径错误提示还会让用户重复添加吗？"}
+{"path":"desktop/test/providerIcon.test.tsx","test":"alias 命中 → 用 canonical 的 lobeIcon","q":"使用模型服务商别名时能否显示对应品牌的图标？"}
