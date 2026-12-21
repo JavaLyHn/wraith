@@ -272,3 +272,5 @@
 {"group":"终端交互","q":"本地文件引用以用户主目录符号开头时，怎样解析实际路径？","path":"cli/LocalPathMentionExpander.java","method":"resolve(String)"}
 {"group":"终端交互","q":"文件引用指向一份特别大的文本时，哪里按字节数限制内联内容？","path":"cli/LocalPathMentionExpander.java","method":"renderFile(Path)"}
 {"group":"终端交互","q":"用户在消息里引用目录后，代码如何组织并排序子文件列表？","path":"cli/LocalPathMentionExpander.java","method":"renderDirectory(Path)"}
+{"group":"终端交互","q":"JLine 提交用户输入后，Wraith 在哪个入口决定要不要交给父类保存？","path":"cli/WraithHistory.java","method":"add(Instant, String)"}
+{"group":"终端交互","q":"为什么粘贴很长的图片数据后，按上方向键找不到那行输入？","path":"cli/WraithHistory.java","method":"shouldSkip(String)"}
