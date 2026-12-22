@@ -490,3 +490,6 @@
 {"group":"上下文压缩","q":"工具返回文本过长时，怎么尝试将完整内容写入日志并在截断文本后附上位置？","path":"context/curator/SpillingTruncator.java","method":"truncateWithSpill(CurationSink, String, String, int)"}
 {"group":"上下文压缩","q":"深度裁剪历史时，普通模式和更强压缩模式对较早消息的处理有什么不同？","path":"context/curator/PrunePass.java","method":"apply(List<Message>, int, ToolTierPolicy, long, Mode)"}
 {"group":"上下文压缩","q":"缩短一段没有句末标点的旧回复时，哪里给出截取字符数的上限？","path":"context/curator/PrunePass.java","method":"firstSentences(String)"}
+{"group":"上下文压缩","q":"一段记忆里既有中文又有英文时，如何分别计入 Token 估算？","path":"memory/MemoryEntry.java","method":"estimateTokens(String)"}
+{"group":"上下文压缩","q":"估算一张内联图片的上下文开销时，为什么很小和很大的图片都有上下限？","path":"memory/TokenBudget.java","method":"estimateImageTokens(LlmClient.ContentPart)"}
+{"group":"上下文压缩","q":"统计完整对话历史的 Token 时，如何遍历混合消息中的图片和文字部分？","path":"memory/TokenBudget.java","method":"estimateMessagesTokens(List<LlmClient.Message>)"}
