@@ -460,3 +460,5 @@
 {"source":"desktop/src/renderer/lib/useBackgroundTasks.ts","focus":"首次拉取失败后重试应建好基线，避免重复通知历史任务","tests":["desktop/test/useBackgroundTasks.test.tsx"]}
 {"source":"desktop/src/renderer/lib/useChatSubmission.ts","focus":"确认重渲染后点击发送使用当前输入的文本","tests":["desktop/test/useChatSubmission.test.tsx"]}
 {"source":"desktop/src/renderer/lib/useNowTicker.ts","focus":"验证刷新间隔和组件卸载后定时器停止工作","tests":["desktop/test/useNowTicker.test.ts"]}
+{"source":"desktop/src/renderer/lib/useSystemEventQueue.ts","focus":"检查运行中暂存的绑定事件在空闲时按序发送且不重发","tests":["desktop/test/imBoundNotifiesAgent.test.tsx"]}
+{"source":"desktop/src/shared/systemEvent.ts","focus":"验证系统事件标记往返解析，避免误吞普通用户消息","tests":["desktop/test/imBoundNotifiesAgent.test.tsx"]}
