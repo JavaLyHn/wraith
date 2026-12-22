@@ -469,3 +469,4 @@
 {"source":"desktop/src/renderer/lib/welcomePrompts.ts","focus":"检查欢迎示例去重、抽样数量和候选不足时的回退","tests":["desktop/test/welcomePrompts.test.ts"]}
 {"source":"desktop/src/renderer/settings/prefs.ts","focus":"核对偏好缺失、损坏与部分字段非法时的默认值","tests":["desktop/test/prefs.test.ts"]}
 {"source":"desktop/src/renderer/settings/theme.ts","focus":"验证主题跟随系统、显式覆盖和字号缩放","tests":["desktop/test/theme.test.ts"]}
+{"source":"desktop/src/shared/artifactSummary.ts","focus":"检查同一文件的多次写入与差异记录如何合并为一条产物","tests":["desktop/test/artifactSummary.test.ts"]}
