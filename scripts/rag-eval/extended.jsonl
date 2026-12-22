@@ -274,3 +274,6 @@
 {"group":"终端交互","q":"用户在消息里引用目录后，代码如何组织并排序子文件列表？","path":"cli/LocalPathMentionExpander.java","method":"renderDirectory(Path)"}
 {"group":"终端交互","q":"JLine 提交用户输入后，Wraith 在哪个入口决定要不要交给父类保存？","path":"cli/WraithHistory.java","method":"add(Instant, String)"}
 {"group":"终端交互","q":"为什么粘贴很长的图片数据后，按上方向键找不到那行输入？","path":"cli/WraithHistory.java","method":"shouldSkip(String)"}
+{"group":"微信通道","q":"同一个微信消息被重复推送时，在哪里按消息编号去重？","path":"wechat/WechatMessageLoop.java","method":"handle(WechatMessage)"}
+{"group":"微信通道","q":"Agent 正在执行时，微信发来的暂停、恢复和停止命令为什么不用排队？","path":"wechat/WechatMessageLoop.java","method":"handleBypass(WechatCommandParser.Command, String)"}
+{"group":"微信通道","q":"微信通道暂停或者 Agent 正在运行时，在哪阻止取走下一条消息？","path":"wechat/WechatMessageLoop.java","method":"drainQueue()"}
