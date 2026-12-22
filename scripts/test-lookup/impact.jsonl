@@ -453,3 +453,4 @@
 {"source":"desktop/src/renderer/lib/timelineMarks.ts","focus":"时间轴每轮对话仅标记一次，工具调用不增加标记，中断轮次仍有对应刻度","tests":["desktop/test/timelineMarks.test.ts","desktop/test/rulerTimelineRender.test.tsx"]}
 {"source":"desktop/src/renderer/lib/toolArgsView.ts","focus":"核对空参数、逐项展示和空值字段在审批框中的呈现","tests":["desktop/test/toolArgsView.test.ts"]}
 {"source":"desktop/src/renderer/lib/toolCardExpand.ts","focus":"检查失败的工具卡自动展开，成功与运行中默认折叠","tests":["desktop/test/toolCardExpand.test.ts"]}
+{"source":"desktop/src/renderer/lib/toolContent.ts","focus":"核对 JSON 缩进、无效文本保留与工具内容标记清理","tests":["desktop/test/toolContent.test.ts"]}
