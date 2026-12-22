@@ -38,10 +38,20 @@ git diff --name-only -z HEAD | node scripts/test-lookup/affected.mjs --stdin
 git diff --cached --name-only -z | node scripts/test-lookup/affected.mjs --stdin --json
 ```
 
-若终端只传文本，可用 `git -c core.quotePath=false diff --name-only HEAD` 按行传入常规路径。`--stdin` 支持换行和 NUL 分隔，不与位置参数混用。查询识别 Windows 和 Unix 路径分隔符，按仓库相对路径精确匹配。
+若终端只传文本，可用 `git -c core.quotePath=false diff --name-only HEAD` 按行传入常规路径。`--stdin` 支持换行和 NUL 分隔，不与位置参数混用。按行输入时允许文件开头带 UTF-8 BOM。查询识别 Windows 和 Unix 路径分隔符，按仓库相对路径精确匹配。
+
+如果改动列表里包含 `cases.jsonl` 已收录的测试文件，工具会直接推荐运行该文件。若同一个测试还由源码变更触发，命令会合并，各条理由都会保留。
+
+### 在自动化脚本中检查遗漏
+
+```sh
+git diff --cached --name-only -z | node scripts/test-lookup/affected.mjs --stdin --strict --json
+```
+
+加上 `--strict` 后，只要有一个未收录文件，命令就会在输出完整结果后返回 2。调用方可以检查 `unmapped` 再决定是否扩展回归范围。文档等未收录的路径同样会触发此状态。空输入返回 0。
 
 - JSON 的 `suites` 数组列出测试路径 `path`、可复制命令 `command` 和推荐理由 `reasons`。每个理由保留源文件 `source` 和检查要点 `focus`。
-- `unmapped` 列出没有推荐记录的输入。空结果也返回 0，不能据此跳过测试。参数错误返回 64，目录损坏或推荐的测试文件缺失返回 1。
+- `unmapped` 列出没有推荐记录的输入。默认模式下无匹配也返回 0，不能据此跳过测试。参数错误返回 64，目录损坏或推荐的测试文件缺失返回 1。
 - [impact.jsonl](../scripts/test-lookup/impact.jsonl) 维护源码和相关测试的人工映射。每行一个源文件，`tests` 按推荐顺序列出已在 `cases.jsonl` 中收录的同平台测试文件。新增或调整映射时，请核对测试断言并更新 `focus`。
 - 检查要点描述一组测试合起来需要关注的行为。工具不会计算传递依赖，也不判断哪些分支实际执行过。涉及共享协议、跨端交互或大范围重构时，还需补充集成测试或全量回归。
 
