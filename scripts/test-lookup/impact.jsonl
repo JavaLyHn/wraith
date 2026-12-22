@@ -482,3 +482,4 @@
 {"source":"desktop/src/shared/petInstall.ts","focus":"检查桌宠名称解析及 Windows 路径分隔符与目录优先级","tests":["desktop/test/petInstall.test.ts","desktop/test/petInstallWindows.test.ts"]}
 {"source":"desktop/src/shared/petState.ts","focus":"检查任务完成、失败和工具获批后桌宠状态的转换","tests":["desktop/test/petState.test.ts"]}
 {"source":"desktop/src/shared/petWindow.ts","focus":"核对桌宠窗口缩放边界、拖动位置与菜单映射","tests":["desktop/test/petWindow.test.ts","desktop/test/petWindowLifecycle.test.ts","desktop/test/petDragGrab.test.ts"]}
+{"source":"desktop/src/shared/providerCatalog.ts","focus":"验证模型供应商别名、协议和空配置下的内置列表","tests":["desktop/test/providerCatalog.test.ts","desktop/test/providerAgnosticPanel.test.tsx"]}
