@@ -487,3 +487,4 @@
 {"source":"desktop/src/shared/spliceCards.ts","focus":"检查计划卡与团队卡插入位置，忽略越界的轮次","tests":["desktop/test/spliceCards.test.ts"]}
 {"source":"desktop/src/shared/taskWatch.ts","focus":"验证首次扫描保持静默，后续快速完成的任务只通知一次","tests":["desktop/test/taskWatch.test.ts"]}
 {"source":"desktop/src/shared/throttleLatest.ts","focus":"检查节流首值立即发送，窗口结束时只保留最新值","tests":["desktop/test/throttleLatest.test.ts"]}
+{"source":"desktop/src/shared/toolBadge.ts","focus":"区分命令退出码、成功徽标与普通工具的失败提示","tests":["desktop/test/toolBadge.test.ts"]}
