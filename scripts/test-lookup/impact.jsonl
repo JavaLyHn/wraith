@@ -457,3 +457,4 @@
 {"source":"desktop/src/renderer/lib/toolParams.ts","focus":"验证工具参数对空对象、非对象与有效键值的判定","tests":["desktop/test/toolParams.test.ts"]}
 {"source":"desktop/src/renderer/lib/topBar.ts","focus":"检查平台窗控布局与沙箱联网状态变化后的顶栏图标","tests":["desktop/test/topBar.test.ts","desktop/test/sandboxShieldLive.test.tsx","desktop/test/accountRowAndSandboxChip.test.tsx"]}
 {"source":"desktop/src/renderer/lib/transcriptMarkdown.ts","focus":"检查 Markdown 导出头部信息和用户、助手消息分段","tests":["desktop/test/transcriptMarkdown.test.ts"]}
+{"source":"desktop/src/renderer/lib/useBackgroundTasks.ts","focus":"首次拉取失败后重试应建好基线，避免重复通知历史任务","tests":["desktop/test/useBackgroundTasks.test.tsx"]}
