@@ -463,3 +463,4 @@
 {"source":"desktop/src/renderer/lib/useSystemEventQueue.ts","focus":"检查运行中暂存的绑定事件在空闲时按序发送且不重发","tests":["desktop/test/imBoundNotifiesAgent.test.tsx"]}
 {"source":"desktop/src/shared/systemEvent.ts","focus":"验证系统事件标记往返解析，避免误吞普通用户消息","tests":["desktop/test/imBoundNotifiesAgent.test.tsx"]}
 {"source":"desktop/src/renderer/lib/useWorkspaceTabsReset.ts","focus":"验证工作区变化时重置标签，初次挂载保留已有标签","tests":["desktop/test/workspaceTabsReset.test.tsx"]}
+{"source":"desktop/src/renderer/lib/vadSegmenter.ts","focus":"检查静音时长、最长片段与过短语音的切分边界","tests":["desktop/test/vadSegmenter.test.ts"]}
