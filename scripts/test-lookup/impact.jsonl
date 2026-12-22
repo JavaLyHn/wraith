@@ -465,3 +465,4 @@
 {"source":"desktop/src/renderer/lib/useWorkspaceTabsReset.ts","focus":"验证工作区变化时重置标签，初次挂载保留已有标签","tests":["desktop/test/workspaceTabsReset.test.tsx"]}
 {"source":"desktop/src/renderer/lib/vadSegmenter.ts","focus":"检查静音时长、最长片段与过短语音的切分边界","tests":["desktop/test/vadSegmenter.test.ts"]}
 {"source":"desktop/src/renderer/lib/waveform.ts","focus":"核对静音和空采样的电平值，以及波形高度范围","tests":["desktop/test/waveform.test.ts"]}
+{"source":"desktop/src/renderer/lib/wecomConfigPayload.ts","focus":"验证企业微信配置剔除空字段并保留已有密钥","tests":["desktop/test/wecomConfigPayload.test.ts"]}
