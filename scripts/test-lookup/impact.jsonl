@@ -459,3 +459,4 @@
 {"source":"desktop/src/renderer/lib/transcriptMarkdown.ts","focus":"检查 Markdown 导出头部信息和用户、助手消息分段","tests":["desktop/test/transcriptMarkdown.test.ts"]}
 {"source":"desktop/src/renderer/lib/useBackgroundTasks.ts","focus":"首次拉取失败后重试应建好基线，避免重复通知历史任务","tests":["desktop/test/useBackgroundTasks.test.tsx"]}
 {"source":"desktop/src/renderer/lib/useChatSubmission.ts","focus":"确认重渲染后点击发送使用当前输入的文本","tests":["desktop/test/useChatSubmission.test.tsx"]}
+{"source":"desktop/src/renderer/lib/useNowTicker.ts","focus":"验证刷新间隔和组件卸载后定时器停止工作","tests":["desktop/test/useNowTicker.test.ts"]}
