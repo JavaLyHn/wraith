@@ -449,3 +449,4 @@
 {"source":"desktop/src/renderer/lib/teamCardStatus.ts","focus":"团队审查重试时恢复审查状态，即使缺少结束通知也能在步骤结算时退出","tests":["desktop/test/teamCardRunning.test.ts"]}
 {"source":"desktop/src/renderer/lib/taskView.ts","focus":"后台任务按状态显示操作，已完成任务可删除且不再提供重试","tests":["desktop/test/taskView.test.ts","desktop/test/taskDelete.test.tsx","desktop/test/taskRetry.test.tsx"]}
 {"source":"desktop/src/renderer/lib/teamCardCollapse.ts","focus":"团队卡单个区块的展开或收起选择优先于全局设置和自动规则","tests":["desktop/test/teamCardCollapse.test.ts"]}
+{"source":"desktop/src/renderer/lib/terminalTabs.ts","focus":"关闭活动终端后优先激活左侧标签，关闭其他标签不切换当前终端","tests":["desktop/test/terminalTabs.test.ts"]}
