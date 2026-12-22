@@ -471,3 +471,4 @@
 {"source":"desktop/src/renderer/settings/theme.ts","focus":"验证主题跟随系统、显式覆盖和字号缩放","tests":["desktop/test/theme.test.ts"]}
 {"source":"desktop/src/shared/artifactSummary.ts","focus":"检查同一文件的多次写入与差异记录如何合并为一条产物","tests":["desktop/test/artifactSummary.test.ts"]}
 {"source":"desktop/src/shared/attachmentKind.ts","focus":"检查附件扩展名大小写和无扩展名时的分类","tests":["desktop/test/attachmentKind.test.ts"]}
+{"source":"desktop/src/shared/buildApprovalResponse.ts","focus":"验证审批时修改命令或 JSON 后返回的状态与参数","tests":["desktop/test/buildApprovalResponse.test.ts"]}
