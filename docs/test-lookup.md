@@ -18,7 +18,39 @@ npm --prefix desktop test -- test/useChatSubmission.test.tsx
 
 Java 命令选择单个测试方法。桌面命令运行所在文件内的全部测试，避免把用例标题当作正则表达式。运行它们需要各自的开发环境，见[开发指南](development.md)。
 
-## 选项和结果
+## 根据源码改动挑选回归测试
+
+如果已经知道改了哪些文件，在仓库根目录传入相对路径即可。多个文件可以一起查。
+
+```sh
+node scripts/test-lookup/affected.mjs src/main/java/com/lyhn/wraith/plan/ExecutionPlan.java src/main/java/com/lyhn/wraith/plan/Task.java
+node scripts/test-lookup/affected.mjs --json desktop/src/renderer/components/TaskPanel.tsx
+```
+
+第一条命令会推荐 `ExecutionPlanTest`、`PlanProgressWiringTest` 和 `EventStreamPlanListenerTest`。两个文件共同关联的 `ExecutionPlanTest` 只列一次，下面分别显示每个源文件的检查要点。Java 命令运行整个测试类，桌面端运行整个测试文件。
+
+也可以把 Git 列出的路径交给工具。在支持二进制管道的终端中，`-z` 可以保留带换行或非 ASCII 字符的文件名。
+
+```sh
+# 暂存区与工作区相对 HEAD 的改动，不含未跟踪文件
+git diff --name-only -z HEAD | node scripts/test-lookup/affected.mjs --stdin
+# 只看暂存区，输出 JSON
+git diff --cached --name-only -z | node scripts/test-lookup/affected.mjs --stdin --json
+```
+
+若终端只传文本，可用 `git -c core.quotePath=false diff --name-only HEAD` 按行传入常规路径。`--stdin` 支持换行和 NUL 分隔，不与位置参数混用。查询识别 Windows 和 Unix 路径分隔符，按仓库相对路径精确匹配。
+
+- JSON 的 `suites` 数组列出测试路径 `path`、可复制命令 `command` 和推荐理由 `reasons`。每个理由保留源文件 `source` 和检查要点 `focus`。
+- `unmapped` 列出没有推荐记录的输入。空结果也返回 0，不能据此跳过测试。参数错误返回 64，目录损坏或推荐的测试文件缺失返回 1。
+- [impact.jsonl](../scripts/test-lookup/impact.jsonl) 维护源码和相关测试的人工映射。每行一个源文件，`tests` 按推荐顺序列出已在 `cases.jsonl` 中收录的同平台测试文件。新增或调整映射时，请核对测试断言并更新 `focus`。
+- 检查要点描述一组测试合起来需要关注的行为。工具不会计算传递依赖，也不判断哪些分支实际执行过。涉及共享协议、跨端交互或大范围重构时，还需补充集成测试或全量回归。
+
+```sh
+node scripts/test-lookup/affected.mjs --check
+node --test scripts/test-lookup/impact.test.mjs scripts/test-lookup/affected.test.mjs
+```
+
+## 关键词查询的选项和结果
 
 | 参数 | 用途 |
 | --- | --- |
