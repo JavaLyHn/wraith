@@ -477,3 +477,4 @@
 {"source":"desktop/src/shared/jsonRpcClient.ts","focus":"验证并发请求按编号匹配响应，错误响应传回调用方","tests":["desktop/test/jsonRpcClient.test.ts"]}
 {"source":"desktop/src/shared/mcpFormValue.ts","focus":"检查 MCP 表单保留环境变量占位并过滤空参数行","tests":["desktop/test/mcpFormValue.test.ts"]}
 {"source":"desktop/src/shared/mentionTrigger.ts","focus":"验证光标处的引用触发条件、邮箱排除和插入后关闭","tests":["desktop/test/mentionTrigger.test.ts"]}
+{"source":"desktop/src/shared/messagesToItems.ts","focus":"还原历史消息时检查推理正文顺序、工具卡和系统事件","tests":["desktop/test/messagesToItems.test.ts","desktop/test/imBoundNotifiesAgent.test.tsx"]}
