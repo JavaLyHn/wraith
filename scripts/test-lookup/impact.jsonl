@@ -475,3 +475,4 @@
 {"source":"desktop/src/shared/composerKeys.ts","focus":"检查输入法选词、回车发送和组合键换行的区别","tests":["desktop/test/composerKeys.test.ts"]}
 {"source":"desktop/src/shared/contextTier.ts","focus":"核对上下文水位分级的临界值和实时状态优先级","tests":["desktop/test/contextTier.test.ts","desktop/test/contextObservability.test.ts","desktop/test/contextPanelView.test.ts"]}
 {"source":"desktop/src/shared/jsonRpcClient.ts","focus":"验证并发请求按编号匹配响应，错误响应传回调用方","tests":["desktop/test/jsonRpcClient.test.ts"]}
+{"source":"desktop/src/shared/mcpFormValue.ts","focus":"检查 MCP 表单保留环境变量占位并过滤空参数行","tests":["desktop/test/mcpFormValue.test.ts"]}
