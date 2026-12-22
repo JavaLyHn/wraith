@@ -451,3 +451,4 @@
 {"source":"desktop/src/renderer/lib/teamCardCollapse.ts","focus":"团队卡单个区块的展开或收起选择优先于全局设置和自动规则","tests":["desktop/test/teamCardCollapse.test.ts"]}
 {"source":"desktop/src/renderer/lib/terminalTabs.ts","focus":"关闭活动终端后优先激活左侧标签，关闭其他标签不切换当前终端","tests":["desktop/test/terminalTabs.test.ts"]}
 {"source":"desktop/src/renderer/lib/timelineMarks.ts","focus":"时间轴每轮对话仅标记一次，工具调用不增加标记，中断轮次仍有对应刻度","tests":["desktop/test/timelineMarks.test.ts","desktop/test/rulerTimelineRender.test.tsx"]}
+{"source":"desktop/src/renderer/lib/toolArgsView.ts","focus":"核对空参数、逐项展示和空值字段在审批框中的呈现","tests":["desktop/test/toolArgsView.test.ts"]}
