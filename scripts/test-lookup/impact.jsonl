@@ -480,3 +480,4 @@
 {"source":"desktop/src/shared/messagesToItems.ts","focus":"还原历史消息时检查推理正文顺序、工具卡和系统事件","tests":["desktop/test/messagesToItems.test.ts","desktop/test/imBoundNotifiesAgent.test.tsx"]}
 {"source":"desktop/src/shared/modelVision.ts","focus":"核对视觉模型名称大小写与纯文本模型的能力判定","tests":["desktop/test/modelVision.test.ts"]}
 {"source":"desktop/src/shared/petInstall.ts","focus":"检查桌宠名称解析及 Windows 路径分隔符与目录优先级","tests":["desktop/test/petInstall.test.ts","desktop/test/petInstallWindows.test.ts"]}
+{"source":"desktop/src/shared/petState.ts","focus":"检查任务完成、失败和工具获批后桌宠状态的转换","tests":["desktop/test/petState.test.ts"]}
