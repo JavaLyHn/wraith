@@ -488,3 +488,4 @@
 {"source":"desktop/src/shared/taskWatch.ts","focus":"验证首次扫描保持静默，后续快速完成的任务只通知一次","tests":["desktop/test/taskWatch.test.ts"]}
 {"source":"desktop/src/shared/throttleLatest.ts","focus":"检查节流首值立即发送，窗口结束时只保留最新值","tests":["desktop/test/throttleLatest.test.ts"]}
 {"source":"desktop/src/shared/toolBadge.ts","focus":"区分命令退出码、成功徽标与普通工具的失败提示","tests":["desktop/test/toolBadge.test.ts"]}
+{"source":"desktop/src/shared/transcriptReducer.ts","focus":"核对消息增量合并、界面工具、错误和计划事件的归并","tests":["desktop/test/transcriptReducer.test.ts","desktop/test/transcriptReducer.uiIntent.test.ts","desktop/test/transcriptReducerErrorAttach.test.ts","desktop/test/transcriptReducerPlan.test.ts"]}
