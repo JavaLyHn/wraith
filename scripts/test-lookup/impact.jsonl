@@ -445,3 +445,5 @@
 {"source":"desktop/src/renderer/lib/skillEditor.ts","focus":"技能编辑器按逗号或换行拆分条目，去除空白和重复项并保留顺序","tests":["desktop/test/skillEditor.test.ts"]}
 {"source":"desktop/src/renderer/lib/skillsView.ts","focus":"技能按内置、用户和项目来源依次分组，略过空组并保留组内顺序","tests":["desktop/test/skillsView.test.ts"]}
 {"source":"desktop/src/renderer/lib/snapshotView.ts","focus":"快照标签区分轮次开始前、结束后与恢复前，未知类型原样显示","tests":["desktop/test/snapshotView.test.ts"]}
+{"source":"desktop/src/renderer/lib/stickToBottom.ts","focus":"流式输出接近底部时继续跟随，用户向上滚动查看历史时停止跟随","tests":["desktop/test/teamCardRunning.test.ts"]}
+{"source":"desktop/src/renderer/lib/teamCardStatus.ts","focus":"团队审查重试时恢复审查状态，即使缺少结束通知也能在步骤结算时退出","tests":["desktop/test/teamCardRunning.test.ts"]}
