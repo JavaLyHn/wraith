@@ -454,3 +454,4 @@
 {"source":"desktop/src/renderer/lib/toolArgsView.ts","focus":"核对空参数、逐项展示和空值字段在审批框中的呈现","tests":["desktop/test/toolArgsView.test.ts"]}
 {"source":"desktop/src/renderer/lib/toolCardExpand.ts","focus":"检查失败的工具卡自动展开，成功与运行中默认折叠","tests":["desktop/test/toolCardExpand.test.ts"]}
 {"source":"desktop/src/renderer/lib/toolContent.ts","focus":"核对 JSON 缩进、无效文本保留与工具内容标记清理","tests":["desktop/test/toolContent.test.ts"]}
+{"source":"desktop/src/renderer/lib/toolParams.ts","focus":"验证工具参数对空对象、非对象与有效键值的判定","tests":["desktop/test/toolParams.test.ts"]}
