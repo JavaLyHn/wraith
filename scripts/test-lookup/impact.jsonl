@@ -443,3 +443,4 @@
 {"source":"desktop/src/renderer/lib/sidebarDock.ts","focus":"侧栏折叠后不占布局宽度，悬停预览以浮层形式显示","tests":["desktop/test/sidebarDock.test.ts"]}
 {"source":"desktop/src/renderer/lib/sidebarSearch.ts","focus":"侧栏搜索支持会话标题、项目显示名和目录尾段，忽略大小写","tests":["desktop/test/sidebarSearch.test.ts"]}
 {"source":"desktop/src/renderer/lib/skillEditor.ts","focus":"技能编辑器按逗号或换行拆分条目，去除空白和重复项并保留顺序","tests":["desktop/test/skillEditor.test.ts"]}
+{"source":"desktop/src/renderer/lib/skillsView.ts","focus":"技能按内置、用户和项目来源依次分组，略过空组并保留组内顺序","tests":["desktop/test/skillsView.test.ts"]}
