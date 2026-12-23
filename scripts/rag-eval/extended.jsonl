@@ -277,3 +277,6 @@
 {"group":"微信通道","q":"同一个微信消息被重复推送时，在哪里按消息编号去重？","path":"wechat/WechatMessageLoop.java","method":"handle(WechatMessage)"}
 {"group":"微信通道","q":"Agent 正在执行时，微信发来的暂停、恢复和停止命令为什么不用排队？","path":"wechat/WechatMessageLoop.java","method":"handleBypass(WechatCommandParser.Command, String)"}
 {"group":"微信通道","q":"微信通道暂停或者 Agent 正在运行时，在哪阻止取走下一条消息？","path":"wechat/WechatMessageLoop.java","method":"drainQueue()"}
+{"group":"微信通道","q":"微信会话如何防止上一个任务还没结束又启动一次执行？","path":"wechat/WechatAgentSession.java","method":"submit(String)"}
+{"group":"微信通道","q":"从微信发起停止时，哪里同时触发取消标记和后台任务中断？","path":"wechat/WechatAgentSession.java","method":"cancel()"}
+{"group":"微信通道","q":"本条微信任务执行完后，在哪里停止输入状态、发回结果并处理下一条？","path":"wechat/WechatMessageLoop.java","method":"completeCurrentIfDone()"}
