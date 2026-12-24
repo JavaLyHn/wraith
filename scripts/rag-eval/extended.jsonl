@@ -493,3 +493,5 @@
 {"group":"上下文压缩","q":"一段记忆里既有中文又有英文时，如何分别计入 Token 估算？","path":"memory/MemoryEntry.java","method":"estimateTokens(String)"}
 {"group":"上下文压缩","q":"估算一张内联图片的上下文开销时，为什么很小和很大的图片都有上下限？","path":"memory/TokenBudget.java","method":"estimateImageTokens(LlmClient.ContentPart)"}
 {"group":"上下文压缩","q":"统计完整对话历史的 Token 时，如何遍历混合消息中的图片和文字部分？","path":"memory/TokenBudget.java","method":"estimateMessagesTokens(List<LlmClient.Message>)"}
+{"group":"混合检索","q":"索引完成后，在哪里决定需不需要显示已排除的测试和文档文件数量？","path":"rag/CodeIndex.java","method":"scopeNote()"}
+{"group":"混合检索","q":"只索引成功了部分代码块时，最终状态消息怎样展示失败原因和文件数？","path":"rag/CodeIndex.java","method":"summarize(VectorStore.IndexStats, EmbedOutcome, int)"}
