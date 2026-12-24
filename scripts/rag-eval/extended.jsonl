@@ -280,3 +280,6 @@
 {"group":"微信通道","q":"微信会话如何防止上一个任务还没结束又启动一次执行？","path":"wechat/WechatAgentSession.java","method":"submit(String)"}
 {"group":"微信通道","q":"从微信发起停止时，哪里同时触发取消标记和后台任务中断？","path":"wechat/WechatAgentSession.java","method":"cancel()"}
 {"group":"微信通道","q":"本条微信任务执行完后，在哪里停止输入状态、发回结果并处理下一条？","path":"wechat/WechatMessageLoop.java","method":"completeCurrentIfDone()"}
+{"group":"微信通道","q":"判断微信回复缓存现在能不能分段发送时，考虑了哪些内容边界？","path":"wechat/WechatTerminalRenderer.java","method":"shouldFlush(long)"}
+{"group":"微信通道","q":"微信流式回复到一半，怎么识别尚未闭合的 Markdown 代码块？","path":"wechat/WechatTerminalRenderer.java","method":"hasUnclosedCodeFence(String)"}
+{"group":"微信通道","q":"当前片段以表格行结尾时，如何判断还要不要等后面的内容？","path":"wechat/WechatTerminalRenderer.java","method":"endsInsideMarkdownTable(String)"}
