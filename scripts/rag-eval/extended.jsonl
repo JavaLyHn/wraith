@@ -283,3 +283,6 @@
 {"group":"微信通道","q":"判断微信回复缓存现在能不能分段发送时，考虑了哪些内容边界？","path":"wechat/WechatTerminalRenderer.java","method":"shouldFlush(long)"}
 {"group":"微信通道","q":"微信流式回复到一半，怎么识别尚未闭合的 Markdown 代码块？","path":"wechat/WechatTerminalRenderer.java","method":"hasUnclosedCodeFence(String)"}
 {"group":"微信通道","q":"当前片段以表格行结尾时，如何判断还要不要等后面的内容？","path":"wechat/WechatTerminalRenderer.java","method":"endsInsideMarkdownTable(String)"}
+{"group":"微信通道","q":"多行 Markdown 表格暂存完成后，从哪里开始转换成微信可读文本？","path":"wechat/WechatTextFormatter.java","method":"appendPendingTable(StringBuilder, List<String>)"}
+{"group":"微信通道","q":"微信里两列表格的每一行如何显示成加粗标签和对应的值？","path":"wechat/WechatTextFormatter.java","method":"formatTableRow(List<String>, List<String>)"}
+{"group":"微信通道","q":"转换表格时怎样识别带对齐冒号的表头分隔线？","path":"wechat/WechatTextFormatter.java","method":"isTableSeparator(String)"}
