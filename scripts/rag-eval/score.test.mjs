@@ -1,6 +1,18 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { rankOf, summarize } from './score.mjs'
+import { rankOf, summarize, summarizeGroups } from './score.mjs'
+
+test('按完整组名分别计算指标，保留全组未命中和不同样本量', () => {
+  const rows = [{ group: '会话存储', rank: 2 }, { group: '会话存储', rank: 1 },
+    { group: '会话恢复', rank: null }, { group: '', rank: 11 }]
+  const byGroup = summarizeGroups(rows)
+  assert.equal(byGroup['会话存储'].n, 2)
+  assert.equal(byGroup['会话存储'].MRR, 0.75)
+  assert.equal(byGroup['会话恢复'].misses, 1)
+  assert.equal(byGroup['会话恢复'].R10, 0)
+  assert.equal(byGroup['未分组'].MRR, 0)
+  assert.equal(summarize(rows).MRR, 0.375)
+})
 
 test('Top-K 放大后第 11 名仍在 MRR@10 和 R@10 以外', () => {
   const rows = [1, 3, 5, 10, 11, null].map(rank => ({ rank }))

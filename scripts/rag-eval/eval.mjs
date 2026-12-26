@@ -19,7 +19,7 @@
 import { spawn } from 'node:child_process'
 import { createCaller } from './rpc.mjs'
 import fs from 'node:fs'
-import { rankOf, summarize } from './score.mjs'
+import { rankOf, summarize, summarizeGroups } from './score.mjs'
 import { compare } from './baseline.mjs'
 import { parseQueries } from './queries.mjs'
 import crypto from 'node:crypto'
@@ -88,11 +88,15 @@ async function main() {
   console.log('')
   console.log('查询'.padEnd(44) + '名次  组')
   console.log('-'.repeat(56))
-  for (const x of rows) console.log(x.q.slice(0, 42).padEnd(44) + String(x.rank ?? '-').padStart(4) + '  ' + x.group.slice(0, 1))
+  for (const x of rows) console.log(x.q.slice(0, 42).padEnd(44) + String(x.rank ?? '-').padStart(4) + '  ' + x.group)
   console.log('-'.repeat(56))
   console.log(`R@1 ${metrics.R1.toFixed(1)}%  R@3 ${metrics.R3.toFixed(1)}%  R@5 ${metrics.R5.toFixed(1)}%  R@10 ${metrics.R10.toFixed(1)}%  MRR@10 ${metrics.MRR.toFixed(4)}  未命中 ${metrics.misses}/${n}`)
 
-  const report = { querysetPath: qsPath, querysetMd5: qsMd5, topK, index, metrics, rows }
+  const groups = summarizeGroups(rows)
+  for (const [name, g] of Object.entries(groups)) {
+    console.log(`  ${name}  n=${g.n}  R@3 ${g.R3.toFixed(1)}%  R@10 ${g.R10.toFixed(1)}%  MRR@10 ${g.MRR.toFixed(4)}  未命中 ${g.misses}`)
+  }
+  const report = { querysetPath: qsPath, querysetMd5: qsMd5, topK, index, metrics, groups, rows }
   if (basePath) {
     const prev = JSON.parse(fs.readFileSync(basePath, 'utf8'))
     const { better, worse, same, unknown, deltas, total } = compare(prev, report)

@@ -96,4 +96,4 @@ WRAITH_EVAL_RAGDIR=/tmp/eval-rag   scripts/rag-eval/run-eval.sh   # 只换索引
 ## 输出
 
 - `target/rag-eval/baseline.json` / `latest.json`：含 `querysetMd5`、`metrics`、逐条 `rows`。
-- 终端打印逐条名次 + 汇总 + （对比模式下）逐条升降。
+- 终端打印逐条名次、整体和各组指标、对比模式下的逐条升降。`groups` 按完整组名分别汇总。整体 `metrics` 按问题等权计算，样本量不同的分组不直接平均。

@@ -14,6 +14,17 @@ export function summarize(rows) {
   }
 }
 
+/** 分组只用于定位退化。全局分数仍对每个问题等权计分。 */
+export function summarizeGroups(rows) {
+  const groups = new Map()
+  for (const row of rows) {
+    const key = row.group || '未分组'
+    if (!groups.has(key)) groups.set(key, [])
+    groups.get(key).push(row)
+  }
+  return Object.fromEntries([...groups].map(([key, items]) => [key, summarize(items)]))
+}
+
 /** 正确答案在结果列表里的位置(1-based)；不在则 null。 */
 export function rankOf(results, tgt) {
   const path = normalizePath(tgt.path)
