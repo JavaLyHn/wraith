@@ -5,7 +5,7 @@
 // `CodeRetriever.hybridSearch` + 真实的 `RagQueryTokenizer`(jieba) + 真实的打分。
 // 不做任何本地复刻 —— 复刻会和实现漂，而漂了之后评测报的是复刻的分数，不是产品的分数。
 //
-// 用法: node eval.mjs <jar> <queryset> [--list-groups] [--out result.json] [--baseline prev.json] [--topk 10]
+// 用法: node eval.mjs <jar> <queryset> [--list-groups | --group 名称] [--out result.json] [--baseline prev.json] [--topk 10]
 // 环境:
 //   WRAITH_EVAL_HOME    -> -Duser.home(隔离 ~/.wraith:用另一份 config + 另一份索引库)
 //   WRAITH_EVAL_RAGDIR  -> -Dwraith.rag.dir(只隔离索引库,config 仍用真实的)
@@ -28,7 +28,7 @@ const args = process.argv.slice(2)
 const jar = args[0]
 const qsPath = args[1]
 if (!jar || !qsPath) {
-  console.error('用法: node eval.mjs <jar> <queryset> [--list-groups] [--out r.json] [--baseline prev.json] [--topk 10]')
+  console.error('用法: node eval.mjs <jar> <queryset> [--list-groups | --group 名称] [--out r.json] [--baseline prev.json] [--topk 10]')
   process.exit(64)
 }
 const flag = (n, d) => { const i = args.indexOf(n); return i >= 0 && args[i + 1] ? args[i + 1] : d }
@@ -42,22 +42,33 @@ if (!Number.isInteger(topK) || topK < 10 || topK > 2147483647) {
 const timeoutMs = (Number(process.env.WRAITH_EVAL_TIMEOUT) || 600) * 1000
 
 const raw = fs.readFileSync(qsPath, 'utf8')
-const qsMd5 = crypto.createHash('md5').update(raw).digest('hex')
 let QS
 try { QS = parseQueries(raw, qsPath) } catch (e) {
   console.error(`查询集 ${qsPath} 无效 ${e.message}`)
   process.exit(64)
 }
 
+const groupOf = row => row.group || '未分组'
 if (args.includes('--list-groups')) {
   const counts = new Map()
   for (const row of QS) {
-    const key = row.group || '未分组'
+    const key = groupOf(row)
     counts.set(key, (counts.get(key) ?? 0) + 1)
   }
   fs.writeFileSync(1, JSON.stringify(Object.fromEntries(counts), null, 2) + '\n')
   process.exit(0)
 }
+
+const selectedGroup = args.includes('--group') ? (flag('--group', '')).trim() : null
+if (selectedGroup !== null) {
+  QS = QS.filter(q => groupOf(q) === selectedGroup)
+  if (!QS.length) {
+    console.error('--group 需要一个有效的完整组名，请用 --list-groups 查看可选项')
+    process.exit(64)
+  }
+}
+// 按组评测只对实际执行的题目做摘要，其他组加题不影响这组的基线。
+const qsMd5 = crypto.createHash('md5').update(selectedGroup === null ? raw : JSON.stringify(QS)).digest('hex')
 
 const jvmArgs = []
 if (process.env.WRAITH_EVAL_HOME) jvmArgs.push(`-Duser.home=${process.env.WRAITH_EVAL_HOME}`)
@@ -106,7 +117,7 @@ async function main() {
   for (const [name, g] of Object.entries(groups)) {
     console.log(`  ${name}  n=${g.n}  R@3 ${g.R3.toFixed(1)}%  R@10 ${g.R10.toFixed(1)}%  MRR@10 ${g.MRR.toFixed(4)}  未命中 ${g.misses}`)
   }
-  const report = { querysetPath: qsPath, querysetMd5: qsMd5, topK, index, metrics, groups, rows }
+  const report = { querysetPath: qsPath, querysetMd5: qsMd5, selectedGroup, topK, index, metrics, groups, rows }
   if (basePath) {
     const prev = JSON.parse(fs.readFileSync(basePath, 'utf8'))
     const { better, worse, same, unknown, deltas, total } = compare(prev, report)

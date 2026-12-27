@@ -22,3 +22,11 @@ test('离线查看分组时不启动 JVM，按完整组名精确列出每组题�
   assert.equal(counts['终端渲染'], questions.filter(q => q.group === '终端渲染').length)
   assert.equal(Object.values(counts).reduce((a, b) => a + b, 0), questions.length)
 })
+
+test('组名错误和漏传参数必须在运行评测之前报错', () => {
+  for (const flags of [['--group', '终端'], ['--group'], ['--group', '--out', 'result.json']]) {
+    const result = run(...flags)
+    assert.equal(result.status, 64, result.stderr)
+    assert.match(result.stderr, /--group/)
+  }
+})

@@ -75,10 +75,15 @@ test('从本地建索引到跨进程评测，区分同名重载并输出分组�
   }
   const corpus = join(root, 'fixture.jsonl')
   const query = { group: '检索', q: '用文字查询记录', path: 'Demo.java', method: 'find(String)' }
-  writeFileSync(corpus, JSON.stringify(query) + '\n')
-  const args = [fileURLToPath(new URL('eval.mjs', import.meta.url)), resolve(jar), corpus, '--out', output]
+  const other = { ...query, group: '检索扩展', q: '按编号查询记录', method: 'find(int)' }
+  writeFileSync(corpus, [query, other].map(q => JSON.stringify(q)).join('\n') + '\n')
+  const args = [fileURLToPath(new URL('eval.mjs', import.meta.url)), resolve(jar), corpus,
+    '--group', '检索', '--out', output]
   await promisify(execFile)(process.execPath, args, { cwd, env, timeout: 20000 })
   const report = JSON.parse(readFileSync(output, 'utf8'))
+  assert.equal(report.rows.length, 1)
+  assert.deepEqual(Object.keys(report.groups), ['检索'])
+  assert.equal(report.selectedGroup, '检索')
   assert.equal(report.rows[0].rank, 1)
   assert.equal(report.rows[0].method, query.method)
   assert.equal(report.index.chunkCount, 3)
