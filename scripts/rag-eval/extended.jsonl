@@ -495,3 +495,6 @@
 {"group":"上下文压缩","q":"统计完整对话历史的 Token 时，如何遍历混合消息中的图片和文字部分？","path":"memory/TokenBudget.java","method":"estimateMessagesTokens(List<LlmClient.Message>)"}
 {"group":"混合检索","q":"索引完成后，在哪里决定需不需要显示已排除的测试和文档文件数量？","path":"rag/CodeIndex.java","method":"scopeNote()"}
 {"group":"混合检索","q":"只索引成功了部分代码块时，最终状态消息怎样展示失败原因和文件数？","path":"rag/CodeIndex.java","method":"summarize(VectorStore.IndexStats, EmbedOutcome, int)"}
+{"group":"混合检索","q":"建索引时如何将嵌入模型、向量维度与排除范围一并保存到当前项目？","path":"rag/VectorStore.java","method":"recordIndexMeta(String, int, Boolean, Boolean)"}
+{"group":"混合检索","q":"读回已有的索引时，从哪张表查出它当时是否包含测试文件和文档？","path":"rag/VectorStore.java","method":"readIndexMeta()"}
+{"group":"混合检索","q":"清理某个工作区的索引时，怎样同时移除该项目的代码块、文件关系和模型信息？","path":"rag/VectorStore.java","method":"clearProject()"}
