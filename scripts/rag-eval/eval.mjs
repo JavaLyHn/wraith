@@ -5,7 +5,7 @@
 // `CodeRetriever.hybridSearch` + 真实的 `RagQueryTokenizer`(jieba) + 真实的打分。
 // 不做任何本地复刻 —— 复刻会和实现漂，而漂了之后评测报的是复刻的分数，不是产品的分数。
 //
-// 用法: node eval.mjs <jar> <querysetJson> [--out result.json] [--baseline prev.json] [--topk 10]
+// 用法: node eval.mjs <jar> <queryset> [--list-groups] [--out result.json] [--baseline prev.json] [--topk 10]
 // 环境:
 //   WRAITH_EVAL_HOME    -> -Duser.home(隔离 ~/.wraith:用另一份 config + 另一份索引库)
 //   WRAITH_EVAL_RAGDIR  -> -Dwraith.rag.dir(只隔离索引库,config 仍用真实的)
@@ -28,7 +28,7 @@ const args = process.argv.slice(2)
 const jar = args[0]
 const qsPath = args[1]
 if (!jar || !qsPath) {
-  console.error('用法: node eval.mjs <jar> <querysetJson> [--out r.json] [--baseline prev.json] [--topk 10]')
+  console.error('用法: node eval.mjs <jar> <queryset> [--list-groups] [--out r.json] [--baseline prev.json] [--topk 10]')
   process.exit(64)
 }
 const flag = (n, d) => { const i = args.indexOf(n); return i >= 0 && args[i + 1] ? args[i + 1] : d }
@@ -47,6 +47,16 @@ let QS
 try { QS = parseQueries(raw, qsPath) } catch (e) {
   console.error(`查询集 ${qsPath} 无效 ${e.message}`)
   process.exit(64)
+}
+
+if (args.includes('--list-groups')) {
+  const counts = new Map()
+  for (const row of QS) {
+    const key = row.group || '未分组'
+    counts.set(key, (counts.get(key) ?? 0) + 1)
+  }
+  fs.writeFileSync(1, JSON.stringify(Object.fromEntries(counts), null, 2) + '\n')
+  process.exit(0)
 }
 
 const jvmArgs = []
