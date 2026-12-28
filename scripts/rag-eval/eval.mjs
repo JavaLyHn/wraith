@@ -17,6 +17,7 @@
 //   session.start → rag.status → rag.search{query,topK} × N → shutdown
 
 import { spawn } from 'node:child_process'
+import { parseArgs } from 'node:util'
 import { createCaller } from './rpc.mjs'
 import fs from 'node:fs'
 import { rankOf, summarize, summarizeGroups } from './score.mjs'
@@ -31,10 +32,30 @@ if (!jar || !qsPath) {
   console.error('用法: node eval.mjs <jar> <queryset> [--list-groups | --group 名称] [--out r.json] [--baseline prev.json] [--topk 10]')
   process.exit(64)
 }
-const flag = (n, d) => { const i = args.indexOf(n); return i >= 0 && args[i + 1] ? args[i + 1] : d }
-const outPath = flag('--out', null)
-const basePath = flag('--baseline', null)
-const topK = args.includes('--topk') ? Number(flag('--topk', NaN)) : 10
+let options
+try {
+  const parsed = parseArgs({
+    args: args.slice(2), tokens: true,
+    options: {
+      'list-groups': { type: 'boolean' }, group: { type: 'string' },
+      out: { type: 'string' }, baseline: { type: 'string' }, topk: { type: 'string' }
+    }
+  })
+  options = parsed.values
+  const flags = parsed.tokens.filter(token => token.kind === 'option')
+  const seen = new Set()
+  for (const { name } of flags) {
+    if (seen.has(name)) throw new Error(`请勿重复传入 --${name}`)
+    seen.add(name)
+  }
+  if (options['list-groups'] && flags.length > 1) throw new Error('--list-groups 需要单独使用')
+} catch (e) {
+  console.error(e.message)
+  process.exit(64)
+}
+const outPath = options.out
+const basePath = options.baseline
+const topK = Number(options.topk ?? 10)
 if (!Number.isInteger(topK) || topK < 10 || topK > 2147483647) {
   console.error('--topk 需要至少为 10 的整数，才能计算 R@10 和 MRR@10')
   process.exit(64)
@@ -49,7 +70,7 @@ try { QS = parseQueries(raw, qsPath) } catch (e) {
 }
 
 const groupOf = row => row.group || '未分组'
-if (args.includes('--list-groups')) {
+if (options['list-groups']) {
   const counts = new Map()
   for (const row of QS) {
     const key = groupOf(row)
@@ -59,7 +80,7 @@ if (args.includes('--list-groups')) {
   process.exit(0)
 }
 
-const selectedGroup = args.includes('--group') ? (flag('--group', '')).trim() : null
+const selectedGroup = options.group?.trim() ?? null
 if (selectedGroup !== null) {
   QS = QS.filter(q => groupOf(q) === selectedGroup)
   if (!QS.length) {

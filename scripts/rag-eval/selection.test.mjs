@@ -30,3 +30,14 @@ test('组名错误和漏传参数必须在运行评测之前报错', () => {
     assert.match(result.stderr, /--group/)
   }
 })
+
+test('拒绝拼错的标志、重复选组和含义冲突的参数，避免意外运行全部题目', () => {
+  for (const flags of [
+    ['--gruop', '终端渲染'], ['--group', '记忆管理', '--group', '提示词'],
+    ['--list-groups', '--group', '任务编排'], ['--out'], ['--baseline', '--topk', '10']
+  ]) {
+    const result = run(...flags)
+    assert.equal(result.status, 64, JSON.stringify(flags) + result.stderr)
+    assert.match(result.stderr, /--/)
+  }
+})
