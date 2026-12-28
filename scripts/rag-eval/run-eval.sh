@@ -5,6 +5,7 @@
 #   scripts/rag-eval/run-eval.sh                      # 跑一次,存 target/rag-eval/latest.json
 #   scripts/rag-eval/run-eval.sh --save-baseline      # 跑一次并存成基线 target/rag-eval/baseline.json
 #   scripts/rag-eval/run-eval.sh --vs-baseline        # 跑一次并与基线逐条对比
+#   scripts/rag-eval/run-eval.sh --extended [--save-baseline|--vs-baseline]  # Java 方法题，独立目录
 #
 # 前提(缺一个就没法量,脚本会明确报出来,不静默给 0 分):
 #   1. mvn package 出过 target/wraith-1.0-SNAPSHOT.jar
@@ -21,7 +22,16 @@ ROOT="$(pwd)"
 JAR="$ROOT/target/wraith-1.0-SNAPSHOT.jar"
 QS="$ROOT/scripts/rag-eval/queryset.json"
 OUTDIR="$ROOT/target/rag-eval"
-mkdir -p "$OUTDIR"
+if [[ "${1:-}" == "--extended" ]]; then
+  QS="$ROOT/scripts/rag-eval/extended.jsonl"
+  OUTDIR="$OUTDIR/extended"
+  shift
+fi
+if (( $# > 1 )); then
+  echo "用法: run-eval.sh [--extended] [--save-baseline|--vs-baseline]" >&2
+  exit 64
+fi
+mkdir -p "$OUTDIR" || exit 1
 
 [ -f "$JAR" ] || { echo "缺 jar: $JAR   先跑 mvn package"; exit 1; }
 [ -f "$QS" ] || { echo "缺查询集: $QS"; exit 1; }
@@ -30,7 +40,7 @@ MODE="${1:-}"
 case "$MODE" in
   --save-baseline) OUT="$OUTDIR/baseline.json"; EXTRA=() ;;
   --vs-baseline)
-     [ -f "$OUTDIR/baseline.json" ] || { echo "还没有基线。先跑一次 --save-baseline"; exit 1; }
+     [ -f "$OUTDIR/baseline.json" ] || { echo "找不到 $OUTDIR/baseline.json。请先为当前查询集执行 --save-baseline"; exit 1; }
      OUT="$OUTDIR/latest.json"; EXTRA=(--baseline "$OUTDIR/baseline.json") ;;
   "") OUT="$OUTDIR/latest.json"; EXTRA=() ;;
   *) echo "未知参数: $MODE"; exit 64 ;;

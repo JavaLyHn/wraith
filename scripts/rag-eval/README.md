@@ -11,7 +11,13 @@ mvn package                                    # 需要 target/wraith-1.0-SNAPSH
 scripts/rag-eval/run-eval.sh --save-baseline   # 改动之前:存基线
 # ... 改分块 / 改打分 / 换 embedding 模型 + 重建索引 ...
 scripts/rag-eval/run-eval.sh --vs-baseline     # 改动之后:逐条对比
+
+# 可选的 Java 方法题。基线和最新报告保存在 target/rag-eval/extended/。
+bash scripts/rag-eval/run-eval.sh --extended --save-baseline
+bash scripts/rag-eval/run-eval.sh --extended --vs-baseline
 ```
+
+`--extended` 放在模式参数前。省略它仍会使用原来的 24 题和原输出目录。两套题分别保留自己的基线，避免相互覆盖。
 
 ### 前提（缺一个就量不了，脚本会明确失败，不会静默给 0 分）
 
