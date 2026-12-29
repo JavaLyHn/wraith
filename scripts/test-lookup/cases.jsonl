@@ -562,3 +562,4 @@
 {"path":"desktop/test/teamCardReviewIndicator.test.tsx","test":"审查中但还没吐第一个字:审查块就要出现,并写着「审查中…」","q":"团队审查已开始但还没有输出文字时，能看见审查进度吗？"}
 {"path":"desktop/test/teamCardRunning.test.ts","test":"兜底:review.completed 丢了也不能永远停在「审查中」—— 步骤结算即收掉","q":"丢失审查完成事件时，团队步骤结束后如何清除审查中标记？"}
 {"path":"desktop/test/tempImage.test.ts","test":"非图扩展 → null","q":"暂存图片时传入非图像文件后缀，校验会接受吗？"}
+{"path":"desktop/test/terminalTabs.test.ts","test":"关第一个(活跃)→ 激活后一个","q":"关闭第一个正在使用的终端标签后，哪个标签会被激活？"}
