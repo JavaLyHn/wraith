@@ -590,3 +590,4 @@
 {"path":"desktop/test/vadSegmenter.test.ts","test":"有语音后静音累积到 silenceHoldMs → cut(silence)","q":"语音输入检测到说话后，连续静音多久会触发自动分段？"}
 {"path":"desktop/test/waveform.test.ts","test":"全静音(128) → 0","q":"录音输入全是静音采样时，麦克风电平是否归零？"}
 {"path":"desktop/test/wecomConfigPayload.test.ts","test":"省略空白字段(空 secret 不下发,避免覆盖已存密钥)","q":"修改企业微信其他设置时，留空的密钥会覆盖已保存配置吗？"}
+{"path":"desktop/test/welcomeCategories.test.tsx","test":"点类别本身不会把类别名当指令发出去","q":"点击欢迎页的建议分类时，会不会把分类名直接发送给助手？"}
