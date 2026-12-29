@@ -535,3 +535,4 @@
 {"path":"desktop/test/settings.test.ts","test":"persistWorkspace preserves other keys","q":"保存当前工作区路径时，会不会覆盖桌面配置里的其他字段？"}
 {"path":"desktop/test/settingsArchive.test.tsx","test":"用全部已知项目路径拉跨项目归档","q":"归档页查询历史会话时，会传入所有已知项目的路径吗？"}
 {"path":"desktop/test/settingsCloseMode.test.ts","test":"非法值回落 ask","q":"桌面端关闭窗口的策略值无效时，是否会重新询问用户？"}
+{"path":"desktop/test/settingsPricing.test.tsx","test":"保存只上传用户条目，种子不回传","q":"在模型计价页面保存设置时，会不会把内置价格一并提交？"}
