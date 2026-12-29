@@ -568,3 +568,4 @@
 {"path":"desktop/test/timelineMarks.test.ts","test":"2. 单个 user（中断/无回答）→ [dot turn1]","q":"一轮对话被中断只留下用户消息时，时间轴还会标记这一轮吗？"}
 {"path":"desktop/test/toolArgsView.test.ts","test":"值为空的键**照样列出来**,只是标成「(空)」—— 藏掉它等于让用户盲批","q":"工具审批弹窗里，值为空的参数会被隐藏还是明确标为空？"}
 {"path":"desktop/test/toolBadge.test.ts","test":"execute_command 成功显 ✓ 完成(不显误导性 exit 0);失败保留退出码","q":"命令工具执行成功和失败时，徽标应该分别怎样显示退出码？"}
+{"path":"desktop/test/toolCardExpand.test.ts","test":"失败(done:true, ok:false)→展开","q":"工具调用失败时，结果卡片能否自动展开以便排查错误？"}
