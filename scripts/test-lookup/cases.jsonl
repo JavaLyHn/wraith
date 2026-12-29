@@ -557,3 +557,4 @@
 {"path":"desktop/test/taskPanelPoll.test.tsx","test":"有运行中任务→自动轮询→完成后更新为已完成,全终态后停止轮询","q":"后台任务全部完成后，任务面板会自动停止轮询吗？"}
 {"path":"desktop/test/taskRetry.test.tsx","test":"已完成不给 —— 那是「再跑一遍」不是「重试」,且后台任务会改文件,误点代价不小","q":"已成功完成的后台任务是否还会出现重试按钮？"}
 {"path":"desktop/test/taskView.test.ts","test":"failed → danger","q":"后台任务失败时，状态标签是否采用危险提示样式？"}
+{"path":"desktop/test/taskWatch.test.ts","test":"跑得太快、从没在活跃态被观测到的任务也要播","q":"后台任务在两次轮询间就完成了，桌面端会不会漏掉完成提醒？"}
