@@ -548,3 +548,4 @@
 {"path":"desktop/test/smoke.test.ts","test":"smoke: 1+1 equals 2","q":"怎样用最小加法断言确认桌面端 Vitest 能运行？"}
 {"path":"desktop/test/snapshotToggle.test.tsx","test":"点一下把相反的值发给后端,并提示「已记住」","q":"切换文件快照开关后，界面何时提示设置已保存？"}
 {"path":"desktop/test/snapshotView.test.ts","test":"PRE_RESTORE → 恢复前","q":"快照列表里的 PRE_RESTORE 应显示为哪个中文阶段？"}
+{"path":"desktop/test/splash.test.ts","test":"到失败保险天花板 → 强制散(后端始终连不上时防卡死)","q":"后端一直无法连通时，启动画面会永远停在加载状态吗？"}
