@@ -577,3 +577,4 @@
 {"path":"desktop/test/transcriptHoverPreview.test.tsx","test":"click 文件名仍触发 onOpenPreview(右侧 dock)","q":"产物卡片启用悬停预览后，点击文件名还能打开右侧预览吗？"}
 {"path":"desktop/test/transcriptMarkdown.test.ts","test":"文件头含标题 + 模型/工作目录/导出时间","q":"导出对话为 Markdown 时，文件头是否记录模型、工作目录和导出时间？"}
 {"path":"desktop/test/transcriptReducer.test.ts","test":"after message.end, the next message.delta starts a NEW message item","q":"助手消息收到结束事件后，后续文本增量还会拼到上一条消息吗？"}
+{"path":"desktop/test/transcriptReducer.uiIntent.test.ts","test":"open_panel 的 tool.call 归约成 action item(非 tool card)","q":"收到 open_panel 工具调用后，聊天记录会生成操作项还是工具卡片？"}
