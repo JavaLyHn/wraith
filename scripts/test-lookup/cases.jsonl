@@ -588,3 +588,4 @@
 {"path":"desktop/test/useChatSubmission.test.tsx","test":"重渲染后提交读取最新输入，而不是首次渲染的空闭包","q":"输入框明明有文字，点击发送却读到首次渲染的空文本怎么办？"}
 {"path":"desktop/test/useNowTicker.test.ts","test":"卸载后停止,不留悬空定时器","q":"显示相对时间的组件卸载后，刷新定时器是否仍在运行？"}
 {"path":"desktop/test/vadSegmenter.test.ts","test":"有语音后静音累积到 silenceHoldMs → cut(silence)","q":"语音输入检测到说话后，连续静音多久会触发自动分段？"}
+{"path":"desktop/test/waveform.test.ts","test":"全静音(128) → 0","q":"录音输入全是静音采样时，麦克风电平是否归零？"}
