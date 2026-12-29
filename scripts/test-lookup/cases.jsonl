@@ -543,3 +543,4 @@
 {"path":"desktop/test/sidebarSessionRow.test.tsx","test":"3. 双击改名后 Escape 取消,onRename 不被调用","q":"双击会话名称编辑后按 Esc 取消，会误提交新名称吗？"}
 {"path":"desktop/test/sidebarToolGroups.test.tsx","test":"代码检索归「观察」,排在浏览器之后","q":"代码检索入口在侧栏归属哪个工具分组，和浏览器如何排序？"}
 {"path":"desktop/test/sidebarToolsToggle.test.tsx","test":"在工具页时点「工具」头部能收起(bug:此前 activeNav!==null 强制展开压过手动收起)","q":"已经打开工具面板后，为什么点侧栏分组标题无法收起？"}
+{"path":"desktop/test/skillEditor.test.ts","test":"逗号/换行分隔,trim,去空,去重保序","q":"技能标签混用逗号与换行输入时，如何去重并保留顺序？"}
