@@ -579,3 +579,4 @@
 {"path":"desktop/test/transcriptReducer.test.ts","test":"after message.end, the next message.delta starts a NEW message item","q":"助手消息收到结束事件后，后续文本增量还会拼到上一条消息吗？"}
 {"path":"desktop/test/transcriptReducer.uiIntent.test.ts","test":"open_panel 的 tool.call 归约成 action item(非 tool card)","q":"收到 open_panel 工具调用后，聊天记录会生成操作项还是工具卡片？"}
 {"path":"desktop/test/transcriptReducerErrorAttach.test.ts","test":"带附件 → user item 含 attachments","q":"发送带附件的消息后，对话记录是否保留用户附件列表？"}
+{"path":"desktop/test/transcriptReducerPlan.test.ts","test":"step.completed(ok:false) → failed，result 已存","q":"计划步骤执行失败时，界面是否会保留这一步返回的结果？"}
