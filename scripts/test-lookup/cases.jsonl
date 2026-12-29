@@ -547,3 +547,4 @@
 {"path":"desktop/test/skillsView.test.ts","test":"按来源分组,组序固定 内置→用户→项目,组内保序","q":"技能列表按内置、个人和项目来源分组时，组内顺序会改变吗？"}
 {"path":"desktop/test/smoke.test.ts","test":"smoke: 1+1 equals 2","q":"怎样用最小加法断言确认桌面端 Vitest 能运行？"}
 {"path":"desktop/test/snapshotToggle.test.tsx","test":"点一下把相反的值发给后端,并提示「已记住」","q":"切换文件快照开关后，界面何时提示设置已保存？"}
+{"path":"desktop/test/snapshotView.test.ts","test":"PRE_RESTORE → 恢复前","q":"快照列表里的 PRE_RESTORE 应显示为哪个中文阶段？"}
