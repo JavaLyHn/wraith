@@ -572,3 +572,4 @@
 {"path":"desktop/test/toolContent.test.ts","test":"去除 <|DSML|…> 标记","q":"工具输出中的 DSML 标记片段会不会直接展示给用户？"}
 {"path":"desktop/test/toolParams.test.ts","test":"非对象(字符串/数字)→ false","q":"工具参数传入字符串或数字时，是否应判定为包含有效参数？"}
 {"path":"desktop/test/topBar.test.ts","test":"darwin → 让开交通灯","q":"macOS 的顶部工具栏如何给系统红黄绿窗口按钮预留位置？"}
+{"path":"desktop/test/topBarComponent.test.tsx","test":"showChat=false:终端/右栏键不渲染,侧栏键仍在","q":"离开聊天页后，顶栏还能切换侧栏吗，终端入口是否隐藏？"}
