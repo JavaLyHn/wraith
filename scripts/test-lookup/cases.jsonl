@@ -564,3 +564,4 @@
 {"path":"desktop/test/tempImage.test.ts","test":"非图扩展 → null","q":"暂存图片时传入非图像文件后缀，校验会接受吗？"}
 {"path":"desktop/test/terminalTabs.test.ts","test":"关第一个(活跃)→ 激活后一个","q":"关闭第一个正在使用的终端标签后，哪个标签会被激活？"}
 {"path":"desktop/test/theme.test.ts","test":"显式 light/dark 忽略 systemDark","q":"手动指定浅色主题后，系统切换深色模式会影响界面吗？"}
+{"path":"desktop/test/throttleLatest.test.ts","test":"窗口内只保留最新值,窗口结束时 emit 一次","q":"节流期间连续收到多个值，窗口结束时会发出哪个值？"}
