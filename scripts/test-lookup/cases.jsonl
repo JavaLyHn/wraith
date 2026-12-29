@@ -594,3 +594,4 @@
 {"path":"desktop/test/welcomePrompts.test.ts","test":"取 count 条且无重复","q":"欢迎页随机推荐若干提示词时，怎样保证同一批没有重复？"}
 {"path":"desktop/test/winPetStyle.test.ts","test":"置位并保留既有位(如 WS_EX_LAYERED 0x80000)","q":"给 Windows 桌宠设置不抢焦点样式时，原有分层窗口标志是否保留？"}
 {"path":"desktop/test/windowControls.test.tsx","test":"maximizeChanged 切换 data-max-state","q":"窗口从普通状态变为最大化时，标题栏按钮状态会同步更新吗？"}
+{"path":"desktop/test/workbenchTabBar.test.tsx","test":"聊天 tab 在第 0 位,无关闭按钮;其他 tab 有 close","q":"工作台里聊天标签能否被关闭，和文件标签的行为有何区别？"}
