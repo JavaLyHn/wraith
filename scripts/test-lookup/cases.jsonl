@@ -581,3 +581,4 @@
 {"path":"desktop/test/transcriptReducerErrorAttach.test.ts","test":"带附件 → user item 含 attachments","q":"发送带附件的消息后，对话记录是否保留用户附件列表？"}
 {"path":"desktop/test/transcriptReducerPlan.test.ts","test":"step.completed(ok:false) → failed，result 已存","q":"计划步骤执行失败时，界面是否会保留这一步返回的结果？"}
 {"path":"desktop/test/transcriptReducerTeam.test.ts","test":"两并行 step 的 completed 乱序到达各自归位","q":"团队两个并行步骤先后乱序完成时，结果会不会挂到错误步骤？"}
+{"path":"desktop/test/turnModeVisible.test.ts","test":"老后端不回声 mode 时不写字段(不臆造一个 react)","q":"旧版后端未返回本轮执行模式时，用户气泡会被误标为 ReAct 吗？"}
