@@ -536,3 +536,4 @@
 {"path":"desktop/test/settingsArchive.test.tsx","test":"用全部已知项目路径拉跨项目归档","q":"归档页查询历史会话时，会传入所有已知项目的路径吗？"}
 {"path":"desktop/test/settingsCloseMode.test.ts","test":"非法值回落 ask","q":"桌面端关闭窗口的策略值无效时，是否会重新询问用户？"}
 {"path":"desktop/test/settingsPricing.test.tsx","test":"保存只上传用户条目，种子不回传","q":"在模型计价页面保存设置时，会不会把内置价格一并提交？"}
+{"path":"desktop/test/sidebarDock.test.ts","test":"折叠+peek:绝对浮层(玻璃底防内容透叠)且 translate-x-0、无隐藏类","q":"折叠侧栏悬停预览时，面板会浮在正文上方还是挤压布局？"}
