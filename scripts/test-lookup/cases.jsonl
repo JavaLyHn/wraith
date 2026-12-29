@@ -539,3 +539,4 @@
 {"path":"desktop/test/sidebarDock.test.ts","test":"折叠+peek:绝对浮层(玻璃底防内容透叠)且 translate-x-0、无隐藏类","q":"折叠侧栏悬停预览时，面板会浮在正文上方还是挤压布局？"}
 {"path":"desktop/test/sidebarSearch.test.ts","test":"空 query 返回原列表;有 query 时按标题/路径尾段过滤(不区分大小写,空标题按未命名)","q":"在侧栏输入目录名末段，能否搜到对应的历史会话？"}
 {"path":"desktop/test/sidebarSearchIcon.test.tsx","test":"点击只打开搜索,不会连带触发「新对话」","q":"点击侧栏搜索图标时为何同时新建了一条会话？"}
+{"path":"desktop/test/sidebarSessionArchive.test.tsx","test":"运行中的会话不可归档","q":"当前会话还在执行任务时，侧栏允许直接归档吗？"}
