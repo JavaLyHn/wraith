@@ -582,3 +582,4 @@
 {"path":"desktop/test/transcriptReducerPlan.test.ts","test":"step.completed(ok:false) → failed，result 已存","q":"计划步骤执行失败时，界面是否会保留这一步返回的结果？"}
 {"path":"desktop/test/transcriptReducerTeam.test.ts","test":"两并行 step 的 completed 乱序到达各自归位","q":"团队两个并行步骤先后乱序完成时，结果会不会挂到错误步骤？"}
 {"path":"desktop/test/turnModeVisible.test.ts","test":"老后端不回声 mode 时不写字段(不臆造一个 react)","q":"旧版后端未返回本轮执行模式时，用户气泡会被误标为 ReAct 吗？"}
+{"path":"desktop/test/turnStartedSession.test.ts","test":"leaves existing sessionId untouched when turn.started sessionId is empty","q":"回合开始事件缺少有效会话 ID 时，会覆盖当前的会话标识吗？"}
