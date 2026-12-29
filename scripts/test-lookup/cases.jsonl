@@ -551,3 +551,4 @@
 {"path":"desktop/test/splash.test.ts","test":"到失败保险天花板 → 强制散(后端始终连不上时防卡死)","q":"后端一直无法连通时，启动画面会永远停在加载状态吗？"}
 {"path":"desktop/test/spliceCards.test.ts","test":"将 plan card 插入 user 之后、message 之前（turnOrdinal:0）","q":"历史会话回放时，计划卡片能否插在用户提问和助手回复之间？"}
 {"path":"desktop/test/statusChipRender.test.tsx","test":"无 status 但有 watermark(Plan/Team):仍显示 chip","q":"计划或团队模式只有上下文水位数据时，占用提示还能显示吗？"}
+{"path":"desktop/test/statusChipTier.test.ts","test":"prefers real watermark ratio over estimate","q":"上下文用量的实测比例和估算值不一致时，状态栏优先显示哪个？"}
