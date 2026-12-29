@@ -574,3 +574,4 @@
 {"path":"desktop/test/topBar.test.ts","test":"darwin → 让开交通灯","q":"macOS 的顶部工具栏如何给系统红黄绿窗口按钮预留位置？"}
 {"path":"desktop/test/topBarComponent.test.tsx","test":"showChat=false:终端/右栏键不渲染,侧栏键仍在","q":"离开聊天页后，顶栏还能切换侧栏吗，终端入口是否隐藏？"}
 {"path":"desktop/test/transcript.actionCard.test.tsx","test":"渲染 system-event item 为独立气泡,不混进用户消息","q":"聊天区收到系统事件时，会不会错误地渲染成用户消息气泡？"}
+{"path":"desktop/test/transcriptHoverPreview.test.tsx","test":"click 文件名仍触发 onOpenPreview(右侧 dock)","q":"产物卡片启用悬停预览后，点击文件名还能打开右侧预览吗？"}
