@@ -584,3 +584,4 @@
 {"path":"desktop/test/turnModeVisible.test.ts","test":"老后端不回声 mode 时不写字段(不臆造一个 react)","q":"旧版后端未返回本轮执行模式时，用户气泡会被误标为 ReAct 吗？"}
 {"path":"desktop/test/turnStartedSession.test.ts","test":"leaves existing sessionId untouched when turn.started sessionId is empty","q":"回合开始事件缺少有效会话 ID 时，会覆盖当前的会话标识吗？"}
 {"path":"desktop/test/updateCheck.test.ts","test":"仅 prerelease 且 beta 关 → 无更新","q":"未开启测试版更新时，只有预发布版本会触发升级提醒吗？"}
+{"path":"desktop/test/useBackgroundTasks.test.tsx","test":"首次拉取失败不播种;等成功那次再播种,且不误报历史任务","q":"首次拉取后台任务失败后重试成功，会不会误报旧任务刚刚完成？"}
