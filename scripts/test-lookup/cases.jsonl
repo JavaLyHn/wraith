@@ -587,3 +587,4 @@
 {"path":"desktop/test/useBackgroundTasks.test.tsx","test":"首次拉取失败不播种;等成功那次再播种,且不误报历史任务","q":"首次拉取后台任务失败后重试成功，会不会误报旧任务刚刚完成？"}
 {"path":"desktop/test/useChatSubmission.test.tsx","test":"重渲染后提交读取最新输入，而不是首次渲染的空闭包","q":"输入框明明有文字，点击发送却读到首次渲染的空文本怎么办？"}
 {"path":"desktop/test/useNowTicker.test.ts","test":"卸载后停止,不留悬空定时器","q":"显示相对时间的组件卸载后，刷新定时器是否仍在运行？"}
+{"path":"desktop/test/vadSegmenter.test.ts","test":"有语音后静音累积到 silenceHoldMs → cut(silence)","q":"语音输入检测到说话后，连续静音多久会触发自动分段？"}
