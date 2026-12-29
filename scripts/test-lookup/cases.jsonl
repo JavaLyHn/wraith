@@ -559,3 +559,4 @@
 {"path":"desktop/test/taskView.test.ts","test":"failed → danger","q":"后台任务失败时，状态标签是否采用危险提示样式？"}
 {"path":"desktop/test/taskWatch.test.ts","test":"跑得太快、从没在活跃态被观测到的任务也要播","q":"后台任务在两次轮询间就完成了，桌面端会不会漏掉完成提醒？"}
 {"path":"desktop/test/teamCardCollapse.test.ts","test":"单块 override 赢过全局与 auto","q":"手动展开某个团队卡片后，全局折叠设置会覆盖这个选择吗？"}
+{"path":"desktop/test/teamCardReviewIndicator.test.tsx","test":"审查中但还没吐第一个字:审查块就要出现,并写着「审查中…」","q":"团队审查已开始但还没有输出文字时，能看见审查进度吗？"}
