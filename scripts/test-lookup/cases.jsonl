@@ -563,3 +563,4 @@
 {"path":"desktop/test/teamCardRunning.test.ts","test":"兜底:review.completed 丢了也不能永远停在「审查中」—— 步骤结算即收掉","q":"丢失审查完成事件时，团队步骤结束后如何清除审查中标记？"}
 {"path":"desktop/test/tempImage.test.ts","test":"非图扩展 → null","q":"暂存图片时传入非图像文件后缀，校验会接受吗？"}
 {"path":"desktop/test/terminalTabs.test.ts","test":"关第一个(活跃)→ 激活后一个","q":"关闭第一个正在使用的终端标签后，哪个标签会被激活？"}
+{"path":"desktop/test/theme.test.ts","test":"显式 light/dark 忽略 systemDark","q":"手动指定浅色主题后，系统切换深色模式会影响界面吗？"}
