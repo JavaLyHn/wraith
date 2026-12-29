@@ -595,3 +595,4 @@
 {"path":"desktop/test/winPetStyle.test.ts","test":"置位并保留既有位(如 WS_EX_LAYERED 0x80000)","q":"给 Windows 桌宠设置不抢焦点样式时，原有分层窗口标志是否保留？"}
 {"path":"desktop/test/windowControls.test.tsx","test":"maximizeChanged 切换 data-max-state","q":"窗口从普通状态变为最大化时，标题栏按钮状态会同步更新吗？"}
 {"path":"desktop/test/workbenchTabBar.test.tsx","test":"聊天 tab 在第 0 位,无关闭按钮;其他 tab 有 close","q":"工作台里聊天标签能否被关闭，和文件标签的行为有何区别？"}
+{"path":"desktop/test/workspaceTabsReset.test.tsx","test":"核心回归:workspace 切换 → tabs 回到仅聊天、activeTabId 回 chat","q":"切换工作区后，已打开的文件标签是否全部清空并返回聊天页？"}
