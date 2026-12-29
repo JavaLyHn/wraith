@@ -540,3 +540,4 @@
 {"path":"desktop/test/sidebarSearch.test.ts","test":"空 query 返回原列表;有 query 时按标题/路径尾段过滤(不区分大小写,空标题按未命名)","q":"在侧栏输入目录名末段，能否搜到对应的历史会话？"}
 {"path":"desktop/test/sidebarSearchIcon.test.tsx","test":"点击只打开搜索,不会连带触发「新对话」","q":"点击侧栏搜索图标时为何同时新建了一条会话？"}
 {"path":"desktop/test/sidebarSessionArchive.test.tsx","test":"运行中的会话不可归档","q":"当前会话还在执行任务时，侧栏允许直接归档吗？"}
+{"path":"desktop/test/sidebarSessionRow.test.tsx","test":"3. 双击改名后 Escape 取消,onRename 不被调用","q":"双击会话名称编辑后按 Esc 取消，会误提交新名称吗？"}
