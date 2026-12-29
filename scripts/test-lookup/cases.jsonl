@@ -592,3 +592,4 @@
 {"path":"desktop/test/wecomConfigPayload.test.ts","test":"省略空白字段(空 secret 不下发,避免覆盖已存密钥)","q":"修改企业微信其他设置时，留空的密钥会覆盖已保存配置吗？"}
 {"path":"desktop/test/welcomeCategories.test.tsx","test":"点类别本身不会把类别名当指令发出去","q":"点击欢迎页的建议分类时，会不会把分类名直接发送给助手？"}
 {"path":"desktop/test/welcomePrompts.test.ts","test":"取 count 条且无重复","q":"欢迎页随机推荐若干提示词时，怎样保证同一批没有重复？"}
+{"path":"desktop/test/winPetStyle.test.ts","test":"置位并保留既有位(如 WS_EX_LAYERED 0x80000)","q":"给 Windows 桌宠设置不抢焦点样式时，原有分层窗口标志是否保留？"}
