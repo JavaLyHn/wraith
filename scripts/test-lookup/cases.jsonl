@@ -576,3 +576,4 @@
 {"path":"desktop/test/transcript.actionCard.test.tsx","test":"渲染 system-event item 为独立气泡,不混进用户消息","q":"聊天区收到系统事件时，会不会错误地渲染成用户消息气泡？"}
 {"path":"desktop/test/transcriptHoverPreview.test.tsx","test":"click 文件名仍触发 onOpenPreview(右侧 dock)","q":"产物卡片启用悬停预览后，点击文件名还能打开右侧预览吗？"}
 {"path":"desktop/test/transcriptMarkdown.test.ts","test":"文件头含标题 + 模型/工作目录/导出时间","q":"导出对话为 Markdown 时，文件头是否记录模型、工作目录和导出时间？"}
+{"path":"desktop/test/transcriptReducer.test.ts","test":"after message.end, the next message.delta starts a NEW message item","q":"助手消息收到结束事件后，后续文本增量还会拼到上一条消息吗？"}
