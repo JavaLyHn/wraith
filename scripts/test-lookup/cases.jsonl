@@ -555,3 +555,4 @@
 {"path":"desktop/test/summaryPopover.test.tsx","test":"点文件行调用 onOpenArtifact(path, content)","q":"点击产物摘要中的文件行时，预览窗口能否拿到文件路径和内容？"}
 {"path":"desktop/test/taskDelete.test.tsx","test":"未终态不可删 —— worker 还握着它,删了行它照样在改文件","q":"正在运行或排队的后台任务允许删除吗？"}
 {"path":"desktop/test/taskPanelPoll.test.tsx","test":"有运行中任务→自动轮询→完成后更新为已完成,全终态后停止轮询","q":"后台任务全部完成后，任务面板会自动停止轮询吗？"}
+{"path":"desktop/test/taskRetry.test.tsx","test":"已完成不给 —— 那是「再跑一遍」不是「重试」,且后台任务会改文件,误点代价不小","q":"已成功完成的后台任务是否还会出现重试按钮？"}
