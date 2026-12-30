@@ -257,6 +257,7 @@ src/main/java/com/lyhn/wraith/
 | Multi-Agent | `mvn test -Dtest=AgentRoleTest,AgentMessageTest,AgentOrchestratorTest` |
 | TUI/终端 | `mvn test -Pphase16-smoke` |
 | RAG | `mvn test -Dtest=CodeChunkerTest,CodeAnalyzerTest,VectorStoreTest,CodeIndexTest` |
+| Java 方法检索题 | `mvn test -Dtest=RagEvalTargetsTest -DskipTests=false` 离线核对方法签名。执行 `bash scripts/rag-eval/run-eval.sh --extended` 需已建索引，独立报告写入 `target/rag-eval/extended/` |
 | **检索质量**（改分块/打分/embedding 模型后必跑） | `scripts/rag-eval/run-eval.sh --save-baseline` → 改动 → `--vs-baseline`；量 R@k / MRR@10 + 逐条升降，见 `scripts/rag-eval/README.md` |
 | 常规回归 | `mvn test -Pquick` |
 

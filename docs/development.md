@@ -128,7 +128,12 @@ mvn test -Pquick
 
 # 代码搜索 deterministic golden set
 mvn test -Dtest=CodeSearchGoldenSetTest -DskipTests=false
+
+# 检查方法题是否仍能定位到真实 Java 方法块，不需要嵌入服务
+mvn test -Dtest=RagEvalTargetsTest -DskipTests=false
 ```
+
+修改检索逻辑时，先用原有 24 题保存基线。需要按模块定位退化时，再运行独立的 Java 方法题。两套报告分别保存。运行步骤、Windows 命令和分组指标说明见[代码检索评测指南](../scripts/rag-eval/README.md)。
 
 > **`set -o pipefail`**：`mvn ... | tail && echo 绿` 里的 `&&` 看的是 `tail` 的退出码，
 > 测试失败也会打「绿」。要么加 `set -o pipefail`，要么别把 mvn 的输出接进管道再判成败。

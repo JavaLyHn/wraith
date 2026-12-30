@@ -7,10 +7,10 @@
 ## 用法
 
 ```bash
-mvn package                                    # 需要 target/wraith-1.0-SNAPSHOT.jar
-scripts/rag-eval/run-eval.sh --save-baseline   # 改动之前:存基线
-# ... 改分块 / 改打分 / 换 embedding 模型 + 重建索引 ...
-scripts/rag-eval/run-eval.sh --vs-baseline     # 改动之后:逐条对比
+mvn package                                         # 生成目标 JAR
+bash scripts/rag-eval/run-eval.sh --save-baseline    # 改动前保存基线
+# 修改实现后重新打包，分块或模型有变化时重建索引
+bash scripts/rag-eval/run-eval.sh --vs-baseline      # 逐条对比
 
 # 可选的 Java 方法题。基线和最新报告保存在 target/rag-eval/extended/。
 bash scripts/rag-eval/run-eval.sh --extended --save-baseline
@@ -18,6 +18,21 @@ bash scripts/rag-eval/run-eval.sh --extended --vs-baseline
 ```
 
 `--extended` 放在模式参数前。省略它仍会使用原来的 24 题和原输出目录。两套题分别保留自己的基线，避免相互覆盖。
+
+### 在 Windows PowerShell 运行方法题
+
+从仓库根目录运行，保持索引对应的工作目录不变。首次运行前按下方前提配置模型并建立索引。
+
+```powershell
+$jar = 'target/wraith-1.0-SNAPSHOT.jar'
+$questions = 'scripts/rag-eval/extended.jsonl'
+$reports = 'target/rag-eval/extended'
+New-Item -ItemType Directory -Force -Path $reports | Out-Null
+node scripts/rag-eval/eval.mjs $jar $questions --out "$reports/baseline.json"
+
+# 调整实现、重新打包并按需重建索引后运行
+node scripts/rag-eval/eval.mjs $jar $questions --baseline "$reports/baseline.json" --out "$reports/latest.json"
+```
 
 ### 前提（缺一个就量不了，脚本会明确失败，不会静默给 0 分）
 
@@ -77,7 +92,28 @@ WRAITH_EVAL_RAGDIR=/tmp/eval-rag   scripts/rag-eval/run-eval.sh   # 只换索引
 
 `extended.jsonl` 使用相对 `src/main/java/com/lyhn/wraith/` 的路径。用 `mvn test -Dtest=RagEvalTargetsTest -DskipTests=false` 检查目标是否还在。测试使用真实 `CodeChunker`，每个目标必须恰好对应一个方法块。它不能证明检索会命中目标。
 
-用 Node.js 18+ 执行 `node --test scripts/rag-eval/score.test.mjs scripts/rag-eval/queries.test.mjs` 可离线检查评测规则。
+### 方法题的适用范围
+
+首版包含 19 组中文问题，覆盖 85 个 Java 文件中的 288 个方法。题目由 Codex 根据 Wraith 源码编写，适合检查某次改动是否让特定模块更难检索。它只给每题指定一个目标，同样有帮助的其他实现不会计分。它既没有覆盖桌面 TypeScript，也无法代表用户真实提问的分布。
+
+例如排查“任务为什么没运行”，等待依赖、用户取消和工具超时是不同问题。先看分组的未命中数，再读具体问题及目标方法，最后用相同的模型、索引范围和 topK 对比两份报告。索引器目前跳过 `.jsonl`，若以后扩大文件类型范围，请继续排除题库，以免题目及答案进入候选结果。
+
+每次跑完整方法题会发起 288 次查询，使用按量计费的嵌入模型时请留意费用。下面的离线检查只用本地测试数据。
+
+### 离线验证
+
+安装 Node.js 18+ 和 JDK，先在项目根目录执行 `mvn package`。指定 JAR 后两项集成测试也会运行。
+
+```bash
+WRAITH_EVAL_TEST_JAR=target/wraith-1.0-SNAPSHOT.jar node --test scripts/rag-eval/*.test.mjs
+mvn test -Dtest=RagEvalTargetsTest -DskipTests=false
+```
+
+```powershell
+$env:WRAITH_EVAL_TEST_JAR = 'target/wraith-1.0-SNAPSHOT.jar'
+node --test (Get-ChildItem -Path scripts/rag-eval -Filter '*.test.mjs').FullName
+mvn test -Dtest=RagEvalTargetsTest -DskipTests=false
+```
 
 ### 加题的规矩
 
@@ -85,7 +121,7 @@ WRAITH_EVAL_RAGDIR=/tmp/eval-rag   scripts/rag-eval/run-eval.sh   # 只换索引
 - 改题必须在**跑之前**改。看过结果再调题目就是拿题凑答案。
 - 查询集 md5 或 topK 变化后跳过总分对比。只有问题和已知答案都相同的行才比较升降。旧报告缺少答案字段，必须匹配同一查询集的 md5。基线 MRR 为零时只展示前后得分。
 
-### 这套题的已知偏差（一起看，别只看分数）
+### 原始 24 题的已知偏差
 
 1. **n=24，一条题 = 4.2 个百分点。** 百分比之间的小差别不要当真。
 2. **出题人是 Claude，出题时它已在本仓库工作一整天** —— 措辞可能无意偏向它熟悉的文件。这是真实偏差，减轻它的唯一办法是仓库的人自己加题。**建议先加到 40+ 条再用它做参数选择**，否则在 24 条上挑冠军很难和过拟合区分。
