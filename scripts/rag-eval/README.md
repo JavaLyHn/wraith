@@ -94,15 +94,24 @@ WRAITH_EVAL_RAGDIR=/tmp/eval-rag   scripts/rag-eval/run-eval.sh   # 只换索引
 
 ### 方法题的适用范围
 
-首版包含 19 组中文问题，覆盖 85 个 Java 文件中的 288 个方法。题目由 Codex 根据 Wraith 源码编写，适合检查某次改动是否让特定模块更难检索。它只给每题指定一个目标，同样有帮助的其他实现不会计分。它既没有覆盖桌面 TypeScript，也无法代表用户真实提问的分布。
+题库从首版的 288 题扩展到 500 题，分为 29 组，覆盖 156 个 Java 文件。新增场景包括终端排版、桌面回合、消息网关、结果投递和网页正文提取。题目由 Codex 根据 Wraith 源码编写，适合检查某次改动是否让特定模块更难检索。每题只指定一个目标，同样有帮助的其他实现不会计分。桌面题目仅覆盖 Java 后端。题量分布不能代表用户的实际提问频率。
 
 例如排查“任务为什么没运行”，等待依赖、用户取消和工具超时是不同问题。先看分组的未命中数，再读具体问题及目标方法，最后用相同的模型、索引范围和 topK 对比两份报告。索引器目前跳过 `.jsonl`，若以后扩大文件类型范围，请继续排除题库，以免题目及答案进入候选结果。
 
-每次跑完整方法题会发起 288 次查询，使用按量计费的嵌入模型时请留意费用。下面的离线检查只用本地测试数据。
+### 按模块评测
+
+完整方法题会发起 500 次检索。只改动某一模块时，可先离线查看组名和题数，再单独运行该组，减少向量服务调用。第一条命令可直接执行。第二条需要打包产物、现有索引和可用的嵌入模型。
+
+```bash
+node scripts/rag-eval/eval.mjs - scripts/rag-eval/extended.jsonl --list-groups
+node scripts/rag-eval/eval.mjs target/wraith-1.0-SNAPSHOT.jar scripts/rag-eval/extended.jsonl --group "桌面会话" --out target/desktop-sessions.json
+```
+
+`--list-groups` 单独使用，结果为组名到题数的 JSON 对象。`--group` 只接受一个完整组名，拼写错误时会在启动 Java 前退出。报告的 `selectedGroup` 记录选中的分组，全量运行时为 `null`。单组基线只对这组题目计算摘要，向其他组追加题目不会影响它。请给各组报告使用不同文件名。
 
 ### 离线验证
 
-安装 Node.js 18+ 和 JDK，先在项目根目录执行 `mvn package`。指定 JAR 后两项集成测试也会运行。
+安装 Node.js 18.7+ 和 JDK，先在项目根目录执行 `mvn package`。指定 JAR 后两项集成测试也会运行。下列命令只用本地测试数据。
 
 ```bash
 WRAITH_EVAL_TEST_JAR=target/wraith-1.0-SNAPSHOT.jar node --test scripts/rag-eval/*.test.mjs
