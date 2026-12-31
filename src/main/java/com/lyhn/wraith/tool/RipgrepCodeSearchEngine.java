@@ -179,7 +179,10 @@ final class RipgrepCodeSearchEngine implements CodeSearchEngine {
     }
 
     private String pathText(JsonNode data) {
-        return data.path("path").path("text").asText();
+        String path = data.path("path").path("text").asText().replace('\\', '/');
+        // Windows 的 rg 会把相对根输出成 `.\\src\\...`；统一成项目相对路径，
+        // 否则同一个 grep_code 在 rg 与 Java fallback 下会给出两种不可互换的 read_file 参数。
+        return path.startsWith("./") ? path.substring(2) : path;
     }
 
     private boolean isRipgrepAvailable() {
