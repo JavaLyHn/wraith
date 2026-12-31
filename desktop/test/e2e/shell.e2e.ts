@@ -17,8 +17,13 @@ const mockPath = path.resolve(__dirname, '../fixtures/mock-appserver.mjs')
 // 超时,与任何功能无关、在 merge-base 上也复现)。app 自身 close 时清空跟踪引用,故用例体里
 // 原有的 app.close()/cleanup() 成功路径照常执行、afterEach 不会二次关闭(无 double-close)。
 let currentApp: ElectronApplication | null = null
-async function launchApp(opts: Parameters<typeof electron.launch>[0]): Promise<ElectronApplication> {
-  const app = await electron.launch(opts)
+async function launchApp(opts: NonNullable<Parameters<typeof electron.launch>[0]>): Promise<ElectronApplication> {
+  // Electron 在无 GPU/远程桌面环境会在首窗创建前直接退出;开发启动脚本本来就带
+  // 这两个开关,E2E 也应使用同一条可重复的启动路径,否则回归用例连 renderer 都进不去。
+  const app = await electron.launch({
+    ...opts,
+    args: [...(opts.args ?? []), '--disable-gpu', '--no-sandbox'],
+  })
   currentApp = app
   app.on('close', () => { if (currentApp === app) currentApp = null })
   return app
@@ -441,23 +446,56 @@ test('sandbox badge shows unavailable when capabilities.sandbox=none', async () 
 // ---------------------------------------------------------------------------
 
 test('reconnect after restart re-resumes the active session', async () => {
+  const recordFile = path.join(os.tmpdir(), `wraith-rec-${process.pid}-${Date.now()}-restart.jsonl`)
   const app = await launchApp({
     args: [mainPath],
-    env: { ...process.env, WRAITH_APPSERVER_CMD: 'node ' + mockPath, WRAITH_E2E: '1' }
+    env: {
+      ...process.env,
+      WRAITH_APPSERVER_CMD: 'node ' + mockPath,
+      WRAITH_E2E: '1',
+      WRAITH_E2E_RECORD: recordFile,
+      MOCK_NO_APPROVAL: '1'
+    }
   })
   const win = await app.firstWindow()
-  await expect(win.locator('[data-testid="input"]')).toBeVisible({ timeout: 15000 })
-  // one turn → turn.completed carries sessionId (mock sess_mock_N) → activeSessionId set
-  await win.locator('[data-testid="input"]').fill('hi')
-  await win.locator('[data-testid="input"]').press('Enter')
-  await expect(win.locator('[data-testid="transcript"]')).toBeVisible({ timeout: 15000 })
-  // approve the tool call so the turn completes with exit 0
-  const approveBtn = win.locator('[data-testid="approve"]')
-  await expect(approveBtn).toBeVisible({ timeout: 10000 })
-  await approveBtn.click()
-  await expect(win.locator('[data-testid="tool-card"]')).toContainText('✓ 完成', { timeout: 15000 })
-  // (manual restart path is controller-eyeballed; here we assert reconnect effect exists via no-crash on connected)
-  await app.close()
+  try {
+    await expect(win.locator('[data-testid="input"]')).toBeVisible({ timeout: 15000 })
+    // 输入框可见早于 startup RPC 完成;先等首个 session.start，避免把启动竞态误判成重启失败。
+    await expect.poll(() => {
+      if (!fs.existsSync(recordFile)) return 0
+      return fs.readFileSync(recordFile, 'utf8').trim().split('\n').filter(Boolean)
+        .map(l => JSON.parse(l)).filter(l => l.method === 'session.start').length
+    }, { timeout: 10000 }).toBe(1)
+    // 首轮完成后 reducer 才拿到真实 sessionId;重启必须保留这个 id 才能 resume。
+    await win.locator('[data-testid="input"]').fill('hi')
+    await win.getByRole('button', { name: '发送' }).click()
+    await expect(win.locator('[data-testid="user-msg"]')).toHaveText('hi', { timeout: 10000 })
+    // running→idle 走完才能保证 turn.started/turn.completed 已把真实 sessionId 写入 reducer。
+    await expect(win.locator('[data-testid="interrupt"]')).toBeVisible({ timeout: 10000 })
+    await expect(win.locator('[data-testid="interrupt"]')).toBeHidden({ timeout: 15000 })
+
+    // 直接走 preload 暴露的真实重启入口，覆盖用户点击「重启后端」的同一条 IPC 链路。
+    await win.evaluate(() => (window as any).wraith.restartBackend())
+
+    await expect.poll(() => {
+      if (!fs.existsSync(recordFile)) return 0
+      return fs.readFileSync(recordFile, 'utf8').trim().split('\n').filter(Boolean)
+        .map(l => JSON.parse(l)).filter(l => l.method === 'session.start').length
+    }, { timeout: 15000 }).toBe(2)
+    await expect.poll(() => {
+      if (!fs.existsSync(recordFile)) return []
+      return fs.readFileSync(recordFile, 'utf8').trim().split('\n').filter(Boolean)
+        .map(l => JSON.parse(l)).filter(l => l.method === 'session.resume')
+        .map(l => l.params?.sessionId)
+    }, { timeout: 15000 }).toContain('sess_mock_1')
+  } finally {
+    // 主窗关闭会走产品的确认拦截；直接 app.close() 在重启后的窗口上会被拦住。
+    // 走真实“退出”入口先置 isQuitting，避免测试 worker 在 teardown 阶段挂死。
+    try {
+      await win.evaluate(() => { void (window as any).wraith.closeBehavior.execute({ mode: 'quit', remember: null }) })
+    } catch { /* 进程退出会销毁 execution context，属于预期 */ }
+    fs.rmSync(recordFile, { force: true })
+  }
 })
 
 // ---------------------------------------------------------------------------

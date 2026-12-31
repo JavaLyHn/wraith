@@ -115,6 +115,14 @@ npm run dev
 - [ ] `npm run dev` 起得来（首次会自动安装依赖，已安装则直接启动），主窗出现
 - [ ] 顶部/状态区显示**后端已连接**
 
+**后端重启 / 会话恢复验收**
+
+- [ ] 后端异常退出或点击断开提示中的「重启后端」后，界面先显示断开态，输入暂时不可用；新进程连上后自动回到已连接态
+- [ ] 重启前正在查看的会话仍保持原对话内容，不会被替换成空白新会话；可继续发送下一条消息
+- [ ] 手工观察方式：打开一条已有对话，结束一轮后结束对应 `java` 进程，点击「重启后端」，等待连接恢复并确认侧栏/正文仍是原会话
+
+> 重启只重建 app-server 进程，不清理会话身份；恢复依赖 `%USERPROFILE%\.wraith` 下的会话持久化文件。若只看到欢迎页，先检查是否在后端尚未连上时切换了项目，再把主进程 stderr 与会话目录状态一并记录。
+
 > `--legacy-peer-deps` 是必须的:`@lobehub/icons`→`@lobehub/ui` 有 react 18 vs 19 的 peer 冲突,干净 checkout 上普通 `npm install` 会 ERESOLVE 失败。
 > **后端连不上时**:主进程是 `spawn('java', ['-jar', %USERPROFILE%\.wraith\wraith.jar, 'app-server'])` —— 先确认 `java` 在 GUI 进程的 PATH 里(GUI 应用不继承登录 shell 的 PATH,这是 Windows 上的常见坑)。
 

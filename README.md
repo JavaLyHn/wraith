@@ -389,6 +389,7 @@ commit、`git status` 里什么都不多。`/snapshot` 看列表，`/restore N` 
 | emoji 变成 `??` / `?` | 中文 Windows 控制台是 GBK 码页，已自动降级成 `[!]` 这类 ASCII |
 | 改了 Java 后端却毫无变化 | 桌面 dev 跑的是 `~/.wraith/wraith.jar` **不是 `target/`**，要拷过去再重启 |
 | `window.wraith.X is not a function` | preload 不热更新，完全重启 App |
+| 桌面端提示后端断开 | 点击「重启后端」。连接恢复后会尝试重新打开已保存的当前会话。若上次执行中断，请先检查工作区变化，再决定是否重试。 |
 | `npm install` 报 ERESOLVE | 必须带 `--legacy-peer-deps` |
 | 加 MCP 报 `Cannot run program "npx"` / `"uvx"` | 前者装 Node，后者装 [uv](https://docs.astral.sh/uv/) —— **不是同一个东西** |
 | 建索引报连不上 `11434` | 本机 embedding 后端（ollama）没装或没起；也可改用云端 embedding |

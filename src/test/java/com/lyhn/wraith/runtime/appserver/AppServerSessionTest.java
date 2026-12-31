@@ -8,6 +8,8 @@ import java.io.*;
 import java.nio.charset.StandardCharsets;
 import java.util.*;
 import java.util.concurrent.atomic.AtomicInteger;
+import java.util.concurrent.CountDownLatch;
+import java.util.concurrent.TimeUnit;
 import static org.junit.jupiter.api.Assertions.*;
 
 class AppServerSessionTest {
@@ -88,6 +90,87 @@ class AppServerSessionTest {
             .filter(n -> "turn.completed".equals(n.path("method").asText(null))).findFirst().orElseThrow();
         assertEquals("persisted-9", completed.get("params").get("sessionId").asText(),
             "turn.completed should carry the real persisted sessionId");
+    }
+
+    @Test
+    void sessionStartDuringTurnIsRejectedAndOriginalRunnerRemainsActive() throws Exception {
+        PipedOutputStream requestWriter = new PipedOutputStream();
+        PipedInputStream requestReader = new PipedInputStream(requestWriter);
+        ByteArrayOutputStream out = new ByteArrayOutputStream();
+        CountDownLatch runEntered = new CountDownLatch(1);
+        CountDownLatch releaseTurn = new CountDownLatch(1);
+        AtomicInteger created = new AtomicInteger();
+        AtomicInteger persisted = new AtomicInteger();
+        AtomicInteger executedRunner = new AtomicInteger(-1);
+
+        AppServer.SessionRunnerFactory f = (writer, sessionId, workspaceDir) -> {
+            int runnerNumber = created.getAndIncrement();
+            EventStreamRenderer r = new EventStreamRenderer(writer, sessionId);
+            return new AppServer.SessionRunner() {
+                public EventStreamRenderer renderer() { return r; }
+                public String runTurn(String input) throws Exception {
+                    executedRunner.set(runnerNumber);
+                    runEntered.countDown();
+                    assertTrue(releaseTurn.await(5, TimeUnit.SECONDS), "测试应释放被阻塞的 turn");
+                    r.appendAssistantContentDelta("ok");
+                    r.finishAssistantContent();
+                    return "ok";
+                }
+                public String persistTurn() {
+                    persisted.incrementAndGet();
+                    return "persisted-a";
+                }
+            };
+        };
+
+        AppServer server = new AppServer(requestReader, out, f);
+        Thread serveThread = new Thread(() -> {
+            try { server.serve(); } catch (Exception e) { throw new RuntimeException(e); }
+        }, "test-app-server-session-race");
+        serveThread.start();
+
+        requestWriter.write(("{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"session.start\",\"params\":{}}\n")
+                .getBytes(StandardCharsets.UTF_8));
+        requestWriter.flush();
+        requestWriter.write(("{\"jsonrpc\":\"2.0\",\"id\":2,\"method\":\"turn.submit\",\"params\":{\"input\":\"hi\"}}\n")
+                .getBytes(StandardCharsets.UTF_8));
+        requestWriter.flush();
+        assertTrue(runEntered.await(5, TimeUnit.SECONDS), "turn worker 应已进入 fake runner");
+
+        requestWriter.write(("{\"jsonrpc\":\"2.0\",\"id\":3,\"method\":\"session.start\",\"params\":{}}\n")
+                .getBytes(StandardCharsets.UTF_8));
+        requestWriter.flush();
+        long errorDeadline = System.currentTimeMillis() + 2000;
+        while (System.currentTimeMillis() < errorDeadline
+                && !out.toString(StandardCharsets.UTF_8).contains("\"id\":3")) {
+            Thread.sleep(20);
+        }
+
+        List<JsonNode> beforeRelease = parseAll(out.toString(StandardCharsets.UTF_8));
+        JsonNode error = beforeRelease.stream()
+                .filter(n -> n.path("id").asInt(-1) == 3 && n.has("error"))
+                .findFirst()
+                .orElseThrow(() -> new AssertionError("turn 运行期间 session.start 必须被拒绝: " + out));
+        assertEquals(-32000, error.get("error").get("code").asInt());
+        assertEquals("turn in progress", error.get("error").get("message").asText());
+        assertEquals(1, created.get(), "活动 turn 期间不得创建第二个 SessionRunner");
+
+        releaseTurn.countDown();
+        long completedDeadline = System.currentTimeMillis() + 2000;
+        while (System.currentTimeMillis() < completedDeadline
+                && !out.toString(StandardCharsets.UTF_8).contains("turn.completed")) {
+            Thread.sleep(20);
+        }
+        requestWriter.write(("{\"jsonrpc\":\"2.0\",\"id\":4,\"method\":\"shutdown\",\"params\":{}}\n")
+                .getBytes(StandardCharsets.UTF_8));
+        requestWriter.flush();
+        serveThread.join(2000);
+        requestWriter.close();
+
+        assertEquals(0, executedRunner.get(), "轮次必须由最初创建的 runner 执行");
+        assertEquals(1, persisted.get(), "原会话的轮次应只持久化一次");
+        assertTrue(out.toString(StandardCharsets.UTF_8).contains("persisted-a"),
+                "turn.completed 应报告原会话的持久化 id");
     }
 
     @Test

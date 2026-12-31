@@ -163,6 +163,11 @@ src/main/java/com/lyhn/wraith/
 - 内置 skill 当前 23 个：web-access + 16 个流程/方法论/领域(brainstorming / writing-plans / systematic-debugging / test-driven-development / verification-before-completion / receiving-code-review / requesting-code-review / mcp-builder / skill-creator / github-ai-daily / code-refactoring / git-workflow / typescript-patterns / performance-optimization / documentation-writing / security-review) + 6 个改写自 Matt Pocock skills(codebase-design / domain-modeling / prototype / grilling / research / handoff)
 - Matt Pocock 的 `disable-model-invocation` / `argument-hint` 语义在 Wraith **不实现**：Wraith 的 `load_skill` 本就是模型按触发场景自主调用，`Skill` 记录不消费这两个字段；改写时把触发范围写进 description，避免误触发即可。重叠 skill(tdd/code-review/resolving-merge-conflicts/writing-great-skills/diagnosing-bugs) 不重复引入——diagnosing-bugs 的 feedback-loop 技法已合并进 `systematic-debugging/references/feedback-loop.md`。
 
+### 桌面会话恢复
+
+- 重启后端时保留当前会话 ID，先拒绝旧连接上的待处理请求，再由渲染进程重新建立连接并调用 `session.resume`。旧进程退出事件不能断开新连接。
+- 回合运行中，`session.start` 返回 `turn in progress`。验证时运行 `AppServerSessionTest` 和桌面端 `reconnect after restart` 用例。恢复已落盘对话不代表能续跑中断的工具。
+
 ### 桌面宠物（Pets）
 
 - 展示表面（2026-07-19 起）：独立于主窗口的全局桌宠 `BrowserWindow`（无边框/透明/置顶/跨 Space），不再是聊天内 overlay（旧 `PetAvatar.tsx` 已删，渲染逻辑迁到 `PetSprite.tsx`）。

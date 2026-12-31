@@ -1300,6 +1300,13 @@ public final class AppServer {
     }
 
     private void handleSessionStart(JsonRpc.Incoming msg) {
+        Thread running = turnThread;
+        if (running != null && running.isAlive()) {
+            // session.start 会替换共享的 session 字段;若此时放行,后台 turn 线程可能把
+            // 旧会话的回答/持久化写进新会话。宁可明确等本轮结束,也不制造不可恢复的串会话数据。
+            writer.error(msg.id(), -32000, "turn in progress");
+            return;
+        }
         String workspaceDir = null;
         JsonNode p = msg.params();
         if (p != null && p.hasNonNull("workspaceDir")) {
@@ -1365,26 +1372,32 @@ public final class AppServer {
         }
         String effectiveInput = att.textPrefix().isEmpty() ? input : att.textPrefix() + input;
 
+        // 从这里起固定本轮上下文。serve 线程之后仍可能收到其它 RPC,不能让 worker
+        // 通过可变的 session/sessionId 字段追随下一次 session.start。
+        final SessionRunner turnSession = session;
+        String turnSessionId = sessionId;
         String turnId = "turn_" + turnSeq.incrementAndGet();
-        session.renderer().setCurrentTurnId(turnId);
+        turnSession.renderer().setCurrentTurnId(turnId);
         // 新会话:轮次开始即落桩,使会话立刻出现在侧栏(不必等 turn 末 persist);续接会话返回原 id。
-        String beginId = session.beginTurn(input);
+        String beginId = turnSession.beginTurn(input);
         if (beginId != null && !beginId.isBlank()) {
-            sessionId = beginId;
+            turnSessionId = beginId;
+            sessionId = turnSessionId;
             // 渲染器必须一起换,否则它发的 thinking / message / approval.requested 仍带旧 wire id,
             // 同一条流上两种 sessionId 并存 —— 下游任何按会话过滤的逻辑都会误伤。
-            session.renderer().setSessionId(sessionId);
+            turnSession.renderer().setSessionId(turnSessionId);
         }
         writer.result(msg.id(), Map.of("turnId", turnId, "status", "running"));
         // mode 是归一化之后的值 = 后端真正要用的那个。原样回传参数只能证明"我收到了字符串",
         // 证明不了"我按它跑"。
-        writer.notify("turn.started", Map.of("sessionId", sessionId, "turnId", turnId, "mode", mode));
+        writer.notify("turn.started", Map.of("sessionId", turnSessionId, "turnId", turnId, "mode", mode));
         final TurnAttachments.Resolved attFinal = att;
         final String modeFinal = mode;
+        final String workerSessionId = turnSessionId;
         Thread t = new Thread(() -> {
             try {
-                String returned = session.runTurn(effectiveInput, attFinal.imageParts(), attFinal.imageNames(), modeFinal);
-                EventStreamRenderer renderer = session.renderer();
+                String returned = turnSession.runTurn(effectiveInput, attFinal.imageParts(), attFinal.imageNames(), modeFinal);
+                EventStreamRenderer renderer = turnSession.renderer();
                 boolean silentFailure = shouldEmitFallback(renderer.emittedAssistantContent(), returned);
                 if (silentFailure) {
                     // ReAct 静默失败兜底：本轮没有流出任何正文，但 runTurn 返回了非空白文本
@@ -1394,11 +1407,13 @@ public final class AppServer {
                     renderer.appendAssistantContentDelta(returned);
                     renderer.finishAssistantContent();
                 }
-                String persisted = session.persistTurn();
-                String reported = (persisted != null) ? persisted : sessionId;
+                String persisted = turnSession.persistTurn();
+                String reported = (persisted != null) ? persisted : workerSessionId;
                 if (persisted != null) {
-                    sessionId = persisted;
-                    session.renderer().setSessionId(sessionId); // 同上:两处换号点都要同步渲染器
+                    // 只更新仍对应本轮的全局身份;即使未来允许并行会话,旧 worker 也不能
+                    // 覆盖新会话的 id。当前 v1 会话单飞,这个判断同时把不变量写清楚。
+                    if (session == turnSession) sessionId = persisted;
+                    turnSession.renderer().setSessionId(persisted); // 同上:两处换号点都要同步渲染器
                 }
                 if (silentFailure) {
                     // 静默失败:该轮次确实异常中断(LLM 调用失败 / budget 耗尽等),但错误文本已兜底发出,
@@ -1409,7 +1424,7 @@ public final class AppServer {
                     writer.notify("turn.completed", Map.of("sessionId", reported, "turnId", turnId, "status", "completed"));
                 }
             } catch (Exception e) {
-                writer.notify("turn.failed", Map.of("sessionId", sessionId, "turnId", turnId, "error", e.toString()));
+                writer.notify("turn.failed", Map.of("sessionId", workerSessionId, "turnId", turnId, "error", e.toString()));
             }
         }, "wraith-appserver-turn");
         t.setDaemon(true);
